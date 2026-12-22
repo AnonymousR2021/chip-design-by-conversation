@@ -923,5 +923,6 @@ c7a2e03dd59ecf372d17357e2fe38616	18936	L4_chip_v1.0/jobs_chip1/step_eco_chk.sh	6
 3d25a2161ef4ec61ab599c4a0cca5e0e	9495	L4_chip_v1.0/jobs_chip1/step_rcx.sh	41823dd2e02348d8127367247eb3666a	$NPU/jobs/chip1/step_rcx.sh
 7d06b0e75798996c64efffb3515f9984	3594	L4_chip_v1.0/jobs_chip1/step_rep6.sh	37abc434661e2749ca9ea82a555030a3	$NPU/jobs/chip1/step_rep6.sh
 6cff28fd42707845dd9df0f2ba37e851	5748	L4_chip_v1.0/jobs_chip1/step_slew5.sh	6fc8589b93bae14b97dd512f30b51392	$NPU/jobs/chip1/step_slew5.sh
-893250b258ad5ebc20a00ab713479083	4007	README.md	-	(written for the release)
+1679fe926a81f10fd4fc33a36003fe1f	4181	README.md	-	(written for the release)
 f87e5982a556984b1b0024c31e6ed177	21568	ZENODO.tsv	-	(written for the release)
+3b83ef96387f14655fc854ddc3c6bd57	11358	LICENSE	-	(written for the release)
