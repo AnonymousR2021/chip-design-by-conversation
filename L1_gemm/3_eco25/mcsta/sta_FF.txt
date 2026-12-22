@@ -1,0 +1,114 @@
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 9184, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 9217, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 9250, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 9283, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 9316, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 9349, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 9382, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 10518, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 10551, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib line 10584, timing group from output port.
+[WARNING STA-1140] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 34, library asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407 already exists.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 9184, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 9217, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 9250, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 9283, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 9316, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 9349, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 9382, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 10518, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 10551, timing group from output port.
+[WARNING STA-1212] /q/lib_FF/asap7sc7p5t_SIMPLE_RVT_FF_nldm_250407.lib line 10584, timing group from output port.
+[WARNING ORD-2056] The following 9 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  DFFHQNH2V2Xx1_ASAP7_75t_R
+  DFFHQNH2V2Xx2_ASAP7_75t_R
+  DFFHQNH2V2Xx3_ASAP7_75t_R
+  DFFHQNV2Xx1_ASAP7_75t_R
+  DFFHQNV2Xx2_ASAP7_75t_R
+  DFFHQNV2Xx3_ASAP7_75t_R
+  DFFHQNV4Xx1_ASAP7_75t_R
+  DFFHQNV4Xx2_ASAP7_75t_R
+  DFFHQNV4Xx3_ASAP7_75t_R
+SPEF_OK
+[WARNING STA-0450] virtual clock vclk can not be propagated.
+GRP int 248.866592 9.686252
+GRP in -231.372589 none
+GRP out 973.386902 none
+==SKEW==
+Clock clk
+801.390 source latency _2846489_/CLK ^
+-500.831 target latency _2627887_/CLK ^
+-13.595 CRPR
+--------------
+286.964 setup skew
+
+Clock vclk
+No launch/capture paths found.
+
+==INTPATH==
+Startpoint: WMB[47].m.u (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2828405_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+ 792.9  792.9   clock network delay (propagated)
+   0.0  792.9 ^ WMB[47].m.u/clk (sram_4x1024_m4)
+ 226.0 1018.9 v WMB[47].m.u/rd[2] (sram_4x1024_m4)
+  55.0 1073.9 v place220774/Y (BUFx3_ASAP7_75t_R)
+ 131.0 1205.0 v place220773/Y (BUFx3_ASAP7_75t_R)
+  62.3 1267.3 v place220772/Y (BUFx3_ASAP7_75t_R)
+  84.8 1352.1 v _2610500_/Y (AND2x2_ASAP7_75t_R)
+  18.2 1370.3 v _2610501_/Y (AO21x1_ASAP7_75t_R)
+  23.9 1394.2 v _2610620_/Y (AO21x1_ASAP7_75t_R)
+  27.5 1421.6 v _2610621_/Y (AND2x2_ASAP7_75t_R)
+  32.3 1453.9 v place173353/Y (BUFx3_ASAP7_75t_R)
+  34.4 1488.3 v _2828405_/D (DFFHQNx1_ASAP7_75t_R)
+       1488.3   data arrival time
+
+1000.0 1000.0   clock clk (rise edge)
+ 744.1 1744.1   clock network delay (propagated)
+   5.0 1749.1   clock reconvergence pessimism
+       1749.1 ^ _2828405_/CLK (DFFHQNx1_ASAP7_75t_R)
+ -11.9 1737.2   library setup time
+       1737.2   data required time
+-------------------------------------------------------
+       1737.2   data required time
+       -1488.3   data arrival time
+-------------------------------------------------------
+        248.9   slack (MET)
+
+
+Startpoint: _2636604_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2813578_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+ 761.2  761.2   clock network delay (propagated)
+   0.0  761.2 ^ _2636604_/CLK (DFFHQNx1_ASAP7_75t_R)
+  34.2  795.4 ^ _2636604_/QN (DFFHQNx1_ASAP7_75t_R)
+  23.4  818.7 ^ place217259/Y (BUFx2_ASAP7_75t_R)
+  23.3  842.1 v _2621778_/Y (INVx1_ASAP7_75t_R)
+   0.1  842.1 v _2813578_/D (DFFHQNx1_ASAP7_75t_R)
+        842.1   data arrival time
+
+   0.0    0.0   clock clk (rise edge)
+ 843.7  843.7   clock network delay (propagated)
+ -22.9  820.8   clock reconvergence pessimism
+        820.8 ^ _2813578_/CLK (DFFHQNx1_ASAP7_75t_R)
+  11.6  832.4   library hold time
+        832.4   data required time
+-------------------------------------------------------
+        832.4   data required time
+       -842.1   data arrival time
+-------------------------------------------------------
+          9.7   slack (MET)
+
+
+==HOLDN==
+HOLDVIOL 0

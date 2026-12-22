@@ -1,0 +1,6 @@
+read_verilog -lib -sv bb.v
+read_verilog pipe_reg.v
+read_verilog npu_array.v
+chparam -set NCL 1 -set NBT 2 npu_array
+hierarchy -check -top npu_array
+proc; flatten; opt -purge; stat

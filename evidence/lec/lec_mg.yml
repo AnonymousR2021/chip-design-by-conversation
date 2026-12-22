@@ -1,0 +1,18 @@
+format: verilog
+input_paths:
+  - /gds/orfs/results/asap7/gemm16x16x8/base/1_synth_lec.v
+  - /lec/6_final_lec_mg.v
+liberty_files:
+ - /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.gz
+ - /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_SS_nldm_220122.lib.gz
+ - /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_SS_nldm_211120.lib.gz
+ - /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib
+ - /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz
+ - /gds/sram/sram_128x512_m8.lib
+ - /gds/sram/sram_16x1024_m16.lib
+ - /gds/sram/sram_256x1024_m256.lib
+ - /gds/sram/sram_256x256_m256.lib
+ - /gds/sram/sram_384x1024_m384.lib
+ - /gds/sram/sram_4x1024_m4.lib
+ - /gds/sram/sram_5x1024_m5.lib
+log_file: /lec/kepler_check.log

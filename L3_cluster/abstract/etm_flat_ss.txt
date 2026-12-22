@@ -1,0 +1,100 @@
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13156, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13189, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13222, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13255, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13288, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13321, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13354, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14748, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14781, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14814, timing group from output port.
+EP busy -2757.9 4074.19
+EP cfg_gelu 5347.1 -4058.76
+EP cfg_int8 5338.18 -4048.51
+EP cfg_out8 5344.34 -4055.16
+EP cfg_p14 5314.21 -4025.54
+EP cfg_res 5322.9 -4034.74
+EP cfg_rsrow 5340.27 -4050.69
+EP cfg_wsrc 5337.94 -4049.11
+EP done -2828.72 4142.05
+EP h_we 5261.18 -3973.85
+EP h_wide 5310.43 -4021.2
+EP rst 5057.8 -3973.23
+EP start 5262.24 -3969.09
+EP cfg_abase[0] 5342.46 -4055.0
+EP cfg_abase[7] 5335.11 -4047.16
+EP cfg_abase[15] 5326.52 -4038.55
+EP cfg_acc[0] 5328.52 -4037.51
+EP cfg_acc[1] 5341.04 -4052.75
+EP cfg_ks[0] 5346.05 -4057.23
+EP cfg_ks[7] 5318.68 -4028.39
+EP cfg_ks[15] 5338.57 -4048.35
+EP cfg_mb[0] 5312.13 -4023.93
+EP cfg_mb[7] 5316.04 -4026.49
+EP cfg_mb[15] 5340.15 -4052.18
+EP cfg_mbase[0] 5308.22 -4022.69
+EP cfg_mbase[7] 5299.05 -4010.36
+EP cfg_mbase[15] 5329.37 -4041.09
+EP cfg_nb[0] 5345.72 -4057.09
+EP cfg_nb[7] 5334.17 -4046.48
+EP cfg_nb[15] 5312.35 -4024.14
+EP cfg_nblk[0] 5328.83 -4040.52
+EP cfg_nblk[7] 5379.94 -4093.55
+EP cfg_nblk[15] 5317.19 -4027.49
+EP cfg_rsoff[0] 5312.85 -4023.7
+EP cfg_rsoff[7] 5334.17 -4046.68
+EP cfg_rsoff[15] 5346.59 -4057.68
+EP cfg_shift1[0] 5312.01 -4023.55
+EP cfg_shift1[2] 5334.95 -4045.83
+EP cfg_shift1[4] 5340.05 -4049.98
+EP cfg_wbase[0] 5346.12 -4057.48
+EP cfg_wbase[15] 5307.29 -4021.2
+EP cfg_wbase[31] 5330.47 -4043.65
+EP cl_mr_addr[0] -3594.4 4198.03
+EP cl_mr_addr[15] -3623.87 4201.1
+EP cl_mr_addr[31] -3726.14 4222.99
+EP cl_mr_ready[0] 4825.63 -3889.73
+EP cl_mr_src[0] -3721.51 4196.13
+EP cl_mr_v[0] -2931.87 4155.1
+EP cl_ms_rd[0] 5447.02 -4161.47
+EP cl_ms_rd[255] 5330.48 -4044.43
+EP cl_ms_rd[511] 5395.48 -4110.23
+EP cl_ms_rv[0] 5329.76 -4042.77
+EP cl_ow_wa[0] -2808.73 4120.47
+EP cl_ow_wa[9] -2831.43 4143.69
+EP cl_ow_wa[19] -2810.91 4126.41
+EP cl_ow_wd[0] -2791.78 4105.16
+EP cl_ow_wd[127] -2855.46 4168.57
+EP cl_ow_wd[255] -2812.51 4125.44
+EP cl_ow_we[0] -2863.31 4179.04
+EP h_addr[0] 5323.54 -4036.7
+EP h_addr[15] 5324.87 -4034.85
+EP h_addr[31] 5311.76 -4023.35
+EP h_aux[0] 5324.69 -4038.05
+EP h_aux[7] 5317.6 -4028.49
+EP h_aux[15] 5316.32 -4027.74
+EP h_blk[0] 5317.21 -4027.06
+EP h_blk[3] 5313.68 -4023.54
+EP h_blk[7] 5306.62 -4015.92
+EP h_data[0] 5333.12 -4042.88
+EP h_data[255] 5318.21 -4029.09
+EP h_data[511] 5310.58 -4019.01
+EP h_sel[0] 5315.65 -4025.42
+EP h_sel[1] 5316.46 -4025.98
+EP h_sel[3] 5304.65 -4015.94
+EP o_blk[0] 5304.02 -4014.51
+EP o_blk[3] 5316.61 -4027.05
+EP o_blk[7] 5332.92 -4044.14
+EP o_raddr[0] 5335.33 -4046.44
+EP o_raddr[7] 5336.96 -4048.19
+EP o_raddr[15] 5305.8 -4019.14
+EP o_rdata[0] -2816.36 4131.16
+EP o_rdata[127] -2832.83 4146.94
+EP o_rdata[255] -2778.17 4093.82
+EP ow_blk[0] 5330.02 -4043.01
+EP ow_blk[1] 5441.94 -4157.81
+EP ow_blk[3] 5333.65 -4046.62
+EP st_mask[0] 5328.04 -4039.68
+EP st_mask[7] 5338.94 -4049.52
+EP st_mask[15] 5385.72 -4097.91
+==END==

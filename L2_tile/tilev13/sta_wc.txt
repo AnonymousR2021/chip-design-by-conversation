@@ -1,0 +1,119 @@
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13156, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13189, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13222, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13255, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13288, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13321, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13354, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14748, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14781, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14814, timing group from output port.
+PARA_SPEF
+STA int 101.818329 21.072144
+STA dn_out 194.059433 443.134094
+STA dn_in 315.907074 -192.732605
+STA up_out 288.480560 24.555357
+STA up_in 20.044411 417.061493
+STA mr_out 279.861572 220.792267
+STASLEW 0 0
+==LAT==
+Clock clk
+ 1629.9 source latency u_dl/q[103]$_DFF_P_/CLK ^
+  -19.5 target latency u/clk ^
+    0.0 CRPR
+--------------
+ 1610.4 setup skew
+
+Clock vclk
+No launch/capture paths found.
+
+==WORST==
+Startpoint: u_dl/q[1213]$_DFF_P_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: u (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+1555.4 1555.4   clock network delay (propagated)
+   0.0 1555.4 ^ u_dl/q[1213]$_DFF_P_/CLK (DFFHQNx1_ASAP7_75t_R)
+  82.6 1638.0 ^ u_dl/q[1213]$_DFF_P_/QN (DFFHQNx1_ASAP7_75t_R)
+  17.5 1655.5 v u_dl/_1286_/Y (INVx1_ASAP7_75t_R)
+  32.6 1688.1 v wire80012/Y (BUFx4f_ASAP7_75t_R)
+  31.9 1720.0 v wire80011/Y (BUFx12f_ASAP7_75t_R)
+  33.7 1753.7 v load_slew80010/Y (BUFx4f_ASAP7_75t_R)
+  33.4 1787.1 v wire80009/Y (BUFx6f_ASAP7_75t_R)
+  49.5 1836.6 v wire80008/Y (BUFx6f_ASAP7_75t_R)
+   6.6 1843.2 v u/aw_row[12] (gemm_top5)
+       1843.2   data arrival time
+
+1429.0 1429.0   clock clk (rise edge)
+  19.5 1448.5   clock network delay (propagated)
+   0.0 1448.5   clock reconvergence pessimism
+       1448.5 ^ u/clk (gemm_top5)
+ 496.5 1945.0   library setup time
+       1945.0   data required time
+-------------------------------------------------------
+       1945.0   data required time
+       -1843.2   data arrival time
+-------------------------------------------------------
+        101.8   slack (MET)
+
+
+Startpoint: dn_in[2] (input port clocked by vclk)
+Endpoint: u_dq/q[2]$_DFF_P_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock vclk (rise edge)
+1400.0 1400.0   clock network delay (ideal)
+   0.0 1400.0 v input external delay
+   0.0 1400.0 v dn_in[2] (in)
+   0.8 1400.8 v u_dq/q[2]$_DFF_P_/D (DFFHQNx1_ASAP7_75t_R)
+       1400.8   data arrival time
+
+   0.0    0.0   clock clk (rise edge)
+1567.6 1567.6   clock network delay (propagated)
+   0.0 1567.6   clock reconvergence pessimism
+       1567.6 ^ u_dq/q[2]$_DFF_P_/CLK (DFFHQNx1_ASAP7_75t_R)
+  25.9 1593.5   library hold time
+       1593.5   data required time
+-------------------------------------------------------
+       1593.5   data required time
+       -1400.8   data arrival time
+-------------------------------------------------------
+       -192.7   slack (VIOLATED)
+
+
+Startpoint: UREP.R2.u_um2/q[505]$_DFF_P_
+            (rising edge-triggered flip-flop clocked by clk)
+Endpoint: up_out[505] (output port clocked by vclk)
+Path Group: vclk
+Path Type: min
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+1325.2 1325.2   clock network delay (propagated)
+   0.0 1325.2 ^ UREP.R2.u_um2/q[505]$_DFF_P_/CLK (DFFHQNx1_ASAP7_75t_R)
+  72.7 1397.9 ^ UREP.R2.u_um2/q[505]$_DFF_P_/QN (DFFHQNx1_ASAP7_75t_R)
+  25.7 1423.6 v UREP.R2.u_um2/_0564_/Y (INVx1_ASAP7_75t_R)
+   0.9 1424.6 v up_out[505] (out)
+       1424.6   data arrival time
+
+   0.0    0.0   clock vclk (rise edge)
+1400.0 1400.0   clock network delay (ideal)
+   0.0 1400.0   clock reconvergence pessimism
+   0.0 1400.0   output external delay
+       1400.0   data required time
+-------------------------------------------------------
+       1400.0   data required time
+       -1424.6   data arrival time
+-------------------------------------------------------
+         24.6   slack (MET)
+
+

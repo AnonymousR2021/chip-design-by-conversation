@@ -1,0 +1,11 @@
+./run_ld.sh: line 3: $HOME/chip/venv/bin/activate: No such file or directory
+233795.00ns INFO     cocotb.layer_loop                  LD C=4 HG=2 LAT=4 THR=1 DM=32 H=4 HKV=2 D=8 F=48 QKN=1 T0=5 NL=2: 3 tokens all bit-identical; cycles per token [6554, 6582, 6606]; last token: decode engine busy 5577 (fetch/parameter-write overhead 1029, 16%), DRAM reads (weights+mult) 1312 beats = 20%
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             233795.00          14.12      16558.49  **
+255855.00ns INFO     cocotb.layer_loop                  LD C=4 HG=1 LAT=4 THR=1 DM=32 H=2 HKV=2 D=8 F=32 QKN=0 T0=0 NL=3: 3 tokens all bit-identical; cycles per token [7216, 7252, 7294]; last token: decode engine busy 5899 (fetch/parameter-write overhead 1395, 19%), DRAM reads (weights+mult) 1608 beats = 22%
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             255855.00          15.36      16661.94  **
+222135.00ns INFO     cocotb.layer_loop                  LD C=8 HG=2 LAT=8 THR=1 DM=64 H=4 HKV=2 D=16 F=64 QKN=1 T0=9 NL=2: 2 tokens all bit-identical; cycles per token [8387, 8411]; last token: decode engine busy 7410 (fetch/parameter-write overhead 1001, 12%), DRAM reads (weights+mult) 1728 beats = 21%
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             222135.00          17.21      12904.76  **
+261045.00ns INFO     cocotb.layer_loop                  LD C=4 HG=4 LAT=6 THR=2 DM=32 H=8 HKV=2 D=8 F=48 QKN=1 T0=30 NL=2: 2 tokens all bit-identical; cycles per token [10375, 10407]; last token: decode engine busy 9362 (fetch/parameter-write overhead 1045, 10%), DRAM reads (weights+mult) 768 beats = 15%
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             261045.00          16.47      15853.89  **
+1828065.00ns INFO     cocotb.layer_loop                  LD C=8 HG=2 LAT=20 THR=1 DM=256 H=8 HKV=4 D=32 F=512 QKN=1 T0=64 NL=1: 2 tokens all bit-identical; cycles per token [61913, 61945]; last token: decode engine busy 61322 (fetch/parameter-write overhead 623, 1%), DRAM reads (weights+mult) 55808 beats = 90%
+                                                         ** TESTS=1 PASS=1 FAIL=0 SKIP=0            1828065.00         145.24      12586.27  **

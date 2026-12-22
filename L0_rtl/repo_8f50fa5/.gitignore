@@ -1,0 +1,14 @@
+sim_build*/
+__pycache__/
+*.log
+results.xml
+*.vcd
+*.b64
+*.tgz
+syn/out*/
+pwr/
+core.*
+sim_build*/
+*.vvp
+results.xml
+__pycache__/

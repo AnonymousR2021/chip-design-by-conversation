@@ -1,0 +1,676 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 8 thread(s).
+source /OpenROAD-flow-scripts/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.gz
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_SS_nldm_220122.lib.gz
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_SS_nldm_211120.lib.gz
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz
+read_liberty -corner wc /gds/macro/npu_array_ss.lib
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_liberty -corner bc /gds/macro/npu_array_ff.lib
+read_db /gds/orfs/results/asap7/npu_chip/base/5_1_grt.odb
+Took 47 seconds: read_db /gds/orfs/results/asap7/npu_chip/base/5_1_grt.odb
+read_sdc /gds/orfs/results/asap7/npu_chip/base/5_1_grt.sdc
+source /OpenROAD-flow-scripts/flow/platforms/asap7/setRC.tcl
+detailed_route -output_drc /gds/orfs/reports/asap7/npu_chip/base/5_route_drc.rpt -output_maze /gds/orfs/results/asap7/npu_chip/base/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[INFO DRT-0149] Reading tech and libs.
+
+Units:                1000
+Number of layers:     21
+Number of macros:     213
+Number of vias:       19
+Number of viarulegen: 11
+
+[INFO DRT-0150] Reading design.
+
+Design:                   npu_chip
+Die area:                 ( 0 0 ) ( 15577920 8035200 )
+Number of track patterns: 32
+Number of DEF vias:       0
+Number of components:     811966
+Number of terminals:      7779
+Number of snets:          2
+Number of nets:           191239
+
+[INFO DRT-0167] List of default vias:
+  Layer V2
+    default via: VIA23
+  Layer V3
+    default via: VIA34
+  Layer V4
+    default via: VIA45
+  Layer V5
+    default via: VIA56
+  Layer V6
+    default via: VIA67
+  Layer V7
+    default via: VIA78
+  Layer V8
+    default via: VIA89
+  Layer V9
+    default via: VIA9Pad
+[INFO DRT-0162] Library cell analysis.
+[INFO DRT-0163] Instance analysis.
+  Complete 100000 instances.
+  Complete 200000 instances.
+  Complete 300000 instances.
+  Complete 400000 instances.
+  Complete 500000 instances.
+  Complete 600000 instances.
+  Complete 700000 instances.
+  Complete 800000 instances.
+[INFO DRT-0164] Number of unique instances = 200.
+[INFO DRT-0168] Init region query.
+[INFO DRT-0018]   Complete 100000 insts.
+[INFO DRT-0018]   Complete 200000 insts.
+[INFO DRT-0018]   Complete 300000 insts.
+[INFO DRT-0018]   Complete 400000 insts.
+[INFO DRT-0018]   Complete 500000 insts.
+[INFO DRT-0018]   Complete 600000 insts.
+[INFO DRT-0018]   Complete 700000 insts.
+[INFO DRT-0018]   Complete 800000 insts.
+[INFO DRT-0024]   Complete Active.
+[INFO DRT-0024]   Complete V0.
+[INFO DRT-0024]   Complete M1.
+[INFO DRT-0024]   Complete V1.
+[INFO DRT-0024]   Complete M2.
+[INFO DRT-0024]   Complete V2.
+[INFO DRT-0024]   Complete M3.
+[INFO DRT-0024]   Complete V3.
+[INFO DRT-0024]   Complete M4.
+[INFO DRT-0024]   Complete V4.
+[INFO DRT-0024]   Complete M5.
+[INFO DRT-0024]   Complete V5.
+[INFO DRT-0024]   Complete M6.
+[INFO DRT-0024]   Complete V6.
+[INFO DRT-0024]   Complete M7.
+[INFO DRT-0024]   Complete V7.
+[INFO DRT-0024]   Complete M8.
+[INFO DRT-0024]   Complete V8.
+[INFO DRT-0024]   Complete M9.
+[INFO DRT-0024]   Complete V9.
+[INFO DRT-0024]   Complete Pad.
+[INFO DRT-0033] Active shape region query size = 0.
+[INFO DRT-0033] V0 shape region query size = 0.
+[INFO DRT-0033] M1 shape region query size = 4634699.
+[INFO DRT-0033] V1 shape region query size = 732657522.
+[INFO DRT-0033] M2 shape region query size = 843961.
+[INFO DRT-0033] V2 shape region query size = 8274877.
+[INFO DRT-0033] M3 shape region query size = 1909595.
+[INFO DRT-0033] V3 shape region query size = 5728761.
+[INFO DRT-0033] M4 shape region query size = 1295451.
+[INFO DRT-0033] V4 shape region query size = 5092232.
+[INFO DRT-0033] M5 shape region query size = 1273354.
+[INFO DRT-0033] V5 shape region query size = 5092232.
+[INFO DRT-0033] M6 shape region query size = 1273066.
+[INFO DRT-0033] V6 shape region query size = 4455703.
+[INFO DRT-0033] M7 shape region query size = 1273066.
+[INFO DRT-0033] V7 shape region query size = 3819174.
+[INFO DRT-0033] M8 shape region query size = 1909595.
+[INFO DRT-0033] V8 shape region query size = 3182645.
+[INFO DRT-0033] M9 shape region query size = 684465.
+[INFO DRT-0033] V9 shape region query size = 0.
+[INFO DRT-0033] Pad shape region query size = 0.
+[INFO DRT-0165] Start pin access.
+[INFO DRT-0076]   Complete 1000 pins.
+[INFO DRT-0076]   Complete 2000 pins.
+[INFO DRT-0078]   Complete 2758 pins.
+[INFO DRT-0079]   Complete 100 unique inst patterns.
+[INFO DRT-0081]   Complete 199 unique inst patterns.
+[INFO DRT-0082]   Complete 10000 groups.
+[INFO DRT-0082]   Complete 20000 groups.
+[INFO DRT-0082]   Complete 30000 groups.
+[INFO DRT-0082]   Complete 40000 groups.
+[INFO DRT-0082]   Complete 50000 groups.
+[INFO DRT-0082]   Complete 60000 groups.
+[INFO DRT-0082]   Complete 70000 groups.
+[INFO DRT-0082]   Complete 80000 groups.
+[INFO DRT-0082]   Complete 90000 groups.
+[INFO DRT-0082]   Complete 100000 groups.
+[INFO DRT-0084]   Complete 171762 groups.
+#scanned instances     = 811966
+#unique  instances     = 200
+#stdCellGenAp          = 5489
+#stdCellValidPlanarAp  = 0
+#stdCellValidViaAp     = 4676
+#stdCellPinNoAp        = 0
+#stdCellPinCnt         = 398029
+#instTermValidViaApCnt = 0
+#macroGenAp            = 5658
+#macroValidPlanarAp    = 5658
+#macroValidViaAp       = 0
+#macroNoAp             = 0
+[INFO DRT-0166] Complete pin access.
+[INFO DRT-0267] cpu time = 00:07:37, elapsed time = 00:01:00, memory = 49485.43 (MB), peak = 77211.08 (MB)
+[INFO DRT-0156] guideIn read 100000 guides.
+[INFO DRT-0156] guideIn read 200000 guides.
+[INFO DRT-0156] guideIn read 300000 guides.
+[INFO DRT-0156] guideIn read 400000 guides.
+[INFO DRT-0156] guideIn read 500000 guides.
+[INFO DRT-0156] guideIn read 600000 guides.
+[INFO DRT-0156] guideIn read 700000 guides.
+[INFO DRT-0156] guideIn read 800000 guides.
+[INFO DRT-0156] guideIn read 900000 guides.
+[INFO DRT-0156] guideIn read 1000000 guides.
+
+[INFO DRT-0157] Number of guides:     1613817
+
+[INFO DRT-0169] Post process guides.
+[INFO DRT-0176] GCELLGRID X 0 DO 27329 STEP 570 ;
+[INFO DRT-0177] GCELLGRID Y 0 DO 14096 STEP 570 ;
+[INFO DRT-0026]   Complete 100000 origin guides.
+[INFO DRT-0026]   Complete 200000 origin guides.
+[INFO DRT-0026]   Complete 300000 origin guides.
+[INFO DRT-0026]   Complete 400000 origin guides.
+[INFO DRT-0026]   Complete 500000 origin guides.
+[INFO DRT-0026]   Complete 600000 origin guides.
+[INFO DRT-0026]   Complete 700000 origin guides.
+[INFO DRT-0026]   Complete 800000 origin guides.
+[INFO DRT-0026]   Complete 900000 origin guides.
+[INFO DRT-0027]   Complete 1000000 origin guides.
+[INFO DRT-0028]   Complete Active.
+[INFO DRT-0028]   Complete V0.
+[INFO DRT-0028]   Complete M1.
+[INFO DRT-0028]   Complete V1.
+[INFO DRT-0028]   Complete M2.
+[INFO DRT-0028]   Complete V2.
+[INFO DRT-0028]   Complete M3.
+[INFO DRT-0028]   Complete V3.
+[INFO DRT-0028]   Complete M4.
+[INFO DRT-0028]   Complete V4.
+[INFO DRT-0028]   Complete M5.
+[INFO DRT-0028]   Complete V5.
+[INFO DRT-0028]   Complete M6.
+[INFO DRT-0028]   Complete V6.
+[INFO DRT-0028]   Complete M7.
+[INFO DRT-0028]   Complete V7.
+[INFO DRT-0028]   Complete M8.
+[INFO DRT-0028]   Complete V8.
+[INFO DRT-0028]   Complete M9.
+[INFO DRT-0028]   Complete V9.
+[INFO DRT-0028]   Complete Pad.
+  complete 100000 nets.
+[INFO DRT-0178] Init guide query.
+[INFO DRT-0029]   Complete 100000 nets (guide).
+[INFO DRT-0035]   Complete Active (guide).
+[INFO DRT-0035]   Complete V0 (guide).
+[INFO DRT-0035]   Complete M1 (guide).
+[INFO DRT-0035]   Complete V1 (guide).
+[INFO DRT-0035]   Complete M2 (guide).
+[INFO DRT-0035]   Complete V2 (guide).
+[INFO DRT-0035]   Complete M3 (guide).
+[INFO DRT-0035]   Complete V3 (guide).
+[INFO DRT-0035]   Complete M4 (guide).
+[INFO DRT-0035]   Complete V4 (guide).
+[INFO DRT-0035]   Complete M5 (guide).
+[INFO DRT-0035]   Complete V5 (guide).
+[INFO DRT-0035]   Complete M6 (guide).
+[INFO DRT-0035]   Complete V6 (guide).
+[INFO DRT-0035]   Complete M7 (guide).
+[INFO DRT-0035]   Complete V7 (guide).
+[INFO DRT-0035]   Complete M8 (guide).
+[INFO DRT-0035]   Complete V8 (guide).
+[INFO DRT-0035]   Complete M9 (guide).
+[INFO DRT-0035]   Complete V9 (guide).
+[INFO DRT-0035]   Complete Pad (guide).
+[INFO DRT-0036] Active guide region query size = 0.
+[INFO DRT-0036] V0 guide region query size = 0.
+[INFO DRT-0036] M1 guide region query size = 391360.
+[INFO DRT-0036] V1 guide region query size = 0.
+[INFO DRT-0036] M2 guide region query size = 367172.
+[INFO DRT-0036] V2 guide region query size = 0.
+[INFO DRT-0036] M3 guide region query size = 260016.
+[INFO DRT-0036] V3 guide region query size = 0.
+[INFO DRT-0036] M4 guide region query size = 155025.
+[INFO DRT-0036] V4 guide region query size = 0.
+[INFO DRT-0036] M5 guide region query size = 88355.
+[INFO DRT-0036] V5 guide region query size = 0.
+[INFO DRT-0036] M6 guide region query size = 55866.
+[INFO DRT-0036] V6 guide region query size = 0.
+[INFO DRT-0036] M7 guide region query size = 45205.
+[INFO DRT-0036] V7 guide region query size = 0.
+[INFO DRT-0036] M8 guide region query size = 36467.
+[INFO DRT-0036] V8 guide region query size = 0.
+[INFO DRT-0036] M9 guide region query size = 21381.
+[INFO DRT-0036] V9 guide region query size = 0.
+[INFO DRT-0036] Pad guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:00:03, elapsed time = 00:00:01, memory = 50081.93 (MB), peak = 77211.08 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 806317 vertical wires in 547 frboxes and 614530 horizontal wires in 282 frboxes.
+[INFO DRT-0186] Done with 46435 vertical wires in 547 frboxes and 67084 horizontal wires in 282 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:18:58, elapsed time = 00:03:46, memory = 50636.39 (MB), peak = 77211.08 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:08, elapsed time = 00:00:08, memory = 64516.39 (MB), peak = 77211.08 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 2305 violations.
+    elapsed time = 00:14:29, memory = 117954.13 (MB).
+    Completing 20% with 2306 violations.
+    elapsed time = 00:15:06, memory = 117955.63 (MB).
+    Completing 30% with 4739 violations.
+    elapsed time = 00:29:54, memory = 117981.48 (MB).
+    Completing 40% with 4739 violations.
+    elapsed time = 00:32:20, memory = 111868.71 (MB).
+    Completing 50% with 4739 violations.
+    elapsed time = 00:32:20, memory = 106494.71 (MB).
+    Completing 60% with 8631 violations.
+    elapsed time = 00:49:55, memory = 105667.21 (MB).
+    Completing 70% with 8631 violations.
+    elapsed time = 00:50:43, memory = 105653.21 (MB).
+    Completing 80% with 12626 violations.
+    elapsed time = 01:07:49, memory = 101866.10 (MB).
+    Completing 90% with 12626 violations.
+    elapsed time = 01:10:17, memory = 93696.40 (MB).
+    Completing 100% with 12626 violations.
+    elapsed time = 01:10:25, memory = 70582.13 (MB).
+[INFO DRT-0199]   Number of violations = 19421.
+Viol/Layer          M1     M2     V2     M3     V3     M4     V4     M5     V5     M6     V6     M7     V7     M8     M9
+Cut Spacing          0      0      0      0      0      0      0      0      0      0      0      0      5      0      0
+CutSpcTbl            0      0      0      0   1747      0     15      0      0      0      3      0      0      0      0
+EOL                  0     95      0    106      0     39      0     21      0      9      0      1      0      0      0
+Metal Spacing     3361    272      0   2161      0     28      0    140      0     73      0     77      0     83      0
+Min Step             0      0      0      0      0      0      0      0      0      0      0      0      0    133     20
+Recheck              1    411      0    858      0   1434      0   1201      0    871      0    798      0    876    345
+Short                0    305     17   1885     31    118      4    105      2      6      1     65      0     21     12
+eolKeepOut           0    927      0    351      0    198      0    129      0     39      0     21      0      0      0
+[INFO DRT-0267] cpu time = 07:18:52, elapsed time = 01:10:28, memory = 69166.23 (MB), peak = 124508.09 (MB)
+Total wire length = 15945202 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2729288 um.
+Total wire length on LAYER M3 = 7760762 um.
+Total wire length on LAYER M4 = 1829103 um.
+Total wire length on LAYER M5 = 2611681 um.
+Total wire length on LAYER M6 = 119071 um.
+Total wire length on LAYER M7 = 527011 um.
+Total wire length on LAYER M8 = 173864 um.
+Total wire length on LAYER M9 = 194420 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1542957.
+Up-via summary (total 1542957):
+
+------------------
+ Active          0
+     M1     398615
+     M2     683605
+     M3     192450
+     M4     115749
+     M5      53743
+     M6      44929
+     M7      30327
+     M8      23539
+     M9          0
+------------------
+       1542957
+
+
+[INFO DRT-0195] Start 1st optimization iteration.
+    Completing 10% with 15074 violations.
+    elapsed time = 00:19:17, memory = 108910.69 (MB).
+    Completing 20% with 15074 violations.
+    elapsed time = 00:20:06, memory = 108908.86 (MB).
+    Completing 30% with 11344 violations.
+    elapsed time = 00:37:48, memory = 109432.28 (MB).
+    Completing 40% with 11344 violations.
+    elapsed time = 00:40:16, memory = 103458.67 (MB).
+    Completing 50% with 11344 violations.
+    elapsed time = 00:40:17, memory = 97450.67 (MB).
+    Completing 60% with 7126 violations.
+    elapsed time = 00:59:14, memory = 97433.06 (MB).
+    Completing 70% with 7124 violations.
+    elapsed time = 01:00:03, memory = 97417.12 (MB).
+    Completing 80% with 3619 violations.
+    elapsed time = 01:17:24, memory = 96618.52 (MB).
+    Completing 90% with 3619 violations.
+    elapsed time = 01:19:53, memory = 88550.65 (MB).
+    Completing 100% with 3619 violations.
+    elapsed time = 01:19:54, memory = 76809.64 (MB).
+[INFO DRT-0199]   Number of violations = 3619.
+Viol/Layer          M1     M2     V2     M3     V3     M4     V4     M5     V5     V6     M8     M9
+CutSpcTbl            0      0      0      0   1613      0      8      0      1      4      0      0
+EOL                  0      4      0     10      0     23      0      5      0      0      0      0
+Metal Spacing       76      7      0    676      0      0      0      2      0      0     30      0
+Min Step             0      0      0      0      0      0      0      0      0      0     52      8
+Short                1     13      1    927      0      0      0      0      0      0      0      1
+eolKeepOut           0     18      0     52      0     72      0     15      0      0      0      0
+[INFO DRT-0267] cpu time = 08:31:30, elapsed time = 01:19:58, memory = 75423.66 (MB), peak = 124508.09 (MB)
+Total wire length = 15943436 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2731604 um.
+Total wire length on LAYER M3 = 7764623 um.
+Total wire length on LAYER M4 = 1829766 um.
+Total wire length on LAYER M5 = 2611306 um.
+Total wire length on LAYER M6 = 118566 um.
+Total wire length on LAYER M7 = 526287 um.
+Total wire length on LAYER M8 = 171197 um.
+Total wire length on LAYER M9 = 190084 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1503403.
+Up-via summary (total 1503403):
+
+------------------
+ Active          0
+     M1     398606
+     M2     681116
+     M3     188340
+     M4     110232
+     M5      47006
+     M6      37836
+     M7      23456
+     M8      16811
+     M9          0
+------------------
+       1503403
+
+
+[INFO DRT-0195] Start 2nd optimization iteration.
+    Completing 10% with 3313 violations.
+    elapsed time = 00:00:37, memory = 109720.56 (MB).
+    Completing 20% with 3313 violations.
+    elapsed time = 00:00:38, memory = 109720.56 (MB).
+    Completing 30% with 3084 violations.
+    elapsed time = 00:01:03, memory = 109649.04 (MB).
+    Completing 40% with 3084 violations.
+    elapsed time = 00:01:04, memory = 105029.04 (MB).
+    Completing 50% with 3084 violations.
+    elapsed time = 00:01:05, memory = 100095.04 (MB).
+    Completing 60% with 3003 violations.
+    elapsed time = 00:01:42, memory = 100029.51 (MB).
+    Completing 70% with 3003 violations.
+    elapsed time = 00:01:43, memory = 100021.51 (MB).
+    Completing 80% with 2894 violations.
+    elapsed time = 00:02:20, memory = 99942.57 (MB).
+    Completing 90% with 2894 violations.
+    elapsed time = 00:02:21, memory = 93468.57 (MB).
+    Completing 100% with 2894 violations.
+    elapsed time = 00:02:22, memory = 76495.73 (MB).
+[INFO DRT-0199]   Number of violations = 2894.
+Viol/Layer          M1     M2     M3     V3     M4     V4     M5     V6     M8
+CutSpcTbl            0      0      0   1591      0      7      0      1      0
+EOL                  0      1      3      0      2      0      4      0      0
+Metal Spacing       28      2    781      0      0      0      1      0     22
+Min Step             0      0      0      0      0      0      0      0     11
+Short                0      2    410      0      0      0      1      0      0
+eolKeepOut           0      6      3      0      6      0     12      0      0
+[INFO DRT-0267] cpu time = 00:11:13, elapsed time = 00:02:23, memory = 75141.73 (MB), peak = 124508.09 (MB)
+Total wire length = 15943294 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2731709 um.
+Total wire length on LAYER M3 = 7764701 um.
+Total wire length on LAYER M4 = 1829702 um.
+Total wire length on LAYER M5 = 2611301 um.
+Total wire length on LAYER M6 = 118550 um.
+Total wire length on LAYER M7 = 526255 um.
+Total wire length on LAYER M8 = 171074 um.
+Total wire length on LAYER M9 = 189999 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1501409.
+Up-via summary (total 1501409):
+
+------------------
+ Active          0
+     M1     398606
+     M2     680306
+     M3     188156
+     M4     109969
+     M5      46772
+     M6      37625
+     M7      23263
+     M8      16712
+     M9          0
+------------------
+       1501409
+
+
+[INFO DRT-0195] Start 3rd optimization iteration.
+    Completing 10% with 1826 violations.
+    elapsed time = 00:00:28, memory = 109719.53 (MB).
+    Completing 20% with 1826 violations.
+    elapsed time = 00:00:29, memory = 109719.53 (MB).
+    Completing 30% with 796 violations.
+    elapsed time = 00:00:47, memory = 109610.22 (MB).
+    Completing 40% with 796 violations.
+    elapsed time = 00:00:47, memory = 104096.22 (MB).
+    Completing 50% with 796 violations.
+    elapsed time = 00:00:48, memory = 97856.22 (MB).
+    Completing 60% with 429 violations.
+    elapsed time = 00:01:00, memory = 97760.91 (MB).
+    Completing 70% with 429 violations.
+    elapsed time = 00:01:01, memory = 97758.91 (MB).
+    Completing 80% with 63 violations.
+    elapsed time = 00:01:12, memory = 97679.30 (MB).
+    Completing 90% with 63 violations.
+    elapsed time = 00:01:13, memory = 89821.30 (MB).
+    Completing 100% with 63 violations.
+    elapsed time = 00:01:15, memory = 76093.36 (MB).
+[INFO DRT-0199]   Number of violations = 63.
+Viol/Layer          M1     M3     M8
+Metal Spacing        2     34      9
+Min Step             0      0      1
+Short                0     17      0
+[INFO DRT-0267] cpu time = 00:05:03, elapsed time = 00:01:15, memory = 75109.36 (MB), peak = 124508.09 (MB)
+Total wire length = 15943392 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2737891 um.
+Total wire length on LAYER M3 = 7764630 um.
+Total wire length on LAYER M4 = 1823644 um.
+Total wire length on LAYER M5 = 2611383 um.
+Total wire length on LAYER M6 = 118542 um.
+Total wire length on LAYER M7 = 526253 um.
+Total wire length on LAYER M8 = 171052 um.
+Total wire length on LAYER M9 = 189993 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1504115.
+Up-via summary (total 1504115):
+
+------------------
+ Active          0
+     M1     398606
+     M2     682955
+     M3     188173
+     M4     110009
+     M5      46765
+     M6      37629
+     M7      23265
+     M8      16713
+     M9          0
+------------------
+       1504115
+
+
+[INFO DRT-0195] Start 4th guides tiles iteration.
+    Completing 10% with 63 violations.
+    elapsed time = 00:00:00, memory = 79999.46 (MB).
+    Completing 20% with 63 violations.
+    elapsed time = 00:00:01, memory = 80885.47 (MB).
+    Completing 30% with 63 violations.
+    elapsed time = 00:00:03, memory = 82967.48 (MB).
+    Completing 40% with 63 violations.
+    elapsed time = 00:00:04, memory = 84379.48 (MB).
+    Completing 50% with 63 violations.
+    elapsed time = 00:00:05, memory = 87745.49 (MB).
+    Completing 60% with 63 violations.
+    elapsed time = 00:00:08, memory = 89685.55 (MB).
+    Completing 70% with 63 violations.
+    elapsed time = 00:00:10, memory = 88091.57 (MB).
+    Completing 80% with 63 violations.
+    elapsed time = 00:00:11, memory = 85063.58 (MB).
+    Completing 90% with 63 violations.
+    elapsed time = 00:00:14, memory = 77805.64 (MB).
+    Completing 100% with 1 violations.
+    elapsed time = 00:00:25, memory = 75135.67 (MB).
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer          M8
+Metal Spacing        1
+[INFO DRT-0267] cpu time = 00:01:45, elapsed time = 00:00:25, memory = 75125.67 (MB), peak = 124508.09 (MB)
+Total wire length = 15943377 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2737882 um.
+Total wire length on LAYER M3 = 7764630 um.
+Total wire length on LAYER M4 = 1823770 um.
+Total wire length on LAYER M5 = 2611384 um.
+Total wire length on LAYER M6 = 118559 um.
+Total wire length on LAYER M7 = 526254 um.
+Total wire length on LAYER M8 = 170902 um.
+Total wire length on LAYER M9 = 189993 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1504301.
+Up-via summary (total 1504301):
+
+------------------
+ Active          0
+     M1     398606
+     M2     683133
+     M3     188177
+     M4     110016
+     M5      46764
+     M6      37629
+     M7      23263
+     M8      16713
+     M9          0
+------------------
+       1504301
+
+
+[INFO DRT-0195] Start 5th guides tiles iteration.
+    Completing 100% with 1 violations.
+    elapsed time = 00:00:01, memory = 74927.67 (MB).
+[INFO DRT-0199]   Number of violations = 1.
+Viol/Layer          M8
+Metal Spacing        1
+[INFO DRT-0267] cpu time = 00:00:01, elapsed time = 00:00:01, memory = 74928.17 (MB), peak = 124508.09 (MB)
+Total wire length = 15943377 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2737882 um.
+Total wire length on LAYER M3 = 7764630 um.
+Total wire length on LAYER M4 = 1823770 um.
+Total wire length on LAYER M5 = 2611384 um.
+Total wire length on LAYER M6 = 118559 um.
+Total wire length on LAYER M7 = 526254 um.
+Total wire length on LAYER M8 = 170902 um.
+Total wire length on LAYER M9 = 189993 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1504301.
+Up-via summary (total 1504301):
+
+------------------
+ Active          0
+     M1     398606
+     M2     683133
+     M3     188177
+     M4     110016
+     M5      46764
+     M6      37629
+     M7      23263
+     M8      16713
+     M9          0
+------------------
+       1504301
+
+
+[INFO DRT-0195] Start 6th stubborn tiles iteration.
+    Completing 10% with 1 violations.
+    elapsed time = 00:00:00, memory = 74928.17 (MB).
+    Completing 20% with 1 violations.
+    elapsed time = 00:00:00, memory = 74928.17 (MB).
+    Completing 30% with 1 violations.
+    elapsed time = 00:00:00, memory = 74928.17 (MB).
+    Completing 40% with 1 violations.
+    elapsed time = 00:00:00, memory = 74928.17 (MB).
+    Completing 50% with 1 violations.
+    elapsed time = 00:00:00, memory = 74928.17 (MB).
+    Completing 60% with 1 violations.
+    elapsed time = 00:00:01, memory = 74928.17 (MB).
+    Completing 70% with 1 violations.
+    elapsed time = 00:00:01, memory = 74928.17 (MB).
+    Completing 80% with 1 violations.
+    elapsed time = 00:00:01, memory = 74928.17 (MB).
+    Completing 90% with 1 violations.
+    elapsed time = 00:00:01, memory = 74928.17 (MB).
+    Completing 100% with 0 violations.
+    elapsed time = 00:00:02, memory = 74866.17 (MB).
+[INFO DRT-0199]   Number of violations = 0.
+[INFO DRT-0267] cpu time = 00:00:14, elapsed time = 00:00:02, memory = 74854.17 (MB), peak = 124508.09 (MB)
+Total wire length = 15943377 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2737882 um.
+Total wire length on LAYER M3 = 7764630 um.
+Total wire length on LAYER M4 = 1823770 um.
+Total wire length on LAYER M5 = 2611384 um.
+Total wire length on LAYER M6 = 118561 um.
+Total wire length on LAYER M7 = 526254 um.
+Total wire length on LAYER M8 = 170900 um.
+Total wire length on LAYER M9 = 189993 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1504305.
+Up-via summary (total 1504305):
+
+------------------
+ Active          0
+     M1     398606
+     M2     683133
+     M3     188177
+     M4     110016
+     M5      46764
+     M6      37631
+     M7      23265
+     M8      16713
+     M9          0
+------------------
+       1504305
+
+
+[INFO DRT-0198] Complete detail routing.
+Total wire length = 15943377 um.
+Total wire length on LAYER M1 = 0 um.
+Total wire length on LAYER M2 = 2737882 um.
+Total wire length on LAYER M3 = 7764630 um.
+Total wire length on LAYER M4 = 1823770 um.
+Total wire length on LAYER M5 = 2611384 um.
+Total wire length on LAYER M6 = 118561 um.
+Total wire length on LAYER M7 = 526254 um.
+Total wire length on LAYER M8 = 170900 um.
+Total wire length on LAYER M9 = 189993 um.
+Total wire length on LAYER Pad = 0 um.
+Total number of vias = 1504305.
+Up-via summary (total 1504305):
+
+------------------
+ Active          0
+     M1     398606
+     M2     683133
+     M3     188177
+     M4     110016
+     M5      46764
+     M6      37631
+     M7      23265
+     M8      16713
+     M9          0
+------------------
+       1504305
+
+
+[INFO DRT-0267] cpu time = 16:08:43, elapsed time = 02:34:38, memory = 74854.17 (MB), peak = 124508.09 (MB)
+
+[INFO DRT-0180] Post processing.
+[INFO DRT-0501] Runtime: 9683.08s
+Took 9683 seconds: detailed_route -output_drc /gds/orfs/reports/asap7/npu_chip/base/5_route_drc.rpt -output_maze /gds/orfs/results/asap7/npu_chip/base/maze.log -droute_end_iter 64 -verbose 1 -drc_report_iter_step 5
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Design area 117469281 um^2 94% utilization.
+write_db /gds/orfs/results/asap7/npu_chip/base/5_2_route.odb
+Took 21 seconds: write_db /gds/orfs/results/asap7/npu_chip/base/5_2_route.odb
+Elapsed time: 2:42:40.09[h:]min:sec. CPU time: user 59650.44 sys 315.44 (614%). Peak memory: 127496288KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+5_2_route              .odb       9760    59966     6.14   124508 ff2b8da9c0

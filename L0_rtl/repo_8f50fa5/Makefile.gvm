@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/mem_sys.v $(PWD)/ms_rd.v $(PWD)/gemv_g128.v $(PWD)/gvm_tb.v
+COCOTB_TOPLEVEL = gvm_tb
+TOPLEVEL = gvm_tb
+COCOTB_TEST_MODULES = test_gvm
+MODULE = test_gvm
+COMPILE_ARGS += -Pgvm_tb.C=$(GM_C) -Pgvm_tb.S=$(GM_S) -Pgvm_tb.LAT=$(GM_LAT) -Pgvm_tb.THR=$(GM_THR)
+SIM_BUILD = sim_build_gvm
+include $(shell cocotb-config --makefiles)/Makefile.sim

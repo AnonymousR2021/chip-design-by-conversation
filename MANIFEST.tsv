@@ -1,0 +1,927 @@
+md5_release	bytes	release_path	md5_original	original_path
+6e4cec1d57225ce618d03375596b23d3	1178	DATA.tsv	-	(written for the release)
+d41d8cd98f00b204e9800998ecf8427e	0	L5_chip_v1.1/er3/drc_ecor.rpt	d41d8cd98f00b204e9800998ecf8427e	$SCR/v11/er3/drc_ecor.rpt
+6c159b1e6fd481d706c2dd04f3eab654	16457	L5_chip_v1.1/er3/ecor.tcl	cfb2c47938a74482b2982c868d171391	$SCR/v11/er3/ecor.tcl
+cb92ba6ab97d2bb65777429fd389e9fe	92	L5_chip_v1.1/er3/odb_md5_chip4.txt	d69ea37544023bcab172173985abcc85	$SCR/v11/er3/odb_md5_chip4.txt
+34e7898fcde21803421e5fdab1047ff9	69	L5_chip_v1.1/er3/odb_md5_src.txt	dfde55cdd5fa0aa8fea7e2c945f51619	$SCR/v11/er3/odb_md5_src.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L5_chip_v1.1/er3/slew_after.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/v11/er3/slew_after.txt
+763966d99adcd28bcad41f60ce3ea02b	637	L5_chip_v1.1/er3/slew_before.txt	763966d99adcd28bcad41f60ce3ea02b	$SCR/v11/er3/slew_before.txt
+f90a5671fb36ab85d22dfc60d62ec139	55141	L5_chip_v1.1/er3/slew_est.txt	f90a5671fb36ab85d22dfc60d62ec139	$SCR/v11/er3/slew_est.txt
+f6ad79789ddf1ca073bc75dabf45ec3d	550276	L5_chip_v1.1/frozen/chip_v1p1.sdc	f6ad79789ddf1ca073bc75dabf45ec3d	$NPU/frozen/chip_v1p1/chip_v1p1.sdc
+8462b7ae9da42b79bf9867466a8a55f6	200	L5_chip_v1.1/frozen/md5.txt	8462b7ae9da42b79bf9867466a8a55f6	$NPU/frozen/chip_v1p1/md5.txt
+bf793c07657e25483afa83ef734577a9	28021	L5_chip_v1.1/frozen/logs/5_2_route.log	bf793c07657e25483afa83ef734577a9	$NPU/frozen/chip_v1p1/logs/5_2_route.log
+1789940ee569223dc666de36dc086d54	2821	L5_chip_v1.1/frozen/logs/5_3_fillcell.log	1789940ee569223dc666de36dc086d54	$NPU/frozen/chip_v1p1/logs/5_3_fillcell.log
+b20f0b6e67a5d865e1350b575c29befa	1001	L5_chip_v1.1/frozen/logs/6_1_merge.log	b20f0b6e67a5d865e1350b575c29befa	$NPU/frozen/chip_v1p1/logs/6_1_merge.log
+76843e004fa8cff0c5557f9f5f262e39	2717	L5_chip_v1.1/frozen/logs/gdsf.txt	76843e004fa8cff0c5557f9f5f262e39	$NPU/frozen/chip_v1p1/logs/gdsf.txt
+e26d52f4d9abcdf4402a26782a2344a0	8699	L5_chip_v1.1/frozen/reports/2_floorplan_final.rpt	e26d52f4d9abcdf4402a26782a2344a0	$NPU/frozen/chip_v1p1/reports/2_floorplan_final.rpt
+227eb48f941ead1d22d45a1dd04f94b9	16796	L5_chip_v1.1/frozen/reports/3_detailed_place.rpt	227eb48f941ead1d22d45a1dd04f94b9	$NPU/frozen/chip_v1p1/reports/3_detailed_place.rpt
+74f4902a8e73636cd3b71dcabc41bfea	11930	L5_chip_v1.1/frozen/reports/3_global_place.rpt	74f4902a8e73636cd3b71dcabc41bfea	$NPU/frozen/chip_v1p1/reports/3_global_place.rpt
+3caf4e1cc97ad754c9b3c8fb9a0be72b	19167	L5_chip_v1.1/frozen/reports/3_resizer.rpt	3caf4e1cc97ad754c9b3c8fb9a0be72b	$NPU/frozen/chip_v1p1/reports/3_resizer.rpt
+9a4b279cee30df19de156a68118bc0a3	236013	L5_chip_v1.1/frozen/reports/4_cts_final.rpt	9a4b279cee30df19de156a68118bc0a3	$NPU/frozen/chip_v1p1/reports/4_cts_final.rpt
+695a20d1248b2a3fa134b35014e2f770	235788	L5_chip_v1.1/frozen/reports/5_global_route.rpt	695a20d1248b2a3fa134b35014e2f770	$NPU/frozen/chip_v1p1/reports/5_global_route.rpt
+d41d8cd98f00b204e9800998ecf8427e	0	L5_chip_v1.1/frozen/reports/5_route_drc.rpt	d41d8cd98f00b204e9800998ecf8427e	$NPU/frozen/chip_v1p1/reports/5_route_drc.rpt
+60d3a628373f1affe8b064f7de66574b	133	L5_chip_v1.1/frozen/reports/5_route_drc.rpt-5.rpt	60d3a628373f1affe8b064f7de66574b	$NPU/frozen/chip_v1p1/reports/5_route_drc.rpt-5.rpt
+4ad95992bada73c09efbf576488ba12d	295668	L5_chip_v1.1/frozen/reports/6_finish.rpt	4ad95992bada73c09efbf576488ba12d	$NPU/frozen/chip_v1p1/reports/6_finish.rpt
+d41d8cd98f00b204e9800998ecf8427e	0	L5_chip_v1.1/frozen/reports/drt_antennas.log	d41d8cd98f00b204e9800998ecf8427e	$NPU/frozen/chip_v1p1/reports/drt_antennas.log
+43f4416ab2de99c567163c440f7d8e4a	502	L5_chip_v1.1/frozen/reports/synth_check.txt	43f4416ab2de99c567163c440f7d8e4a	$NPU/frozen/chip_v1p1/reports/synth_check.txt
+57a37ecf881b39506041b63d4e357428	14209	L5_chip_v1.1/frozen/reports/synth_stat.txt	57a37ecf881b39506041b63d4e357428	$NPU/frozen/chip_v1p1/reports/synth_stat.txt
+b8048a1b02efdf3725492d1e26d82947	17613	L5_chip_v1.1/scripts/step_ecor.sh	d63779768c121a17caa3aa5370da560f	$NPU/v2/v11/step_ecor.sh
+0cb0cad2cbfccdd0e4c4ba6ffe5a4763	19171	L5_chip_v1.1/scripts/step_ecor2.sh	0fa581e4ab94aa66bd6671108aee4872	$NPU/v2/v11/step_ecor2.sh
+435c3e7f44be32c610f268ff9854b89e	22818	L5_chip_v1.1/scripts/step_ecor3.sh	92a752b95b78514c88f04df2e9ce3144	$NPU/v2/v11/step_ecor3.sh
+0d1e5a885f6431ae8f4cdeef1350bc44	8359	L5_chip_v1.1/scripts/step_finish11.sh	f678d8d8b67db2fdae26d2d15f76bdbb	$NPU/v2/v11/step_finish11.sh
+b8764855f25857b6894af8b30d7050de	4895	L5_chip_v1.1/scripts/step_promote.sh	a5eea2baecb4fab3875d75c9d7504b98	$NPU/v2/v11/step_promote.sh
+d41d8cd98f00b204e9800998ecf8427e	0	L5_chip_v1.1/er2/drc_ecor.rpt	d41d8cd98f00b204e9800998ecf8427e	$SCR/v11/er2/drc_ecor.rpt
+ff7379ebd95bcd269451f519757b25e9	13764	L5_chip_v1.1/er2/ecor.tcl	af633252b18b8566194c7d7af7b33f23	$SCR/v11/er2/ecor.tcl
+cb92ba6ab97d2bb65777429fd389e9fe	92	L5_chip_v1.1/er2/odb_md5_chip4.txt	d69ea37544023bcab172173985abcc85	$SCR/v11/er2/odb_md5_chip4.txt
+34e7898fcde21803421e5fdab1047ff9	69	L5_chip_v1.1/er2/odb_md5_src.txt	dfde55cdd5fa0aa8fea7e2c945f51619	$SCR/v11/er2/odb_md5_src.txt
+2b75926137364025f64c883d0430f29d	709	L5_chip_v1.1/er2/slew_after.txt	2b75926137364025f64c883d0430f29d	$SCR/v11/er2/slew_after.txt
+763966d99adcd28bcad41f60ce3ea02b	637	L5_chip_v1.1/er2/slew_before.txt	763966d99adcd28bcad41f60ce3ea02b	$SCR/v11/er2/slew_before.txt
+3c62b803eb3feb301faa6a6b7d94c0ea	60829	L5_chip_v1.1/er2/slew_thr.txt	3c62b803eb3feb301faa6a6b7d94c0ea	$SCR/v11/er2/slew_thr.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L5_chip_v1.1/er/drc_ecor.rpt	d41d8cd98f00b204e9800998ecf8427e	$SCR/v11/er/drc_ecor.rpt
+c96d6180318f165811bb0442ed186af7	13175	L5_chip_v1.1/er/ecor.tcl	f555e509c1f613cb3a38700d22c08725	$SCR/v11/er/ecor.tcl
+cb92ba6ab97d2bb65777429fd389e9fe	92	L5_chip_v1.1/er/odb_md5_chip4.txt	d69ea37544023bcab172173985abcc85	$SCR/v11/er/odb_md5_chip4.txt
+763966d99adcd28bcad41f60ce3ea02b	637	L5_chip_v1.1/er/slew_after.txt	763966d99adcd28bcad41f60ce3ea02b	$SCR/v11/er/slew_after.txt
+740192351d41aa46fdff00ec6a7681cf	20725	L5_chip_v1.1/er/slew_before.txt	740192351d41aa46fdff00ec6a7681cf	$SCR/v11/er/slew_before.txt
+496d11389ab3635fb16f430099219ce8	2545	L1_gemm/3_pdn25/config.mk	0478d7775eba3d7064c4b1c7dd648498	$SCR/pdn25/config.mk
+b84d8fda2d7378c8f130742c2c18e7f3	974	L1_gemm/3_pdn25/constraint.sdc	a7f5a9cef685a4288fcee17e6998dcf6	$SCR/pdn25/constraint.sdc
+776a85cdea53569bf2e743af0852150c	827	L1_gemm/3_pdn25/libs.txt	776a85cdea53569bf2e743af0852150c	$SCR/pdn25/libs.txt
+231820ee29ae45a98cd69c9e74a6bb90	12483	L1_gemm/3_pdn25/macro_place.tcl	231820ee29ae45a98cd69c9e74a6bb90	$SCR/pdn25/macro_place.tcl
+79f1135109a81ed60483343c24668fa2	94	L1_gemm/3_pdn25/macros.txt	79f1135109a81ed60483343c24668fa2	$SCR/pdn25/macros.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L1_gemm/3_pdn25/mp_diff.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/pdn25/mp_diff.txt
+f8b0c0163c981d6b8cdeac839f87d3b7	1833	L1_gemm/3_pdn25/mp_names.txt	f8b0c0163c981d6b8cdeac839f87d3b7	$SCR/pdn25/mp_names.txt
+5a68ef205c77ba98acda5af317c9c086	2406	L1_gemm/3_pdn25/pdn25.tcl	e391fece85a59a1625ad43f624035ef5	$SCR/pdn25/pdn25.tcl
+12b1fa458c26cc12b721e0f2e0cbdd2a	1489	L1_gemm/3_pdn25/pdn25_run.tcl	522685c63ea9b90938d0c244de72c556	$SCR/pdn25/pdn25_run.tcl
+a72f0a2f9a50b0dba1bbced62bc9e6cf	2165	L1_gemm/3_pdn25/pdn_platform.tcl	a72f0a2f9a50b0dba1bbced62bc9e6cf	$SCR/pdn25/pdn_platform.tcl
+401e55ec3a795d6c1ddf3cc9fa9c7fa3	610	L1_gemm/3_pdn25/pwrnet.tcl	7cef937fae641ed88f7cdfddc7c8810d	$SCR/pdn25/pwrnet.tcl
+c403a7e057989f65b06f171de9e4f9f7	655	L1_gemm/3_pdn25/tie.txt	c403a7e057989f65b06f171de9e4f9f7	$SCR/pdn25/tie.txt
+511361672939a66eb6b288db13ac56e7	255	L1_gemm/3_pdn25/vars.txt	511361672939a66eb6b288db13ac56e7	$SCR/pdn25/vars.txt
+cf33f547fea7f9e6e1665da6f8d672cb	1104	L1_gemm/3_pdn25/signoff/act.tcl	cf33f547fea7f9e6e1665da6f8d672cb	$SCR/pdn25/signoff/act.tcl
+d994c656458e68811a2638de587698d0	1077	L1_gemm/3_pdn25/signoff/idle.tcl	d994c656458e68811a2638de587698d0	$SCR/pdn25/signoff/idle.tcl
+6b13a8baf32475868a9d6d9b1ea72ec8	2472	L1_gemm/3_pdn25/signoff/idle.txt	6b13a8baf32475868a9d6d9b1ea72ec8	$SCR/pdn25/signoff/idle.txt
+b57a2add482a62d294ccfb9d9babd5c0	1895	L1_gemm/3_pdn25/signoff/sta.tcl	b57a2add482a62d294ccfb9d9babd5c0	$SCR/pdn25/signoff/sta.tcl
+405fcca8ba1bd9d4c81ea5f0f0df8e50	9504	L1_gemm/3_pdn25/signoff/sta.txt	405fcca8ba1bd9d4c81ea5f0f0df8e50	$SCR/pdn25/signoff/sta.txt
+96af7745c011188777db2685d3161a49	1862	L1_gemm/3_pdn25/mcsta/sta_FF.tcl	96af7745c011188777db2685d3161a49	$SCR/pdn25/mcsta/sta_FF.tcl
+a43d71e11c015ed2e47bd963d848ba5b	5916	L1_gemm/3_pdn25/mcsta/sta_FF.txt	a43d71e11c015ed2e47bd963d848ba5b	$SCR/pdn25/mcsta/sta_FF.txt
+324af0d315f45cadbd17bd74ce12eafe	1797	L1_gemm/3_pdn25/mcsta/sta_SS.tcl	324af0d315f45cadbd17bd74ce12eafe	$SCR/pdn25/mcsta/sta_SS.tcl
+a4f8449a828a1c0513be2f27311cea77	4812	L1_gemm/3_pdn25/mcsta/sta_SS.txt	a4f8449a828a1c0513be2f27311cea77	$SCR/pdn25/mcsta/sta_SS.txt
+65a6d0262a8915d5a00cc63d58e97278	1797	L1_gemm/3_pdn25/mcsta/sta_TT.tcl	65a6d0262a8915d5a00cc63d58e97278	$SCR/pdn25/mcsta/sta_TT.tcl
+7edefcc0a293e080790a2862e1b33c48	4257	L1_gemm/3_pdn25/mcsta/sta_TT.txt	7edefcc0a293e080790a2862e1b33c48	$SCR/pdn25/mcsta/sta_TT.txt
+43c2fde8459d096a5d60a8f70dca6e89	33713	L1_gemm/scripts/gate_f2n.sh	ca2a4914bad24b732973dc2784d5bd06	$NPU/release_v1/L1_hardblock/source_chain/scripts/gate_f2n.sh
+5fe5a5e6db6bbadf45b4b20c80b43904	1817	L1_gemm/scripts/icg_fanout.py	20d10ea4bf8bc33c67c846874e3ed007	$NPU/jobs/icg_fanout.py
+0dcc522d8b18f2ff562f834c3670602e	7421	L1_gemm/scripts/icg_ungated.py	069707d81ccee44d1c572248336c42f8	$SCR/v12/r22src/r22b/icg_ungated.py
+9e771ca9d049cb25ccd64d4649b6dc91	4733	L1_gemm/scripts/icg_who.py	434beb14b58646161d3859c9c2262218	(server copy, collect_missing.sh / miss.tgz)
+a3e943d910840fa55a0536eef2507b4c	1505	L1_gemm/scripts/lef_check.py	517b6a233d416c6b12416be47be3f046	(server copy, collect_missing.sh / miss.tgz)
+025e41642bb529897a9d3deb279564ec	2193	L1_gemm/scripts/macro_gap.py	6629f9e489271893c0674ebe7115e95b	(server copy, collect_missing.sh / miss.tgz)
+e4351d2f061e6a3dbaccf7994481cdd0	1558	L1_gemm/scripts/patch_lef.py	398981ca56042a28115fe9428e6d736f	(server copy, collect_missing.sh / miss.tgz)
+bd5b1861a45e24b9eeb2eccaddcda8b2	7311	L1_gemm/scripts/path_stats.py	e7f2714c645996ab93cb6bc885644bb8	(server copy, collect_missing.sh / miss.tgz)
+47e4f57a147846dee39e295db4f82add	8451	L1_gemm/scripts/pwr_annot.py	1a6ff913d703d26eb2d68dd8aaa181c5	(server copy, collect_missing.sh / miss.tgz)
+7f7ff7e3e6ecac5cf06e07afa3deb51e	5509	L1_gemm/scripts/step_abs24.sh	23107e60ea23e4398808daf9dc5f8c22	(server copy, collect_missing.sh / miss.tgz)
+3db86c5153b48b14f3ffabb192791c60	3348	L1_gemm/scripts/step_cpath2.sh	7bc729ec5be82823bba14fabefceef9f	(server copy, collect_missing.sh / miss.tgz)
+48fb60aece4f8272c9b5423b94dec92f	10349	L1_gemm/scripts/step_eco24.sh	5ffaf1748ecde47cfae1132abfa45f32	$NPU/release_v1/L1_hardblock/source_chain/scripts/step_eco24.sh
+9cebdba5013978a233e16749dfd2d8f1	21491	L1_gemm/scripts/step_f1b_hpc.sh	5cc8c657ef08dcf6515e375ec6524d93	$NPU/release_v1/L1_hardblock/source_chain/scripts/step_f1b_hpc.sh
+dee797de61600e445307b488779b1772	9029	L1_gemm/scripts/step_gds_f2c.sh	abdb9adb5d01ee7975b488bb15293751	(server copy, collect_missing.sh / miss.tgz)
+5a06395be5a45d7afcae42514302d270	10118	L1_gemm/scripts/step_gds_r18.sh	79de53b912554be68dcae99a31960337	$NPU/release_v1/L1_hardblock/source_chain/scripts/step_gds_r18.sh
+4aa9d354ab240e416fc4e22bfea60879	15343	L1_gemm/scripts/step_gds_r22.sh	3aad9ac05386352e21a30550042f55f9	$SCR/v12/r22src/r22b/step_gds_r22.sh
+2c8862d8f7eb37949500ee7f9a111372	6698	L1_gemm/scripts/step_mcsta.sh	9292de99b2fccf33f317a75c952c2473	(server copy, collect_missing.sh / miss.tgz)
+df3ec067716c32a1999813f9631e3fd5	11087	L1_gemm/scripts/step_pdn25.sh	c8f57bc63087444974a104f266d43a27	$NPU/release_v1/L1_hardblock/source_chain/scripts/step_pdn25.sh
+a697409e92262220489262276dfe5a8a	11721	L1_gemm/scripts/step_signoff3.sh	40fb4f366e6cab5d64ec861ecd594074	(server copy, collect_missing.sh / miss.tgz)
+26465f5af249ad6780b2ee21df1390ae	4721	L1_gemm/scripts/step_syn_f2n.sh	60415f2a31af422bfe6127b3673151e8	$NPU/release_v1/L1_hardblock/source_chain/scripts/step_syn_f2n.sh
+aa9a1c773a06bd468c3eb06bd75f9b75	5411	L1_gemm/scripts/step_vl_lc.sh	9c60a0185045e0925e24ce5c27378e64	(server copy, collect_missing.sh / miss.tgz)
+cc39d0c156298b3fa40cdc7f4f4be95b	2419	L1_gemm/2_r22/config.mk	c44d59aed24fa889bfa42682e85d837f	$SCR/gds_F2-n_r22/config.mk
+b84d8fda2d7378c8f130742c2c18e7f3	974	L1_gemm/2_r22/constraint.sdc	a7f5a9cef685a4288fcee17e6998dcf6	$SCR/gds_F2-n_r22/constraint.sdc
+776a85cdea53569bf2e743af0852150c	827	L1_gemm/2_r22/libs.txt	776a85cdea53569bf2e743af0852150c	$SCR/gds_F2-n_r22/libs.txt
+231820ee29ae45a98cd69c9e74a6bb90	12483	L1_gemm/2_r22/macro_place.tcl	231820ee29ae45a98cd69c9e74a6bb90	$SCR/gds_F2-n_r22/macro_place.tcl
+79f1135109a81ed60483343c24668fa2	94	L1_gemm/2_r22/macros.txt	79f1135109a81ed60483343c24668fa2	$SCR/gds_F2-n_r22/macros.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L1_gemm/2_r22/mp_diff.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/gds_F2-n_r22/mp_diff.txt
+f8b0c0163c981d6b8cdeac839f87d3b7	1833	L1_gemm/2_r22/mp_names.txt	f8b0c0163c981d6b8cdeac839f87d3b7	$SCR/gds_F2-n_r22/mp_names.txt
+401e55ec3a795d6c1ddf3cc9fa9c7fa3	610	L1_gemm/2_r22/pwrnet.tcl	7cef937fae641ed88f7cdfddc7c8810d	$SCR/gds_F2-n_r22/pwrnet.tcl
+c403a7e057989f65b06f171de9e4f9f7	655	L1_gemm/2_r22/tie.txt	c403a7e057989f65b06f171de9e4f9f7	$SCR/gds_F2-n_r22/tie.txt
+4339219fa9f1b61d0bd91c3bda54b2ab	327606	L1_gemm/3_eco25/2_orfs.txt	4339219fa9f1b61d0bd91c3bda54b2ab	$SCR/eco25/2_orfs.txt
+496d11389ab3635fb16f430099219ce8	2545	L1_gemm/3_eco25/config.mk	0478d7775eba3d7064c4b1c7dd648498	$SCR/eco25/config.mk
+b84d8fda2d7378c8f130742c2c18e7f3	974	L1_gemm/3_eco25/constraint.sdc	a7f5a9cef685a4288fcee17e6998dcf6	$SCR/eco25/constraint.sdc
+d689782ffb018e3060f9ee896faac4de	2111	L1_gemm/3_eco25/eco.tcl	0694130e44f4b23b9995c4e0c1265111	$SCR/eco25/eco.tcl
+217b9a6ee808cc3295ebd56fb4cee530	13500	L1_gemm/3_eco25/eco.txt	217b9a6ee808cc3295ebd56fb4cee530	$SCR/eco25/eco.txt
+776a85cdea53569bf2e743af0852150c	827	L1_gemm/3_eco25/libs.txt	776a85cdea53569bf2e743af0852150c	$SCR/eco25/libs.txt
+231820ee29ae45a98cd69c9e74a6bb90	12483	L1_gemm/3_eco25/macro_place.tcl	231820ee29ae45a98cd69c9e74a6bb90	$SCR/eco25/macro_place.tcl
+79f1135109a81ed60483343c24668fa2	94	L1_gemm/3_eco25/macros.txt	79f1135109a81ed60483343c24668fa2	$SCR/eco25/macros.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L1_gemm/3_eco25/mp_diff.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/eco25/mp_diff.txt
+f8b0c0163c981d6b8cdeac839f87d3b7	1833	L1_gemm/3_eco25/mp_names.txt	f8b0c0163c981d6b8cdeac839f87d3b7	$SCR/eco25/mp_names.txt
+5a68ef205c77ba98acda5af317c9c086	2406	L1_gemm/3_eco25/pdn25.tcl	e391fece85a59a1625ad43f624035ef5	$SCR/eco25/pdn25.tcl
+12b1fa458c26cc12b721e0f2e0cbdd2a	1489	L1_gemm/3_eco25/pdn25_run.tcl	522685c63ea9b90938d0c244de72c556	$SCR/eco25/pdn25_run.tcl
+a72f0a2f9a50b0dba1bbced62bc9e6cf	2165	L1_gemm/3_eco25/pdn_platform.tcl	a72f0a2f9a50b0dba1bbced62bc9e6cf	$SCR/eco25/pdn_platform.tcl
+401e55ec3a795d6c1ddf3cc9fa9c7fa3	610	L1_gemm/3_eco25/pwrnet.tcl	7cef937fae641ed88f7cdfddc7c8810d	$SCR/eco25/pwrnet.tcl
+c403a7e057989f65b06f171de9e4f9f7	655	L1_gemm/3_eco25/tie.txt	c403a7e057989f65b06f171de9e4f9f7	$SCR/eco25/tie.txt
+511361672939a66eb6b288db13ac56e7	255	L1_gemm/3_eco25/vars.txt	511361672939a66eb6b288db13ac56e7	$SCR/eco25/vars.txt
+cf33f547fea7f9e6e1665da6f8d672cb	1104	L1_gemm/3_eco25/signoff/act.tcl	cf33f547fea7f9e6e1665da6f8d672cb	$SCR/eco25/signoff/act.tcl
+d994c656458e68811a2638de587698d0	1077	L1_gemm/3_eco25/signoff/idle.tcl	d994c656458e68811a2638de587698d0	$SCR/eco25/signoff/idle.tcl
+76308454fbaddc04901f860e2a0a53db	2472	L1_gemm/3_eco25/signoff/idle.txt	76308454fbaddc04901f860e2a0a53db	$SCR/eco25/signoff/idle.txt
+b57a2add482a62d294ccfb9d9babd5c0	1895	L1_gemm/3_eco25/signoff/sta.tcl	b57a2add482a62d294ccfb9d9babd5c0	$SCR/eco25/signoff/sta.tcl
+9392cc25c0df648994c1e42e613fe750	9864	L1_gemm/3_eco25/signoff/sta.txt	9392cc25c0df648994c1e42e613fe750	$SCR/eco25/signoff/sta.txt
+a1b8fcd58d3db2c6846f57fbafeed46d	7518	L1_gemm/3_eco25/sram/gen_sram.py	a48795c8e68a65981ffb0eee7ef6479d	$SCR/eco25/sram/gen_sram.py
+2a650873f270f43e4a8a9a960186fc3b	3838	L1_gemm/3_eco25/sram/gen_sram_fr.py	473402bdf36a7820a47ced74bd234d2f	$SCR/eco25/sram/gen_sram_fr.py
+9274e27424bbf485980dc2f80d80dc60	53115	L1_gemm/3_eco25/sram/sram_128x512_m8.lef	9274e27424bbf485980dc2f80d80dc60	$SCR/eco25/sram/sram_128x512_m8.lef
+392ad3b518fa6ed2173e92e8fe6a77d4	4664	L1_gemm/3_eco25/sram/sram_128x512_m8.lib	392ad3b518fa6ed2173e92e8fe6a77d4	$SCR/eco25/sram/sram_128x512_m8.lib
+fe6bbd84723572711aedbed10a9a0e05	13363	L1_gemm/3_eco25/sram/sram_16x1024_m16.lef	fe6bbd84723572711aedbed10a9a0e05	$SCR/eco25/sram/sram_16x1024_m16.lef
+a19257196a21edb9537ffe2f9c816941	4650	L1_gemm/3_eco25/sram/sram_16x1024_m16.lib	a19257196a21edb9537ffe2f9c816941	$SCR/eco25/sram/sram_16x1024_m16.lib
+98cffbbc4351b9f4ca056acc5e9e7784	95606	L1_gemm/3_eco25/sram/sram_256x1024_m256.lef	98cffbbc4351b9f4ca056acc5e9e7784	$SCR/eco25/sram/sram_256x1024_m256.lef
+3a94c21ad517a1c1ab689a589d989aed	4778	L1_gemm/3_eco25/sram/sram_256x1024_m256.lib	3a94c21ad517a1c1ab689a589d989aed	$SCR/eco25/sram/sram_256x1024_m256.lib
+db8893699bf9bd1cf2054ea67efef9cb	92447	L1_gemm/3_eco25/sram/sram_256x256_m256.lef	db8893699bf9bd1cf2054ea67efef9cb	$SCR/eco25/sram/sram_256x256_m256.lef
+9958633336093218718776b4c2388dc4	4775	L1_gemm/3_eco25/sram/sram_256x256_m256.lib	9958633336093218718776b4c2388dc4	$SCR/eco25/sram/sram_256x256_m256.lib
+dfe227379b9ee112cbaca06842e41f14	143913	L1_gemm/3_eco25/sram/sram_384x1024_m384.lef	dfe227379b9ee112cbaca06842e41f14	$SCR/eco25/sram/sram_384x1024_m384.lef
+49a3d04cff1e400ab3c3a76c70f94717	4780	L1_gemm/3_eco25/sram/sram_384x1024_m384.lib	49a3d04cff1e400ab3c3a76c70f94717	$SCR/eco25/sram/sram_384x1024_m384.lib
+300585743828e8a0ca3e06bdc1bf9cf1	9575	L1_gemm/3_eco25/sram/sram_4x1024_m4.lef	300585743828e8a0ca3e06bdc1bf9cf1	$SCR/eco25/sram/sram_4x1024_m4.lef
+98fb261fa4e25e806b20f263b4667d5f	4750	L1_gemm/3_eco25/sram/sram_4x1024_m4.lib	98fb261fa4e25e806b20f263b4667d5f	$SCR/eco25/sram/sram_4x1024_m4.lib
+771c6a5e17adc86671fe1db37c7f8a2c	9890	L1_gemm/3_eco25/sram/sram_5x1024_m5.lef	771c6a5e17adc86671fe1db37c7f8a2c	$SCR/eco25/sram/sram_5x1024_m5.lef
+452a53c57cfb8c7bbc6536126a44eebf	4751	L1_gemm/3_eco25/sram/sram_5x1024_m5.lib	452a53c57cfb8c7bbc6536126a44eebf	$SCR/eco25/sram/sram_5x1024_m5.lib
+96af7745c011188777db2685d3161a49	1862	L1_gemm/3_eco25/mcsta/sta_FF.tcl	96af7745c011188777db2685d3161a49	$SCR/eco25/mcsta/sta_FF.tcl
+60047f62533fecc7129c72715ad672f4	5615	L1_gemm/3_eco25/mcsta/sta_FF.txt	60047f62533fecc7129c72715ad672f4	$SCR/eco25/mcsta/sta_FF.txt
+324af0d315f45cadbd17bd74ce12eafe	1797	L1_gemm/3_eco25/mcsta/sta_SS.tcl	324af0d315f45cadbd17bd74ce12eafe	$SCR/eco25/mcsta/sta_SS.tcl
+c2ef11a88e41fbf9eaa04165f24aa98b	4764	L1_gemm/3_eco25/mcsta/sta_SS.txt	c2ef11a88e41fbf9eaa04165f24aa98b	$SCR/eco25/mcsta/sta_SS.txt
+65a6d0262a8915d5a00cc63d58e97278	1797	L1_gemm/3_eco25/mcsta/sta_TT.tcl	65a6d0262a8915d5a00cc63d58e97278	$SCR/eco25/mcsta/sta_TT.tcl
+fbb2839958425122e5e2afd0b9d57d43	4306	L1_gemm/3_eco25/mcsta/sta_TT.txt	fbb2839958425122e5e2afd0b9d57d43	$SCR/eco25/mcsta/sta_TT.txt
+b71f1aeae95a3e5ef48401deffae9e9f	1391	L1_gemm/abstract/abs_ff.tcl	561e1d0de0137032a4fdb6adb0081e66	$NPU/frozen/abstracts/abs_pdn25/abs_ff.tcl
+c81429e5629cd6184ef22517f008ae93	2938	L1_gemm/abstract/abs_ff.txt	c81429e5629cd6184ef22517f008ae93	$NPU/frozen/abstracts/abs_pdn25/abs_ff.txt
+864063d0e9cde6d29f9b2e92a3e256f1	2333	L1_gemm/abstract/abs_ss.tcl	973f9424f8219809853a7039729e4efc	$NPU/frozen/abstracts/abs_pdn25/abs_ss.tcl
+de2b1d647170ee6dcc3445adbba3c8de	1811	L1_gemm/abstract/abs_ss.txt	de2b1d647170ee6dcc3445adbba3c8de	$NPU/frozen/abstracts/abs_pdn25/abs_ss.txt
+e46f2f2ec0c1dfb0c4e4f84edace7a5c	501528	L1_gemm/abstract/gemm_top5.lef	e46f2f2ec0c1dfb0c4e4f84edace7a5c	$NPU/frozen/abstracts/abs_pdn25/gemm_top5.lef
+35c1e79842770103e6c5b36f25689c27	349026	L1_gemm/3_eco24/2_orfs.txt	35c1e79842770103e6c5b36f25689c27	$SCR/eco24/2_orfs.txt
+cc39d0c156298b3fa40cdc7f4f4be95b	2419	L1_gemm/3_eco24/config.mk	c44d59aed24fa889bfa42682e85d837f	$SCR/eco24/config.mk
+b84d8fda2d7378c8f130742c2c18e7f3	974	L1_gemm/3_eco24/constraint.sdc	a7f5a9cef685a4288fcee17e6998dcf6	$SCR/eco24/constraint.sdc
+d689782ffb018e3060f9ee896faac4de	2111	L1_gemm/3_eco24/eco.tcl	0694130e44f4b23b9995c4e0c1265111	$SCR/eco24/eco.tcl
+fd6aeeeb060843cd4dd99f663de16038	17960	L1_gemm/3_eco24/eco.txt	fd6aeeeb060843cd4dd99f663de16038	$SCR/eco24/eco.txt
+776a85cdea53569bf2e743af0852150c	827	L1_gemm/3_eco24/libs.txt	776a85cdea53569bf2e743af0852150c	$SCR/eco24/libs.txt
+231820ee29ae45a98cd69c9e74a6bb90	12483	L1_gemm/3_eco24/macro_place.tcl	231820ee29ae45a98cd69c9e74a6bb90	$SCR/eco24/macro_place.tcl
+79f1135109a81ed60483343c24668fa2	94	L1_gemm/3_eco24/macros.txt	79f1135109a81ed60483343c24668fa2	$SCR/eco24/macros.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L1_gemm/3_eco24/mp_diff.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/eco24/mp_diff.txt
+f8b0c0163c981d6b8cdeac839f87d3b7	1833	L1_gemm/3_eco24/mp_names.txt	f8b0c0163c981d6b8cdeac839f87d3b7	$SCR/eco24/mp_names.txt
+401e55ec3a795d6c1ddf3cc9fa9c7fa3	610	L1_gemm/3_eco24/pwrnet.tcl	7cef937fae641ed88f7cdfddc7c8810d	$SCR/eco24/pwrnet.tcl
+c403a7e057989f65b06f171de9e4f9f7	655	L1_gemm/3_eco24/tie.txt	c403a7e057989f65b06f171de9e4f9f7	$SCR/eco24/tie.txt
+511361672939a66eb6b288db13ac56e7	255	L1_gemm/3_eco24/vars.txt	511361672939a66eb6b288db13ac56e7	$SCR/eco24/vars.txt
+cf33f547fea7f9e6e1665da6f8d672cb	1104	L1_gemm/3_eco24/signoff/act.tcl	cf33f547fea7f9e6e1665da6f8d672cb	$SCR/eco24/signoff/act.tcl
+d994c656458e68811a2638de587698d0	1077	L1_gemm/3_eco24/signoff/idle.tcl	d994c656458e68811a2638de587698d0	$SCR/eco24/signoff/idle.tcl
+71136b65592239a19d1390b7407415a1	2472	L1_gemm/3_eco24/signoff/idle.txt	71136b65592239a19d1390b7407415a1	$SCR/eco24/signoff/idle.txt
+b57a2add482a62d294ccfb9d9babd5c0	1895	L1_gemm/3_eco24/signoff/sta.tcl	b57a2add482a62d294ccfb9d9babd5c0	$SCR/eco24/signoff/sta.tcl
+67798d9c7a3733fae7bca42e2eeb21af	9430	L1_gemm/3_eco24/signoff/sta.txt	67798d9c7a3733fae7bca42e2eeb21af	$SCR/eco24/signoff/sta.txt
+96af7745c011188777db2685d3161a49	1862	L1_gemm/3_eco24/mcsta/sta_FF.tcl	96af7745c011188777db2685d3161a49	$SCR/eco24/mcsta/sta_FF.tcl
+67e6d3a1623f750ab72546b1bba29ded	5668	L1_gemm/3_eco24/mcsta/sta_FF.txt	67e6d3a1623f750ab72546b1bba29ded	$SCR/eco24/mcsta/sta_FF.txt
+324af0d315f45cadbd17bd74ce12eafe	1797	L1_gemm/3_eco24/mcsta/sta_SS.tcl	324af0d315f45cadbd17bd74ce12eafe	$SCR/eco24/mcsta/sta_SS.tcl
+8b1224646e47147a69061afb6afec15c	4849	L1_gemm/3_eco24/mcsta/sta_SS.txt	8b1224646e47147a69061afb6afec15c	$SCR/eco24/mcsta/sta_SS.txt
+65a6d0262a8915d5a00cc63d58e97278	1797	L1_gemm/3_eco24/mcsta/sta_TT.tcl	65a6d0262a8915d5a00cc63d58e97278	$SCR/eco24/mcsta/sta_TT.tcl
+d62a3cb944d1a7e113f804f1cd0630ad	4353	L1_gemm/3_eco24/mcsta/sta_TT.txt	d62a3cb944d1a7e113f804f1cd0630ad	$SCR/eco24/mcsta/sta_TT.txt
+79f1135109a81ed60483343c24668fa2	94	L1_gemm/1_synth/macros.txt	79f1135109a81ed60483343c24668fa2	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/macros.txt
+a1b8fcd58d3db2c6846f57fbafeed46d	7518	L1_gemm/1_synth/sram/gen_sram.py	a48795c8e68a65981ffb0eee7ef6479d	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/gen_sram.py
+a6db6f4bc9d6c569f645912a09f48551	3732	L1_gemm/1_synth/sram/gen_sram_fr.py	7092802a8da500b5c7a524b6e624cf66	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/gen_sram_fr.py
+3904c240cfa8031f1bad3f607faa0f7b	53106	L1_gemm/1_synth/sram/sram_128x512_m8.lef	3904c240cfa8031f1bad3f607faa0f7b	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_128x512_m8.lef
+392ad3b518fa6ed2173e92e8fe6a77d4	4664	L1_gemm/1_synth/sram/sram_128x512_m8.lib	392ad3b518fa6ed2173e92e8fe6a77d4	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_128x512_m8.lib
+9932f8296cda4170d52cc6dbf4a24335	13360	L1_gemm/1_synth/sram/sram_16x1024_m16.lef	9932f8296cda4170d52cc6dbf4a24335	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_16x1024_m16.lef
+a19257196a21edb9537ffe2f9c816941	4650	L1_gemm/1_synth/sram/sram_16x1024_m16.lib	a19257196a21edb9537ffe2f9c816941	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_16x1024_m16.lib
+9ce3678792e5482b929085acd9c6556c	95597	L1_gemm/1_synth/sram/sram_256x1024_m256.lef	9ce3678792e5482b929085acd9c6556c	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_256x1024_m256.lef
+3a94c21ad517a1c1ab689a589d989aed	4778	L1_gemm/1_synth/sram/sram_256x1024_m256.lib	3a94c21ad517a1c1ab689a589d989aed	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_256x1024_m256.lib
+36c937c3ee9750369b8fd0add3be876d	92429	L1_gemm/1_synth/sram/sram_256x256_m256.lef	36c937c3ee9750369b8fd0add3be876d	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_256x256_m256.lef
+9958633336093218718776b4c2388dc4	4775	L1_gemm/1_synth/sram/sram_256x256_m256.lib	9958633336093218718776b4c2388dc4	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_256x256_m256.lib
+f9a92f630de3ef1087e056cb99847077	143901	L1_gemm/1_synth/sram/sram_384x1024_m384.lef	f9a92f630de3ef1087e056cb99847077	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_384x1024_m384.lef
+49a3d04cff1e400ab3c3a76c70f94717	4780	L1_gemm/1_synth/sram/sram_384x1024_m384.lib	49a3d04cff1e400ab3c3a76c70f94717	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_384x1024_m384.lib
+8cbd174867161129fcb41b91b63d618f	9573	L1_gemm/1_synth/sram/sram_4x1024_m4.lef	8cbd174867161129fcb41b91b63d618f	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_4x1024_m4.lef
+98fb261fa4e25e806b20f263b4667d5f	4750	L1_gemm/1_synth/sram/sram_4x1024_m4.lib	98fb261fa4e25e806b20f263b4667d5f	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_4x1024_m4.lib
+2dd8d85e99c005dca6fdcd1212b92bb7	9888	L1_gemm/1_synth/sram/sram_5x1024_m5.lef	2dd8d85e99c005dca6fdcd1212b92bb7	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_5x1024_m5.lef
+452a53c57cfb8c7bbc6536126a44eebf	4751	L1_gemm/1_synth/sram/sram_5x1024_m5.lib	452a53c57cfb8c7bbc6536126a44eebf	$NPU/release_v1/L1_hardblock/source_chain/syn_net_F2-n/sram/sram_5x1024_m5.lib
+0237622fae59417fef89aaad20a2cc4c	11035	L3_cluster/scripts_clu1/clu1/clutrunk.tcl	7c93f1e355b80d7ed7ef0708144f2ea5	(from staged archive; same relative path)
+33782a015cfdd23dd304e905f1ac03c3	4120	L3_cluster/scripts_clu1/clu1/fifoplace.tcl	461acfcda707187d4f064311e6f182ab	(from staged archive; same relative path)
+7bc5a2689305d53301e69b98672ed6f3	2989	L3_cluster/scripts_clu1/clu1/freeze_clu.sh	49a090cf869649d9fb88b2e361c864f6	(from staged archive; same relative path)
+70d3d13719cc8c05da4449778753baf3	2544	L3_cluster/scripts_clu1/clu1/gds_clu.sh	f50249559f70ad7c37aeddfcdabe5d54	(from staged archive; same relative path)
+354c02d74db0b38db566d3065c20f56a	6650	L3_cluster/scripts_clu1/clu1/grtdiag_clu.sh	35e6e32b614e61d67cf0619ca895a0d4	(from staged archive; same relative path)
+ae32d2c3ff880d052403af6af22c8be6	1042	L3_cluster/scripts_clu1/clu1/hier_ff.py	6c0ea9d1e7bdd196c46be88586321fa9	(from staged archive; same relative path)
+a74e82458fcc47cf754169876e95406f	6706	L3_cluster/scripts_clu1/clu1/lec_clu.sh	0f073bf1b21618c20ebe1d20b817e639	(from staged archive; same relative path)
+3f7adb83008433a818bb566faec50c9c	9611	L3_cluster/scripts_clu1/clu1/measclu.sh	1b5ce90149e9a1aa65e67e320e33489e	(from staged archive; same relative path)
+1af2823666749357332d4c0f6d258b34	5590	L3_cluster/scripts_clu1/clu1/ocv_clu.sh	e5233d1623eef19f4d5bbeb33b945bed	(from staged archive; same relative path)
+003bf0d93533a16eabe549f7f6e1c791	2663	L3_cluster/scripts_clu1/clu1/pdn_stitch.tcl	903bcc3498886603ac0d2b350a22abfe	(from staged archive; same relative path)
+cc1c6d254a0c16c93d7d2c5cb6071f43	6395	L3_cluster/scripts_clu1/clu1/ppa_clu.sh	19414b668b6078d35bec0c0afc12113b	(from staged archive; same relative path)
+98361192c9220b75666dfdd2808685df	1148	L3_cluster/scripts_clu1/clu1/rccal.tcl	2125486e9fb66a642014e5c8147cf0e2	(from staged archive; same relative path)
+469fb3137f806cbd0cf7fd74bb8a7938	49934	L3_cluster/scripts_clu1/clu1/step_clu.sh	85a5cd1819a36071cadcf1f1cdf7479a	(from staged archive; same relative path)
+2af22e00361d3aeee9c63afc16020885	11980	L3_cluster/scripts_clu1/clu1/step_eco_clu.sh	a96b09f05936b75d832190ab7341e4e9	(from staged archive; same relative path)
+30f3edb59d7ed620aa3c86560c5ce491	921	L3_cluster/scripts_clu1/clu1/supply.tcl	9ceaa39624add8ec93f915467b74d107	(from staged archive; same relative path)
+21f70203f8f2b4c718bf7fa303e365c0	3569	L3_cluster/scripts_clu1/tbpair/gemm_stub.v	1e7cbcee52b113da6121a760bdff1b63	(from staged archive; same relative path)
+67d4a5e98fc797526885c4bc9c998826	8504	L3_cluster/scripts_clu1/tbpair/npu_array.v	04b96f5d02a414692dec4afb46552968	(from staged archive; same relative path)
+1f02e4268b615cb40ca802a5591e9ffd	13340	L3_cluster/scripts_clu1/tbpair/npu_tile.v	2a1f7a3b427e8c3dcf3172236e1276db	(from staged archive; same relative path)
+f404784e9fe82ee25f5b2749b5618669	5136	L3_cluster/scripts_clu1/tbpair/run_pair_tb.sh	20d46d2ee26a0689ac28500fa353c8cd	(from staged archive; same relative path)
+f763d5a62a8ab9b3cdb75c5e0c37d907	11722	L3_cluster/scripts_clu1/tbpair/tb_array.v	335a706de6e3e871061b22b320e90283	(from staged archive; same relative path)
+647c3b4eebd99cfb28dcb67ebaf46d0c	137	L3_cluster/scripts_clu1/tbpair/out_pair_bad/iv.txt	647c3b4eebd99cfb28dcb67ebaf46d0c	(from staged archive; same relative path)
+d41d8cd98f00b204e9800998ecf8427e	0	L3_cluster/scripts_clu1/tbpair/out_full/iv.txt	d41d8cd98f00b204e9800998ecf8427e	(from staged archive; same relative path)
+0c31ec6a5117ffcf95100ffbb4b91013	1087	L3_cluster/scripts_clu1/tbpair/out_ys_pair/bb.v	e2415102ba82f4c8bf2327cbef7c21d3	(from staged archive; same relative path)
+67d4a5e98fc797526885c4bc9c998826	8504	L3_cluster/scripts_clu1/tbpair/out_ys_pair/npu_array.v	04b96f5d02a414692dec4afb46552968	(from staged archive; same relative path)
+098c0dcdcac4400f807acf6d7a986d32	131	L3_cluster/scripts_clu1/tbpair/out_ys_pair/pipe_reg.v	098c0dcdcac4400f807acf6d7a986d32	(from staged archive; same relative path)
+d41d8cd98f00b204e9800998ecf8427e	0	L3_cluster/scripts_clu1/tbpair/out_ys_pair/run.txt	d41d8cd98f00b204e9800998ecf8427e	(from staged archive; same relative path)
+b73417f85d9ea106bc04ca7446b4dc41	43094	L3_cluster/scripts_clu1/tbpair/out_ys_pair/ys.txt	b73417f85d9ea106bc04ca7446b4dc41	(from staged archive; same relative path)
+df0462a18eddd44a75b4569a943939ad	180	L3_cluster/scripts_clu1/tbpair/out_ys_pair/ys.ys	df0462a18eddd44a75b4569a943939ad	(from staged archive; same relative path)
+d41d8cd98f00b204e9800998ecf8427e	0	L3_cluster/scripts_clu1/tbpair/out_full_bad/iv.txt	d41d8cd98f00b204e9800998ecf8427e	(from staged archive; same relative path)
+647c3b4eebd99cfb28dcb67ebaf46d0c	137	L3_cluster/scripts_clu1/tbpair/out_pair/iv.txt	647c3b4eebd99cfb28dcb67ebaf46d0c	(from staged archive; same relative path)
+7886186c8407fece090a4b8082b5b71b	148	L3_cluster/frozen/md5.txt	7886186c8407fece090a4b8082b5b71b	$NPU/frozen/clu_v1/md5.txt
+137d7d4280c8177f8ae338c52b6ab1ca	49	L3_cluster/key_config/area.txt	137d7d4280c8177f8ae338c52b6ab1ca	(from staged archive; same relative path)
+c9f30c600135dbbd69fb60052c807f62	1725	L3_cluster/key_config/config.mk	9a11e2ca3e7f62d625eb7794165d9cea	(from staged archive; same relative path)
+98e67e5c84971bf859c154420a350aa6	1194	L3_cluster/key_config/constraint.sdc	ea24215eafe2e191216a6b4fc3b87c78	(from staged archive; same relative path)
+8b8ad7d9b96b3fad1020084c95235203	998	L3_cluster/key_config/constraint_sta.sdc	87af912762041d306ea0bbd3e3a51012	(from staged archive; same relative path)
+044d5b4fcbc61ff891cf779500dbf53f	565	L3_cluster/key_config/guidediff.txt	044d5b4fcbc61ff891cf779500dbf53f	(from staged archive; same relative path)
+06e55c9e7d8c0114aaee13b9f7d24d02	1158	L3_cluster/key_config/libs.txt	06e55c9e7d8c0114aaee13b9f7d24d02	(from staged archive; same relative path)
+3ee8ca1724212ce5ee3240a041d3489d	121152	L3_cluster/key_config/sta_bc.txt	3ee8ca1724212ce5ee3240a041d3489d	(from staged archive; same relative path)
+2ad54c5b115bd35d1e5c1b79823047ef	123059	L3_cluster/key_config/sta_wc.txt	2ad54c5b115bd35d1e5c1b79823047ef	(from staged archive; same relative path)
+92c64ab84d605c433dd319925a656495	3002	L3_cluster/key_config/ppa/ppa.tcl	a5ea4ef5a44bcdfde7d5518f0b91e752	(from staged archive; same relative path)
+5b348db0c54a4681c046c732f9eff3ef	754	L3_cluster/key_config/ppa/pwr_clu_0.1.txt	5b348db0c54a4681c046c732f9eff3ef	(from staged archive; same relative path)
+91611afe9f3c098c8ffb1c5083fea5c5	754	L3_cluster/key_config/ppa/pwr_clu_0.2.txt	91611afe9f3c098c8ffb1c5083fea5c5	(from staged archive; same relative path)
+ed87fe246de2335f1ec7204adb8b48e9	766	L3_cluster/key_config/ppa/ttlibs.txt	ed87fe246de2335f1ec7204adb8b48e9	(from staged archive; same relative path)
+bc41405ce0cc640f941899d75f2a8557	967	L3_cluster/abstract/abs_ff.tcl	bc41405ce0cc640f941899d75f2a8557	$NPU/frozen/abstracts/abs_clu_v1/abs_ff.tcl
+d57058c52dd3cecf09e8074428db961a	1616	L3_cluster/abstract/abs_ff.txt	d57058c52dd3cecf09e8074428db961a	$NPU/frozen/abstracts/abs_clu_v1/abs_ff.txt
+2e3b01c6ba7c83939f0e984aebf31b77	3800	L3_cluster/abstract/abs_ss.tcl	f3e64c5f7888f6c17ccf98a78c485c54	$NPU/frozen/abstracts/abs_clu_v1/abs_ss.tcl
+431326c7c82c20e13ba4e912f725d05d	1290	L3_cluster/abstract/abs_tt.tcl	431326c7c82c20e13ba4e912f725d05d	$NPU/frozen/abstracts/abs_clu_v1/abs_tt.tcl
+7646cbf3bff3fa5e1e90bf1da27bbda8	1970	L3_cluster/abstract/abs_tt.txt	7646cbf3bff3fa5e1e90bf1da27bbda8	$NPU/frozen/abstracts/abs_clu_v1/abs_tt.txt
+d22e2a45528ee2a97c6fcbe64faa65f2	503	L3_cluster/abstract/all_ff.txt	d22e2a45528ee2a97c6fcbe64faa65f2	$NPU/frozen/abstracts/abs_clu_v1/all_ff.txt
+010a902adbd97c93faf050eb32d90699	503	L3_cluster/abstract/all_ss.txt	010a902adbd97c93faf050eb32d90699	$NPU/frozen/abstracts/abs_clu_v1/all_ss.txt
+c4bf8ef422e16952d9233d7f2c9e0d5a	787	L3_cluster/abstract/all_tt.txt	c4bf8ef422e16952d9233d7f2c9e0d5a	$NPU/frozen/abstracts/abs_clu_v1/all_tt.txt
+a4df879d23d0e77011a05607ef18e08b	1500	L3_cluster/abstract/etm_flat_ff.tcl	a4df879d23d0e77011a05607ef18e08b	$NPU/frozen/abstracts/abs_clu_v1/etm_flat_ff.tcl
+d1e81447ae99aaac905e9077a397d135	4345	L3_cluster/abstract/etm_flat_ff.txt	d1e81447ae99aaac905e9077a397d135	$NPU/frozen/abstracts/abs_clu_v1/etm_flat_ff.txt
+bef52c47c3393a6d82f7daf3fafc4408	1500	L3_cluster/abstract/etm_flat_ss.tcl	bef52c47c3393a6d82f7daf3fafc4408	$NPU/frozen/abstracts/abs_clu_v1/etm_flat_ss.tcl
+5663c667bd879d63af9b1297cb82212b	4357	L3_cluster/abstract/etm_flat_ss.txt	5663c667bd879d63af9b1297cb82212b	$NPU/frozen/abstracts/abs_clu_v1/etm_flat_ss.txt
+b3c1183a57ee75c6a7df354b2d7097f6	1536	L3_cluster/abstract/etm_lib_ff.tcl	b3c1183a57ee75c6a7df354b2d7097f6	$NPU/frozen/abstracts/abs_clu_v1/etm_lib_ff.tcl
+4cb2e657d03625378a1dba5b6e082a23	9403	L3_cluster/abstract/etm_lib_ff.txt	4cb2e657d03625378a1dba5b6e082a23	$NPU/frozen/abstracts/abs_clu_v1/etm_lib_ff.txt
+7b32011c81366cd7bff8b0e7cf368e31	1536	L3_cluster/abstract/etm_lib_ss.tcl	7b32011c81366cd7bff8b0e7cf368e31	$NPU/frozen/abstracts/abs_clu_v1/etm_lib_ss.tcl
+fe07c6dbf4003515381411faa5134f67	9419	L3_cluster/abstract/etm_lib_ss.txt	fe07c6dbf4003515381411faa5134f67	$NPU/frozen/abstracts/abs_clu_v1/etm_lib_ss.txt
+90808c87234392e5445631cc5ad95d62	2175	L3_cluster/abstract/etm_top.v	90808c87234392e5445631cc5ad95d62	$NPU/frozen/abstracts/abs_clu_v1/etm_top.v
+06e55c9e7d8c0114aaee13b9f7d24d02	1158	L3_cluster/abstract/libs_c.txt	06e55c9e7d8c0114aaee13b9f7d24d02	$NPU/frozen/abstracts/abs_clu_v1/libs_c.txt
+d422668b5b99acbca993f0c5b07405f9	407176	L3_cluster/abstract/npu_array.lef	d422668b5b99acbca993f0c5b07405f9	$NPU/frozen/abstracts/abs_clu_v1/npu_array.lef
+3252dc1d41403b7a58e0b358ca476de8	1534	L3_cluster/abstract/ports.txt	3252dc1d41403b7a58e0b358ca476de8	$NPU/frozen/abstracts/abs_clu_v1/ports.txt
+3a235b503fc75da16bf0f067fe2bbbc8	476	L3_cluster/abstract/std_ff.txt	3a235b503fc75da16bf0f067fe2bbbc8	$NPU/frozen/abstracts/abs_clu_v1/std_ff.txt
+640139354856426e051db4c5a7dd6f02	476	L3_cluster/abstract/std_ss.txt	640139354856426e051db4c5a7dd6f02	$NPU/frozen/abstracts/abs_clu_v1/std_ss.txt
+ed87fe246de2335f1ec7204adb8b48e9	766	L3_cluster/abstract/std_tt.txt	ed87fe246de2335f1ec7204adb8b48e9	$NPU/frozen/abstracts/abs_clu_v1/std_tt.txt
+ed87fe246de2335f1ec7204adb8b48e9	766	L3_cluster/abstract/ttlibs.txt	ed87fe246de2335f1ec7204adb8b48e9	$NPU/frozen/abstracts/abs_clu_v1/ttlibs.txt
+09d663314febcb85ba9e74f54ce8e9f1	5124	L2_tile/scripts_tileh12/lec10/lec10.py	79b4a531e839032fbce638b75c126247	(from staged archive; same relative path)
+b3ccf7319a3037db7a3406e9814cedcc	2469	L2_tile/scripts_tileh12/lec10/lec10.sh	284edd64a27920b29f6f24e6a79581b7	(from staged archive; same relative path)
+81bb4b89188b769ceb4bff68edd57592	14919	L2_tile/scripts_tileh12/tileh12/HISTORY_step_tile_h.txt	1887107667be953ff45c5411d92b8d82	(from staged archive; same relative path)
+e4ee56664cf924b2519cb3db1be6a37a	1815	L2_tile/scripts_tileh12/tileh12/cand.py	64ecf950ea7936654cb23daaf1290e51	(from staged archive; same relative path)
+e5eb520673b7378138da2c2d26311d8c	8654	L2_tile/scripts_tileh12/tileh12/chainplace.tcl	0b3c9e8554330c82c53fa65c69e137a9	(from staged archive; same relative path)
+fd0c90747bba346c011355f7e0f8e415	1877	L2_tile/scripts_tileh12/tileh12/ckdiag2.tcl	00c8e399ef36317b5fa8f36eac387cb4	(from staged archive; same relative path)
+698c307ad7d72310a7c7f824dd1bb9da	1741	L2_tile/scripts_tileh12/tileh12/ckdiag_h.tcl	9348959466e555aceee917f7264e5a0c	(from staged archive; same relative path)
+26618c8e8f47efff93e40d77f4bd38d1	730	L2_tile/scripts_tileh12/tileh12/ckside.py	b41728a8c5ce6be855a572cc6130a540	(from staged archive; same relative path)
+7f51513d1c0b4597c39eaf9cdac014e3	5129	L2_tile/scripts_tileh12/tileh12/clktrunk.tcl	df28d26b98cac4482074b461f4443d14	(from staged archive; same relative path)
+9c36ce6c0e31555eeb7cd2b0fa500958	6190	L2_tile/scripts_tileh12/tileh12/clktrunk10.tcl	7d46aa608d3eb59fe1438f16bc7d5455	(from staged archive; same relative path)
+eab3da8cc1267be814b98717d6a9407e	1314	L2_tile/scripts_tileh12/tileh12/cmpclk.py	b4f64e97de9a796b1093c381dfe4206b	(from staged archive; same relative path)
+0d115b920d682e893dffbb5d21794d66	32188	L2_tile/scripts_tileh12/tileh12/cp10.tcl	3b9ad4ce493eae392fe2bf7281bb9705	(from staged archive; same relative path)
+8a4e85826b7028ec00829448b080729b	18672	L2_tile/scripts_tileh12/tileh12/cp10_v10d.tcl	478ec1dfed0f10fa31b513398b93fef0	(from staged archive; same relative path)
+13a0c8f48057b1dfaebbe4be46f37547	1522	L2_tile/scripts_tileh12/tileh12/defclk.py	da5b735b765369869e4b23d74635309a	(from staged archive; same relative path)
+2865b0a695241379d400862c2f7c1dc2	1768	L2_tile/scripts_tileh12/tileh12/etmchk.py	f47bd5e6d44e4d76adee31b4427c87dd	(from staged archive; same relative path)
+43bdde1977fbfb42e5595744884b1ef6	1015	L2_tile/scripts_tileh12/tileh12/etmchk.tcl	dd9f12a49f8989db6f5c575b0d591dca	(from staged archive; same relative path)
+f29071dda2adf5072edf25d9d01c5880	1568	L2_tile/scripts_tileh12/tileh12/groupsta.tcl	7ffe86188aa48776a69d6c7756803e9e	(from staged archive; same relative path)
+0a5102dd9dd03b14c6592c7f252ce294	6090	L2_tile/scripts_tileh12/tileh12/grtexp.sh	2d78321438b9b443a644a8b71cab0d67	(from staged archive; same relative path)
+a41a0f80c750ca87cc119f70d80af718	5278	L2_tile/scripts_tileh12/tileh12/gsta11.sh	012c815c0786add8ecacb273d25c4987	(from staged archive; same relative path)
+ac3720f2ac657f48a172982acbb7dc71	2500	L2_tile/scripts_tileh12/tileh12/heur.py	e88a64674876473e2e2037805f436f04	(from staged archive; same relative path)
+ae32d2c3ff880d052403af6af22c8be6	1042	L2_tile/scripts_tileh12/tileh12/hier_ff.py	6c0ea9d1e7bdd196c46be88586321fa9	(from staged archive; same relative path)
+220b395885dd0d90dd8d2924ad73b539	1162	L2_tile/scripts_tileh12/tileh12/holddiag.tcl	c627531c03234d2b1e7f9b3bb8e427ec	(from staged archive; same relative path)
+ca05f6f1da39fab136ec0015430167dd	626	L2_tile/scripts_tileh12/tileh12/latcorner.py	747bcb7e6f679e1fc6cb7ad3a87120ea	(from staged archive; same relative path)
+a5521d61318b9beea6d386c0f6fe3cba	911	L2_tile/scripts_tileh12/tileh12/latcorner.tcl	f0442c85a41b14d959eb4f4d00f54cfa	(from staged archive; same relative path)
+653b92267666e02d7877d6f3c1c4acd2	1414	L2_tile/scripts_tileh12/tileh12/lefpins.py	9fad983428559d99e65d90a728a4b37d	(from staged archive; same relative path)
+92d7b20e64670eeb90b916c33348cec3	1937	L2_tile/scripts_tileh12/tileh12/mdly.tcl	b46359dac09a7dd1d352ce60cfeb0320	(from staged archive; same relative path)
+1f02e4268b615cb40ca802a5591e9ffd	13340	L2_tile/scripts_tileh12/tileh12/npu_tile.v	2a1f7a3b427e8c3dcf3172236e1276db	(from staged archive; same relative path)
+777414a32c3234b2a877049c4e8fbd1b	8832	L2_tile/scripts_tileh12/tileh12/npu_tile_v5.v	4dd62c7de6b87aa37c46f8fa0e9b20db	(from staged archive; same relative path)
+b1bafb9fa0202efddd256fc0e3d8c7c6	9263	L2_tile/scripts_tileh12/tileh12/npu_tile_v6.v	57db419d2e2330796165bb2489cfb84b	(from staged archive; same relative path)
+a9abfbc75665ac60cc45635c7182cada	1807	L2_tile/scripts_tileh12/tileh12/pdnchk_only.tcl	1fb5ce4ffaad8e3ee1469c4dbc812c40	(from staged archive; same relative path)
+e4c80742d7a2a9a57d11048b59bf7357	12747	L2_tile/scripts_tileh12/tileh12/pinplan.py	a2655a85e2afccfd3c9b37f100def94c	(from staged archive; same relative path)
+301773a8412807bfa4ccb87abf3fae8e	13090	L2_tile/scripts_tileh12/tileh12/plan.tcl	bcb9b421fe40705b464fd0c414a8f3b0	(from staged archive; same relative path)
+3d6895ec555e2369d44620309640126d	9612	L2_tile/scripts_tileh12/tileh12/plan_v9d.tcl	f0971b007bdf99f38bc2c6032616af2f	(from staged archive; same relative path)
+809ac48eea8102f06a5554776e3c549f	10286	L2_tile/scripts_tileh12/tileh12/plan_v9e.tcl	4b9d015efd39bae4f320552bbc443ef6	(from staged archive; same relative path)
+5d8121a2970bd4eeb89ad6f97aee464a	1258	L2_tile/scripts_tileh12/tileh12/postdiag.tcl	90945d57af712b4fb954f9b58c360036	(from staged archive; same relative path)
+03ba07e003c647526313e2c1c61243c1	652	L2_tile/scripts_tileh12/tileh12/postpath.tcl	0d7f0238273ea6e723da681bd6921795	(from staged archive; same relative path)
+98361192c9220b75666dfdd2808685df	1148	L2_tile/scripts_tileh12/tileh12/rccal.tcl	2125486e9fb66a642014e5c8147cf0e2	(from staged archive; same relative path)
+2e13f1957a1b730c22b8790a6948195d	885	L2_tile/scripts_tileh12/tileh12/smoke6.tcl	0513a80e02a1f528a6dacbbda084a2d8	(from staged archive; same relative path)
+0e52d812201924ac439bd4ccf1eda495	1023	L2_tile/scripts_tileh12/tileh12/smoke9.sh	854a67a5894a19f7f14f20058d825a71	(from staged archive; same relative path)
+4a31976a569d7efe6f39be1881676f7a	1579	L2_tile/scripts_tileh12/tileh12/smoke9.tcl	d68b433085efec7994da9e4199c327a7	(from staged archive; same relative path)
+aa39323ccbbf99ecbec189bbb41a9925	9061	L2_tile/scripts_tileh12/tileh12/step_eco11.sh	f7fd608fe91802e01fe26aa177b5ca71	(from staged archive; same relative path)
+adfd99fbf0cdc634152ceed5efe34c5e	13719	L2_tile/scripts_tileh12/tileh12/step_eco12.sh	6f69705f83513cd3a353a92cad7ed678	(from staged archive; same relative path)
+b849b4369abc9c3494a17ad4ace4541a	11330	L2_tile/scripts_tileh12/tileh12/step_eco13.sh	068f3508373eea5c6c134bd8c4d8d863	(from staged archive; same relative path)
+5bd5053b1b524b360ae5556e28a4bd71	43044	L2_tile/scripts_tileh12/tileh12/step_tile_h.sh	96a5372ecd32712d70096b6afe81c784	(from staged archive; same relative path)
+8c089f90c9ef3a6179bc27ac67d11991	36998	L2_tile/scripts_tileh12/tileh12/step_tile_h_v7b.sh	a85be0c10f47b8306eb6c8ca09d1acf5	(from staged archive; same relative path)
+711d7e95fd1bd03e1236efc13cef2869	40404	L2_tile/scripts_tileh12/tileh12/step_tile_h_v8.sh	2b1d1a58c3abc5a54362b2af11012216	(from staged archive; same relative path)
+91fb9c2fd3d55ff176888fff48403478	45915	L2_tile/scripts_tileh12/tileh12/step_tile_h_v9e.sh	5bf220c215f6dad598eb4ccd4555620a	(from staged archive; same relative path)
+0ba033fb3a8877d8bbc62790ea9c120a	4375	L2_tile/scripts_tileh12/tileh12/tile_pins.py	818b300cad6e8d5494b93bad1b2798ec	(from staged archive; same relative path)
+227e25b1d260d54764dc4f207bff19eb	1552	L2_tile/scripts_tileh12/tileh12/udlchk.tcl	a8137007ee0c855eb8ce05f0f409ae2b	(from staged archive; same relative path)
+82c29e8d2698eaf116cfd4b6961ea206	3069	L2_tile/scripts_tileh12/fin10/fin10.sh	d53b618f915798a8281d311ca1fc4885	(from staged archive; same relative path)
+f282187fe6a9d7a2a2a4c969efa5a464	595	L2_tile/scripts_tileh12/fin10/rcx10.tcl	f38c7df18a2d6bb8385597aa1b0ece5b	(from staged archive; same relative path)
+81bb4b89188b769ceb4bff68edd57592	14919	L2_tile/scripts_tileh12/tileh11g/HISTORY_step_tile_h.txt	1887107667be953ff45c5411d92b8d82	(from staged archive; same relative path)
+e4ee56664cf924b2519cb3db1be6a37a	1815	L2_tile/scripts_tileh12/tileh11g/cand.py	64ecf950ea7936654cb23daaf1290e51	(from staged archive; same relative path)
+e5eb520673b7378138da2c2d26311d8c	8654	L2_tile/scripts_tileh12/tileh11g/chainplace.tcl	0b3c9e8554330c82c53fa65c69e137a9	(from staged archive; same relative path)
+fd0c90747bba346c011355f7e0f8e415	1877	L2_tile/scripts_tileh12/tileh11g/ckdiag2.tcl	00c8e399ef36317b5fa8f36eac387cb4	(from staged archive; same relative path)
+698c307ad7d72310a7c7f824dd1bb9da	1741	L2_tile/scripts_tileh12/tileh11g/ckdiag_h.tcl	9348959466e555aceee917f7264e5a0c	(from staged archive; same relative path)
+26618c8e8f47efff93e40d77f4bd38d1	730	L2_tile/scripts_tileh12/tileh11g/ckside.py	b41728a8c5ce6be855a572cc6130a540	(from staged archive; same relative path)
+7f51513d1c0b4597c39eaf9cdac014e3	5129	L2_tile/scripts_tileh12/tileh11g/clktrunk.tcl	df28d26b98cac4482074b461f4443d14	(from staged archive; same relative path)
+9c36ce6c0e31555eeb7cd2b0fa500958	6190	L2_tile/scripts_tileh12/tileh11g/clktrunk10.tcl	7d46aa608d3eb59fe1438f16bc7d5455	(from staged archive; same relative path)
+eab3da8cc1267be814b98717d6a9407e	1314	L2_tile/scripts_tileh12/tileh11g/cmpclk.py	b4f64e97de9a796b1093c381dfe4206b	(from staged archive; same relative path)
+5cd36e084cad50ccea5b7e9dd1b913c9	31147	L2_tile/scripts_tileh12/tileh11g/cp10.tcl	614f5291ad0f0b4f31b9546b96341845	(from staged archive; same relative path)
+8a4e85826b7028ec00829448b080729b	18672	L2_tile/scripts_tileh12/tileh11g/cp10_v10d.tcl	478ec1dfed0f10fa31b513398b93fef0	(from staged archive; same relative path)
+13a0c8f48057b1dfaebbe4be46f37547	1522	L2_tile/scripts_tileh12/tileh11g/defclk.py	da5b735b765369869e4b23d74635309a	(from staged archive; same relative path)
+2865b0a695241379d400862c2f7c1dc2	1768	L2_tile/scripts_tileh12/tileh11g/etmchk.py	f47bd5e6d44e4d76adee31b4427c87dd	(from staged archive; same relative path)
+43bdde1977fbfb42e5595744884b1ef6	1015	L2_tile/scripts_tileh12/tileh11g/etmchk.tcl	dd9f12a49f8989db6f5c575b0d591dca	(from staged archive; same relative path)
+f29071dda2adf5072edf25d9d01c5880	1568	L2_tile/scripts_tileh12/tileh11g/groupsta.tcl	7ffe86188aa48776a69d6c7756803e9e	(from staged archive; same relative path)
+a41a0f80c750ca87cc119f70d80af718	5278	L2_tile/scripts_tileh12/tileh11g/gsta11.sh	012c815c0786add8ecacb273d25c4987	(from staged archive; same relative path)
+ac3720f2ac657f48a172982acbb7dc71	2500	L2_tile/scripts_tileh12/tileh11g/heur.py	e88a64674876473e2e2037805f436f04	(from staged archive; same relative path)
+ae32d2c3ff880d052403af6af22c8be6	1042	L2_tile/scripts_tileh12/tileh11g/hier_ff.py	6c0ea9d1e7bdd196c46be88586321fa9	(from staged archive; same relative path)
+220b395885dd0d90dd8d2924ad73b539	1162	L2_tile/scripts_tileh12/tileh11g/holddiag.tcl	c627531c03234d2b1e7f9b3bb8e427ec	(from staged archive; same relative path)
+ca05f6f1da39fab136ec0015430167dd	626	L2_tile/scripts_tileh12/tileh11g/latcorner.py	747bcb7e6f679e1fc6cb7ad3a87120ea	(from staged archive; same relative path)
+a5521d61318b9beea6d386c0f6fe3cba	911	L2_tile/scripts_tileh12/tileh11g/latcorner.tcl	f0442c85a41b14d959eb4f4d00f54cfa	(from staged archive; same relative path)
+653b92267666e02d7877d6f3c1c4acd2	1414	L2_tile/scripts_tileh12/tileh11g/lefpins.py	9fad983428559d99e65d90a728a4b37d	(from staged archive; same relative path)
+92d7b20e64670eeb90b916c33348cec3	1937	L2_tile/scripts_tileh12/tileh11g/mdly.tcl	b46359dac09a7dd1d352ce60cfeb0320	(from staged archive; same relative path)
+1f02e4268b615cb40ca802a5591e9ffd	13340	L2_tile/scripts_tileh12/tileh11g/npu_tile.v	2a1f7a3b427e8c3dcf3172236e1276db	(from staged archive; same relative path)
+777414a32c3234b2a877049c4e8fbd1b	8832	L2_tile/scripts_tileh12/tileh11g/npu_tile_v5.v	4dd62c7de6b87aa37c46f8fa0e9b20db	(from staged archive; same relative path)
+b1bafb9fa0202efddd256fc0e3d8c7c6	9263	L2_tile/scripts_tileh12/tileh11g/npu_tile_v6.v	57db419d2e2330796165bb2489cfb84b	(from staged archive; same relative path)
+1f3ce558b44657ab601be39f5c2233eb	3666	L2_tile/scripts_tileh12/tileh11g/ocv11.sh	7d0b261d65a5c91cc1780398825a6207	(from staged archive; same relative path)
+a9abfbc75665ac60cc45635c7182cada	1807	L2_tile/scripts_tileh12/tileh11g/pdnchk_only.tcl	1fb5ce4ffaad8e3ee1469c4dbc812c40	(from staged archive; same relative path)
+e4c80742d7a2a9a57d11048b59bf7357	12747	L2_tile/scripts_tileh12/tileh11g/pinplan.py	a2655a85e2afccfd3c9b37f100def94c	(from staged archive; same relative path)
+301773a8412807bfa4ccb87abf3fae8e	13090	L2_tile/scripts_tileh12/tileh11g/plan.tcl	bcb9b421fe40705b464fd0c414a8f3b0	(from staged archive; same relative path)
+3d6895ec555e2369d44620309640126d	9612	L2_tile/scripts_tileh12/tileh11g/plan_v9d.tcl	f0971b007bdf99f38bc2c6032616af2f	(from staged archive; same relative path)
+809ac48eea8102f06a5554776e3c549f	10286	L2_tile/scripts_tileh12/tileh11g/plan_v9e.tcl	4b9d015efd39bae4f320552bbc443ef6	(from staged archive; same relative path)
+5d8121a2970bd4eeb89ad6f97aee464a	1258	L2_tile/scripts_tileh12/tileh11g/postdiag.tcl	90945d57af712b4fb954f9b58c360036	(from staged archive; same relative path)
+03ba07e003c647526313e2c1c61243c1	652	L2_tile/scripts_tileh12/tileh11g/postpath.tcl	0d7f0238273ea6e723da681bd6921795	(from staged archive; same relative path)
+98361192c9220b75666dfdd2808685df	1148	L2_tile/scripts_tileh12/tileh11g/rccal.tcl	2125486e9fb66a642014e5c8147cf0e2	(from staged archive; same relative path)
+2e13f1957a1b730c22b8790a6948195d	885	L2_tile/scripts_tileh12/tileh11g/smoke6.tcl	0513a80e02a1f528a6dacbbda084a2d8	(from staged archive; same relative path)
+0e52d812201924ac439bd4ccf1eda495	1023	L2_tile/scripts_tileh12/tileh11g/smoke9.sh	854a67a5894a19f7f14f20058d825a71	(from staged archive; same relative path)
+4a31976a569d7efe6f39be1881676f7a	1579	L2_tile/scripts_tileh12/tileh11g/smoke9.tcl	d68b433085efec7994da9e4199c327a7	(from staged archive; same relative path)
+aa39323ccbbf99ecbec189bbb41a9925	9061	L2_tile/scripts_tileh12/tileh11g/step_eco11.sh	f7fd608fe91802e01fe26aa177b5ca71	(from staged archive; same relative path)
+ebd48eaf2487630e2728cde4d7cd30e5	13091	L2_tile/scripts_tileh12/tileh11g/step_eco12.sh	773e0b674cdda44ef6f2891e43223b61	(from staged archive; same relative path)
+616e353c28ac8edcd4069995b3716d7d	40397	L2_tile/scripts_tileh12/tileh11g/step_tile_h.sh	8f9903209f79575cc34876cd1c6320e1	(from staged archive; same relative path)
+8c089f90c9ef3a6179bc27ac67d11991	36998	L2_tile/scripts_tileh12/tileh11g/step_tile_h_v7b.sh	a85be0c10f47b8306eb6c8ca09d1acf5	(from staged archive; same relative path)
+711d7e95fd1bd03e1236efc13cef2869	40404	L2_tile/scripts_tileh12/tileh11g/step_tile_h_v8.sh	2b1d1a58c3abc5a54362b2af11012216	(from staged archive; same relative path)
+91fb9c2fd3d55ff176888fff48403478	45915	L2_tile/scripts_tileh12/tileh11g/step_tile_h_v9e.sh	5bf220c215f6dad598eb4ccd4555620a	(from staged archive; same relative path)
+0ba033fb3a8877d8bbc62790ea9c120a	4375	L2_tile/scripts_tileh12/tileh11g/tile_pins.py	818b300cad6e8d5494b93bad1b2798ec	(from staged archive; same relative path)
+227e25b1d260d54764dc4f207bff19eb	1552	L2_tile/scripts_tileh12/tileh11g/udlchk.tcl	a8137007ee0c855eb8ce05f0f409ae2b	(from staged archive; same relative path)
+47a38d59f5078a60ff09da8b6f4766e5	9410	L2_tile/scripts_pair1/pairtrunk.tcl	f8f19743360f5188cf2b5bb9031b4435	(server copy, collect_missing.sh / miss.tgz)
+84f8e9756a1f632a9a203a49698b04cd	11876	L2_tile/scripts_pair1/step_eco_pair.sh	3e890cd4baaefd2f7c5a70c724174428	(server copy, collect_missing.sh / miss.tgz)
+4579d67d75ca79ca9cfb3adc74a02cc1	43678	L2_tile/scripts_pair1/step_pair.sh	ddfb5dc66ee9162e869f5ae18eaab598	(server copy, collect_missing.sh / miss.tgz)
+09d663314febcb85ba9e74f54ce8e9f1	5124	L2_tile/lec10/lec10.py	79b4a531e839032fbce638b75c126247	$NPU/jobs/lec10/lec10.py
+b3ccf7319a3037db7a3406e9814cedcc	2469	L2_tile/lec10/lec10.sh	284edd64a27920b29f6f24e6a79581b7	$NPU/jobs/lec10/lec10.sh
+bcdc586a9a8a776af23df4b68485a60e	1720	L2_tile/key_config/config.mk	4a261c6bf8f9f3691e1748dd9b4a51d6	(from staged archive; same relative path)
+ed22b5789e1fd945c116d90ed1ee88da	1588	L2_tile/key_config/constraint_sta.sdc	797f63d596014a040af7efcf04b9b817	(from staged archive; same relative path)
+b8ad40b399673d5ad69dd0abaa588557	3639	L2_tile/key_config/eco13.tcl	00986d5219e5c276c76a86e9e32e7882	(from staged archive; same relative path)
+bc1257beef12727056d05ca01511bed3	1160	L2_tile/key_config/libs.txt	bc1257beef12727056d05ca01511bed3	(from staged archive; same relative path)
+da8cf0d6e948eca09bdbcfe7d643662b	6031	L2_tile/key_config/sta_bc.txt	da8cf0d6e948eca09bdbcfe7d643662b	(from staged archive; same relative path)
+05a2d32785dc0923276f6d8526dfba68	5333	L2_tile/key_config/sta_wc.txt	05a2d32785dc0923276f6d8526dfba68	(from staged archive; same relative path)
+42832182bf915aa036519a93a2d8d057	963	L2_tile/abstract/abs_ff.tcl	42832182bf915aa036519a93a2d8d057	$NPU/frozen/abstracts/abs_tile_v13/abs_ff.tcl
+d57058c52dd3cecf09e8074428db961a	1616	L2_tile/abstract/abs_ff.txt	d57058c52dd3cecf09e8074428db961a	$NPU/frozen/abstracts/abs_tile_v13/abs_ff.txt
+ab0e8273ebbd055b115faafd05ab82c9	1755	L2_tile/abstract/abs_ss.tcl	ab0e8273ebbd055b115faafd05ab82c9	$NPU/frozen/abstracts/abs_tile_v13/abs_ss.tcl
+033099a94931b675f5d8f17b56799699	1754	L2_tile/abstract/abs_ss.txt	033099a94931b675f5d8f17b56799699	$NPU/frozen/abstracts/abs_tile_v13/abs_ss.txt
+74a4614e40afe41a81fc9400188bc6a9	1286	L2_tile/abstract/abs_tt.tcl	74a4614e40afe41a81fc9400188bc6a9	$NPU/frozen/abstracts/abs_tile_v13/abs_tt.tcl
+7646cbf3bff3fa5e1e90bf1da27bbda8	1970	L2_tile/abstract/abs_tt.txt	7646cbf3bff3fa5e1e90bf1da27bbda8	$NPU/frozen/abstracts/abs_tile_v13/abs_tt.txt
+bc1257beef12727056d05ca01511bed3	1160	L2_tile/abstract/libs_t.txt	bc1257beef12727056d05ca01511bed3	$NPU/frozen/abstracts/abs_tile_v13/libs_t.txt
+5ece112ef5635dc369f431ff6e3fb8a4	566983	L2_tile/abstract/npu_tile.lef	5ece112ef5635dc369f431ff6e3fb8a4	$NPU/frozen/abstracts/abs_tile_v13/npu_tile.lef
+e7d73fb1183b4dcef5e12163e4c155a6	2317	L2_tile/gds_merge/gds11.sh	5592ba29c0f0065f29470be8e3d10745	$NPU/jobs/tt11/gds11.sh
+7ba52ccf7147a11ab4c4553d3e86c4e2	4065	L2_tile/gds_merge/lefpins11.py	931c8eef3534a6522a460683531d6776	$NPU/jobs/tt11/lefpins11.py
+e0cbba49625626d42d03507bb15d80b9	3832	L2_tile/gds_merge/m9use.py	755dd00450b2bdb29c600be1f641a825	$NPU/jobs/tt11/m9use.py
+290f8db62cd21d2535f399e50e7e6c8d	5311	L2_tile/gds_merge/netroute.py	998e331a063c2768b625ca7118b46c91	$NPU/jobs/tt11/netroute.py
+3d9bc4be357b2ec8d77360dd663655b9	5010	L2_tile/gds_merge/step_tabs11.sh	58a379b76584d9b2b111acaf39d93077	$NPU/jobs/tt11/step_tabs11.sh
+f4132c72f5c844addd81d2d8386a225b	6903	L2_tile/gds_merge/step_tt11.sh	92b43afa3cf509aebd4c5d6f14437d32	$NPU/jobs/tt11/step_tt11.sh
+2bf7df4d2af87e672de4af4609ed2c07	36342	L2_tile/tilev13/2_orfs.txt	2bf7df4d2af87e672de4af4609ed2c07	$SCR/tilev13/2_orfs.txt
+10d63310c899d217f09eff21e14c2547	16	L2_tile/tilev13/area.txt	10d63310c899d217f09eff21e14c2547	$SCR/tilev13/area.txt
+15d877e9e197f758d684ec124db71f30	8676	L2_tile/tilev13/chainplace.tcl	0842d9c0ef97a5279b4b434a06522423	$SCR/tilev13/chainplace.tcl
+b4abf255f8179d1e5fbdf2d8395e5dd3	6270	L2_tile/tilev13/chk.txt	b4abf255f8179d1e5fbdf2d8395e5dd3	$SCR/tilev13/chk.txt
+16efc7ecc0d2ca4b41c4040cd304f8b3	3701	L2_tile/tilev13/ckdiag.tcl	2361941569a290b853ddcebe9d5a275b	$SCR/tilev13/ckdiag.tcl
+af788adb5c9861c39238ca359cadc383	488	L2_tile/tilev13/clkrc.tcl	3749ecf33edcb3119aa886d4618835ff	$SCR/tilev13/clkrc.tcl
+9c36ce6c0e31555eeb7cd2b0fa500958	6190	L2_tile/tilev13/clktrunk.tcl	7d46aa608d3eb59fe1438f16bc7d5455	$SCR/tilev13/clktrunk.tcl
+bcdc586a9a8a776af23df4b68485a60e	1720	L2_tile/tilev13/config.mk	4a261c6bf8f9f3691e1748dd9b4a51d6	$SCR/tilev13/config.mk
+df23ae4a3e67ab4a98894df7199a287b	1771	L2_tile/tilev13/constraint.sdc	72af7d0e209ce36a617f2bf131d5a17f	$SCR/tilev13/constraint.sdc
+ed22b5789e1fd945c116d90ed1ee88da	1588	L2_tile/tilev13/constraint_sta.sdc	797f63d596014a040af7efcf04b9b817	$SCR/tilev13/constraint_sta.sdc
+a61263ea1af9ca1d0af660f060c729d7	30343	L2_tile/tilev13/cp10.tcl	bfd972bc81e7751ec1afae4740557ed5	$SCR/tilev13/cp10.tcl
+172e6f60b4937ae348e522d631de3fde	26	L2_tile/tilev13/ctshelp.tcl	172e6f60b4937ae348e522d631de3fde	$SCR/tilev13/ctshelp.tcl
+6056e02bb83ac2e0658b1792fa4506d2	689	L2_tile/tilev13/ctshelp.txt	6056e02bb83ac2e0658b1792fa4506d2	$SCR/tilev13/ctshelp.txt
+5a432cbf9ac2da05b27247963a2699d6	2681	L2_tile/tilev13/eco.tcl	5a432cbf9ac2da05b27247963a2699d6	$SCR/tilev13/eco.tcl
+b8ad40b399673d5ad69dd0abaa588557	3639	L2_tile/tilev13/eco13.tcl	00986d5219e5c276c76a86e9e32e7882	$SCR/tilev13/eco13.tcl
+9d2332ab92628a2243d7312df4c876d6	290	L2_tile/tilev13/fastroute_platform.tcl	9d2332ab92628a2243d7312df4c876d6	$SCR/tilev13/fastroute_platform.tcl
+4a5c7743a03db63d122b772769af6509	512	L2_tile/tilev13/fastroute_tile.tcl	61b6701dbdfea16ba7255105d86e8c64	$SCR/tilev13/fastroute_tile.tcl
+338bc15e648e729ceb2effbd25e916f9	182	L2_tile/tilev13/frt.txt	338bc15e648e729ceb2effbd25e916f9	$SCR/tilev13/frt.txt
+6fb69e2e086755dd26d5c6b1eca23f7a	2717	L2_tile/tilev13/gds11.txt	6fb69e2e086755dd26d5c6b1eca23f7a	$SCR/tilev13/gds11.txt
+11417d0b93f2539b974d3e7bacdedad9	425	L2_tile/tilev13/guidediff.txt	11417d0b93f2539b974d3e7bacdedad9	$SCR/tilev13/guidediff.txt
+067395c96be7b44593de23e2be912e4f	804	L2_tile/tilev13/hooks.txt	067395c96be7b44593de23e2be912e4f	$SCR/tilev13/hooks.txt
+abc9f1bc62cb0094d29c9a79fa5ca227	336789	L2_tile/tilev13/io_pins.tcl	abc9f1bc62cb0094d29c9a79fa5ca227	$SCR/tilev13/io_pins.tcl
+bc1257beef12727056d05ca01511bed3	1160	L2_tile/tilev13/libs.txt	bc1257beef12727056d05ca01511bed3	$SCR/tilev13/libs.txt
+bc1257beef12727056d05ca01511bed3	1160	L2_tile/tilev13/libs_gsta.txt	bc1257beef12727056d05ca01511bed3	$SCR/tilev13/libs_gsta.txt
+16063955b796f4d4340affff2425c63b	67	L2_tile/tilev13/macro_place.tcl	16063955b796f4d4340affff2425c63b	$SCR/tilev13/macro_place.tcl
+92d7b20e64670eeb90b916c33348cec3	1937	L2_tile/tilev13/mdly.tcl	b46359dac09a7dd1d352ce60cfeb0320	$SCR/tilev13/mdly.tcl
+1f02e4268b615cb40ca802a5591e9ffd	13340	L2_tile/tilev13/npu_tile.v	2a1f7a3b427e8c3dcf3172236e1276db	$SCR/tilev13/npu_tile.v
+66715c9b2d2075b6d4001815ddd4901b	1562	L2_tile/tilev13/ocv_bc.tcl	990a4bf50a7dd854c6be3cae8822ef80	$SCR/tilev13/ocv_bc.tcl
+a6554299020d68553be98aa75730eeb1	1562	L2_tile/tilev13/ocv_wc.tcl	586dd845e9e84ddd6a415872a6935503	$SCR/tilev13/ocv_wc.tcl
+3f9d7da7a381f48da10de88956650848	1663	L2_tile/tilev13/pdn_tile.tcl	0651db9fe9e04dcd73513f279dd48bd8	$SCR/tilev13/pdn_tile.tcl
+a9abfbc75665ac60cc45635c7182cada	1807	L2_tile/tilev13/pdnchk.tcl	1fb5ce4ffaad8e3ee1469c4dbc812c40	$SCR/tilev13/pdnchk.tcl
+ecc55123cf65ee6623564d470e389450	356	L2_tile/tilev13/pins.tcl	ecc55123cf65ee6623564d470e389450	$SCR/tilev13/pins.tcl
+d41d8cd98f00b204e9800998ecf8427e	0	L2_tile/tilev13/pins.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/tilev13/pins.txt
+eb21bd18bcfe2a7bd59499399fd5fa6f	85941	L2_tile/tilev13/pins_placed.txt	eb21bd18bcfe2a7bd59499399fd5fa6f	$SCR/tilev13/pins_placed.txt
+301773a8412807bfa4ccb87abf3fae8e	13090	L2_tile/tilev13/plan.tcl	bcb9b421fe40705b464fd0c414a8f3b0	$SCR/tilev13/plan.tcl
+98361192c9220b75666dfdd2808685df	1148	L2_tile/tilev13/rccal.tcl	2125486e9fb66a642014e5c8147cf0e2	$SCR/tilev13/rccal.tcl
+f282187fe6a9d7a2a2a4c969efa5a464	595	L2_tile/tilev13/rcx10.tcl	f38c7df18a2d6bb8385597aa1b0ece5b	$SCR/tilev13/rcx10.tcl
+272082100c498db9ee58e006896a9e7d	80	L2_tile/tilev13/resize_hook.tcl	272082100c498db9ee58e006896a9e7d	$SCR/tilev13/resize_hook.tcl
+45c2acbf1d3300f708be42ca978a8f56	426	L2_tile/tilev13/sigrc.tcl	a493b23b6c149dbec2bbcf291b5770b4	$SCR/tilev13/sigrc.tcl
+63687730e5264c36a9b89ee6643b1252	5194	L2_tile/tilev13/sta6.sh	92c625e9dccbfd20b80c16893020beac	$SCR/tilev13/sta6.sh
+f0f3dbabbdb93c1cec766c548bc506c8	1971	L2_tile/tilev13/sta_bc.tcl	f0f3dbabbdb93c1cec766c548bc506c8	$SCR/tilev13/sta_bc.tcl
+da8cf0d6e948eca09bdbcfe7d643662b	6031	L2_tile/tilev13/sta_bc.txt	da8cf0d6e948eca09bdbcfe7d643662b	$SCR/tilev13/sta_bc.txt
+fda51c6e6ab34bd536a9f32993133e76	1971	L2_tile/tilev13/sta_wc.tcl	fda51c6e6ab34bd536a9f32993133e76	$SCR/tilev13/sta_wc.tcl
+05a2d32785dc0923276f6d8526dfba68	5333	L2_tile/tilev13/sta_wc.txt	05a2d32785dc0923276f6d8526dfba68	$SCR/tilev13/sta_wc.txt
+1998b510c7d8bae196d005150f0867d4	249	L2_tile/tilev13/vars.txt	1998b510c7d8bae196d005150f0867d4	$SCR/tilev13/vars.txt
+e886812cd0f69d2c75d033b3566f3682	4538	L2_tile/scripts_misc/clktrunk_t.tcl	4618b7e3eb91ce7b5c34b0656649c070	(server copy, collect_missing.sh / miss.tgz)
+ea9141ec2f236d1b4248b494dc78875e	7135	L0_rtl/gemm/array_ov3.v	64af69dedc16598436406cf57bec3c1e	$NPU/release_v1/L1_hardblock/source_chain/rtl_8f50fa5/array_ov3.v
+5f09565c1ddbfb4cc705a22b78220bb3	5644	L0_rtl/gemm/array_sk3.v	fd7fb1b3e4d0f71de290425d8add5124	$NPU/release_v1/L1_hardblock/source_chain/rtl_8f50fa5/array_sk3.v
+aa0154187b5c8ea58482a23b49ee862c	34596	L0_rtl/gemm/gemm_top5.v	e43aecfccecf0223d55744a254e59ae5	$NPU/release_v1/L1_hardblock/source_chain/rtl_8f50fa5/gemm_top5.v
+babc74ff01c39a50f8cbfcb79e826172	15146	L0_rtl/gemm/outfuse3.v	0f80d9e8db9a6b97dc53c800bd563541	$NPU/release_v1/L1_hardblock/source_chain/rtl_8f50fa5/outfuse3.v
+05794ee3cf9529ff71e6852362066e3b	4019	L0_rtl/gemm/tile5.v	152291a03fc4aea62f4285b973305bd9	$NPU/release_v1/L1_hardblock/source_chain/rtl_8f50fa5/tile5.v
+066bbd839f1bcbd2fdd5ad95a95847a9	26707	L0_rtl/gemm/syn/run_syn.py	543439f89f4426d5b45e7d104381927b	$NPU/release_v1/L1_hardblock/source_chain/rtl_8f50fa5/syn/run_syn.py
+c32b5c89f88b3eb78730ed808c297eee	1292	L0_rtl/gemm/syn_patches/addscale.py	53e30606ecea659c8266f7b929516232	$SCR/v12/resyn/addscale.py
+30aa26714083b1314ea975f8ba1ce414	857	L0_rtl/gemm/syn_patches/addvw4.py	2f914e2ae96d67baa04f2e5a843c076a	$SCR/v12/resyn/addvw4.py
+b74168d896dfcdde69f5be9c27cadc92	126	L0_rtl/repo_8f50fa5/.gitignore	b74168d896dfcdde69f5be9c27cadc92	$NPU/chip3 @ git 8f50fa5:.gitignore
+9a910902b1d89802c03ecfc6c0499801	925	L0_rtl/repo_8f50fa5/Makefile.b0	9a910902b1d89802c03ecfc6c0499801	$NPU/chip3 @ git 8f50fa5:Makefile.b0
+105b860b1d90714a0886aeab02638b44	638	L0_rtl/repo_8f50fa5/Makefile.blk	105b860b1d90714a0886aeab02638b44	$NPU/chip3 @ git 8f50fa5:Makefile.blk
+102ec5e2eee0aa0ca0b33a2d307a50eb	326	L0_rtl/repo_8f50fa5/Makefile.da	102ec5e2eee0aa0ca0b33a2d307a50eb	$NPU/chip3 @ git 8f50fa5:Makefile.da
+c87b448552a3bc8527791fd60967d327	420	L0_rtl/repo_8f50fa5/Makefile.dam	c87b448552a3bc8527791fd60967d327	$NPU/chip3 @ git 8f50fa5:Makefile.dam
+6dde09e62026c3cf791aa6eb7115be14	537	L0_rtl/repo_8f50fa5/Makefile.dc	6dde09e62026c3cf791aa6eb7115be14	$NPU/chip3 @ git 8f50fa5:Makefile.dc
+975f73fb477fa81f96f56bfe54b54fd5	571	L0_rtl/repo_8f50fa5/Makefile.gdc	975f73fb477fa81f96f56bfe54b54fd5	$NPU/chip3 @ git 8f50fa5:Makefile.gdc
+b962298371d4c8c11e74c875d66ec347	292	L0_rtl/repo_8f50fa5/Makefile.gv	b962298371d4c8c11e74c875d66ec347	$NPU/chip3 @ git 8f50fa5:Makefile.gv
+eff2b1f6c38c27eb6346947dbf747c6d	397	L0_rtl/repo_8f50fa5/Makefile.gvm	eff2b1f6c38c27eb6346947dbf747c6d	$NPU/chip3 @ git 8f50fa5:Makefile.gvm
+b2cfa2372aea9004788a68d7e06afc42	435	L0_rtl/repo_8f50fa5/Makefile.kvw	b2cfa2372aea9004788a68d7e06afc42	$NPU/chip3 @ git 8f50fa5:Makefile.kvw
+c521717d9069ac79427d2ee92ef5a046	737	L0_rtl/repo_8f50fa5/Makefile.lc	c521717d9069ac79427d2ee92ef5a046	$NPU/chip3 @ git 8f50fa5:Makefile.lc
+5716e703ce0f6268fa3c0a29fdb595e9	888	L0_rtl/repo_8f50fa5/Makefile.ld	5716e703ce0f6268fa3c0a29fdb595e9	$NPU/chip3 @ git 8f50fa5:Makefile.ld
+00025deb0b253bd4ff62959c9d3dd780	919	L0_rtl/repo_8f50fa5/Makefile.lm	00025deb0b253bd4ff62959c9d3dd780	$NPU/chip3 @ git 8f50fa5:Makefile.lm
+7a5d0593ec0f739d5f40f1519607a132	282	L0_rtl/repo_8f50fa5/Makefile.ln	7a5d0593ec0f739d5f40f1519607a132	$NPU/chip3 @ git 8f50fa5:Makefile.ln
+a523b7760a91e797f8b56fa3d90c78f9	695	L0_rtl/repo_8f50fa5/Makefile.ls	a523b7760a91e797f8b56fa3d90c78f9	$NPU/chip3 @ git 8f50fa5:Makefile.ls
+f239653507ba5d29b62c99425fd8f507	589	L0_rtl/repo_8f50fa5/Makefile.mlp	f239653507ba5d29b62c99425fd8f507	$NPU/chip3 @ git 8f50fa5:Makefile.mlp
+17fd750fd62e9375ea6c5af483ab8937	360	L0_rtl/repo_8f50fa5/Makefile.ms	17fd750fd62e9375ea6c5af483ab8937	$NPU/chip3 @ git 8f50fa5:Makefile.ms
+2bd5554c804321d16f96e5d042bee223	529	L0_rtl/repo_8f50fa5/Makefile.nq	2bd5554c804321d16f96e5d042bee223	$NPU/chip3 @ git 8f50fa5:Makefile.nq
+cf8e7852f98c873d7af6ccb3706c6239	295	L0_rtl/repo_8f50fa5/Makefile.ofl	cf8e7852f98c873d7af6ccb3706c6239	$NPU/chip3 @ git 8f50fa5:Makefile.ofl
+ae12c941d5e00e533de08d601b778658	925	L0_rtl/repo_8f50fa5/Makefile.pd	ae12c941d5e00e533de08d601b778658	$NPU/chip3 @ git 8f50fa5:Makefile.pd
+3d7dcf4fa67ea70971599c85f2e1b5c6	568	L0_rtl/repo_8f50fa5/Makefile.pdc	3d7dcf4fa67ea70971599c85f2e1b5c6	$NPU/chip3 @ git 8f50fa5:Makefile.pdc
+63d7b8dc7ad0d759434ae4d229f3aaad	353	L0_rtl/repo_8f50fa5/Makefile.qkn	63d7b8dc7ad0d759434ae4d229f3aaad	$NPU/chip3 @ git 8f50fa5:Makefile.qkn
+8ffab86c0e9fee932630122f33e74ab8	292	L0_rtl/repo_8f50fa5/Makefile.rn	8ffab86c0e9fee932630122f33e74ab8	$NPU/chip3 @ git 8f50fa5:Makefile.rn
+9cc37f2cffde418c9cac3cd49b6807cb	331	L0_rtl/repo_8f50fa5/Makefile.rnch	9cc37f2cffde418c9cac3cd49b6807cb	$NPU/chip3 @ git 8f50fa5:Makefile.rnch
+f1ba6c86d18fef049e07bb16014b8fb8	925	L0_rtl/repo_8f50fa5/Makefile.top	f1ba6c86d18fef049e07bb16014b8fb8	$NPU/chip3 @ git 8f50fa5:Makefile.top
+5e80bb86b6c3f4471c257886b611babb	339	L0_rtl/repo_8f50fa5/Makefile.vu	5e80bb86b6c3f4471c257886b611babb	$NPU/chip3 @ git 8f50fa5:Makefile.vu
+031b3565c46216accdb8f619376d6935	11954	L0_rtl/repo_8f50fa5/al_ref.py	8b0e30fe80c1620de22e2b7f6f390268	$NPU/chip3 @ git 8f50fa5:al_ref.py
+ea9141ec2f236d1b4248b494dc78875e	7135	L0_rtl/repo_8f50fa5/array_ov3.v	64af69dedc16598436406cf57bec3c1e	$NPU/chip3 @ git 8f50fa5:array_ov3.v
+5f09565c1ddbfb4cc705a22b78220bb3	5644	L0_rtl/repo_8f50fa5/array_sk3.v	fd7fb1b3e4d0f71de290425d8add5124	$NPU/chip3 @ git 8f50fa5:array_sk3.v
+7f2db6044002173a81e9ee89d7402492	7647	L0_rtl/repo_8f50fa5/attn_block.v	6144553f9edb2d9b48c08751c04ac11b	$NPU/chip3 @ git 8f50fa5:attn_block.v
+abf474070c44237f5dcc944db131d011	22536	L0_rtl/repo_8f50fa5/attn_top.v	8e1ec25d8861241b69a3f5659e2073e7	$NPU/chip3 @ git 8f50fa5:attn_top.v
+cf1cca1953704a2f4f53248030830115	787	L0_rtl/repo_8f50fa5/baseline_times.txt	cf1cca1953704a2f4f53248030830115	$NPU/chip3 @ git 8f50fa5:baseline_times.txt
+cd7d5a28bd34e8ae3a4a12fc4c23b7e9	787	L0_rtl/repo_8f50fa5/baseline_times_f1b.txt	cd7d5a28bd34e8ae3a4a12fc4c23b7e9	$NPU/chip3 @ git 8f50fa5:baseline_times_f1b.txt
+47c5a705831501029292503fc80f71f8	5023	L0_rtl/repo_8f50fa5/dam_tb.v	b5030eda5fc7b4fc49fca3d1db621459	$NPU/chip3 @ git 8f50fa5:dam_tb.v
+4bfcfc770b404f5a693c3b3a8fe4252a	3201	L0_rtl/repo_8f50fa5/dc_model.py	47b0123494d3744b4646a76d4b2393a7	$NPU/chip3 @ git 8f50fa5:dc_model.py
+08d3407cfa77df1517c78a3779e8dd3a	19232	L0_rtl/repo_8f50fa5/dec_core.v	f276bdda3860317bd6d8e6db72ee6f31	$NPU/chip3 @ git 8f50fa5:dec_core.v
+cbc52e2501b7fc02a733238a28d3a324	9329	L0_rtl/repo_8f50fa5/dec_ref.py	f7d0a57bc7aea0243cc713586d73e154	$NPU/chip3 @ git 8f50fa5:dec_ref.py
+66dd300c4d2baaa14630456255ac253c	22077	L0_rtl/repo_8f50fa5/decode_attn.v	fa7248cdb031776737a4c3f811dcc489	$NPU/chip3 @ git 8f50fa5:decode_attn.v
+9f63ec499b31d3f3e157472b5a4d4dd1	1008	L0_rtl/repo_8f50fa5/dexp_lut.hex	9f63ec499b31d3f3e157472b5a4d4dd1	$NPU/chip3 @ git 8f50fa5:dexp_lut.hex
+100516175bb19d7b278e07023a66eb78	7184	L0_rtl/repo_8f50fa5/dloop_asm.py	905a6e8a6dfb140ef442813075610d89	$NPU/chip3 @ git 8f50fa5:dloop_asm.py
+a2c531b5bdd14cfe655c1cf893d6f40d	1280	L0_rtl/repo_8f50fa5/exp2_lut.hex	a2c531b5bdd14cfe655c1cf893d6f40d	$NPU/chip3 @ git 8f50fa5:exp2_lut.hex
+99a83fdc66977bbcfe4757067da316c0	672	L0_rtl/repo_8f50fa5/exp_lut.hex	99a83fdc66977bbcfe4757067da316c0	$NPU/chip3 @ git 8f50fa5:exp_lut.hex
+c6f6d8e3dd846bbad3867aed0faed72c	1102	L0_rtl/repo_8f50fa5/fix_d3.py	380444d80e9195a3324558e97571f845	$NPU/chip3 @ git 8f50fa5:fix_d3.py
+b17360b9c8961af7152e949a5a6328f3	3156	L0_rtl/repo_8f50fa5/fullchip.py	4fa68a271a878956d4f3b56b3e7b6b78	$NPU/chip3 @ git 8f50fa5:fullchip.py
+f42f57bc666275976ddba38bd22efb9f	768	L0_rtl/repo_8f50fa5/gelu_lut.hex	f42f57bc666275976ddba38bd22efb9f	$NPU/chip3 @ git 8f50fa5:gelu_lut.hex
+aa0154187b5c8ea58482a23b49ee862c	34596	L0_rtl/repo_8f50fa5/gemm_top5.v	e43aecfccecf0223d55744a254e59ae5	$NPU/chip3 @ git 8f50fa5:gemm_top5.v
+caaab1a994950a9b51afaea68cc87d0e	13824	L0_rtl/repo_8f50fa5/gemv_g128.v	c94bcaedb26620826f91b4d7951ad4fa	$NPU/chip3 @ git 8f50fa5:gemv_g128.v
+3be90d1be684d6c3ec1fae7c6c6542da	7135	L0_rtl/repo_8f50fa5/gemv_g128.v.pre_s3	a5c3a086aff4aa7fa7f6231cf6942909	$NPU/chip3 @ git 8f50fa5:gemv_g128.v.pre_s3
+de181849aa1682741387e6bc2c7b22a6	664	L0_rtl/repo_8f50fa5/gen_exp_lut.py	2e1aa5db03e1314cb4591edf6c302a7e	$NPU/chip3 @ git 8f50fa5:gen_exp_lut.py
+e9383610a17fb665e15495d6d6a51812	578	L0_rtl/repo_8f50fa5/gen_lut.py	e90533b0fc06e53d2e665490c5ee8ac8	$NPU/chip3 @ git 8f50fa5:gen_lut.py
+8638d0642f0432783804585f976bac2b	490	L0_rtl/repo_8f50fa5/gen_rope.py	c0753db50e7d820af62057e4c9d1272f	$NPU/chip3 @ git 8f50fa5:gen_rope.py
+e9b0ed51618bcc8432569ea7e773cd05	663	L0_rtl/repo_8f50fa5/gen_rsqrt_lut.py	e46b7f32aa4082a2ca7520780d987421	$NPU/chip3 @ git 8f50fa5:gen_rsqrt_lut.py
+56d2509651ab56f5041ccbb8b7cefbe6	643	L0_rtl/repo_8f50fa5/gen_silu_lut.py	1909e75705620b54223c7fb512cca883	$NPU/chip3 @ git 8f50fa5:gen_silu_lut.py
+644d34801ec5e1b4f55c5145111fbdb6	3655	L0_rtl/repo_8f50fa5/gvm_tb.v	46478c275844d19ae6ec29966dcc5ad6	$NPU/chip3 @ git 8f50fa5:gvm_tb.v
+95ec68c556cdf3a13b0509596640b8bb	28797	L0_rtl/repo_8f50fa5/kv_prep.v	3b1a9ca1cf14d75ec82f01fc0d6f1a90	$NPU/chip3 @ git 8f50fa5:kv_prep.v
+b7a0278f350c2127416d6a0ee977f0c2	3600	L0_rtl/repo_8f50fa5/kv_wr.v	927ac9988a00a54d7a478b272a964dd8	$NPU/chip3 @ git 8f50fa5:kv_wr.v
+ddcecc90a57bc5bd5f66646e79a55713	6072	L0_rtl/repo_8f50fa5/kvw_tb.v	7a33461467709c3d32e8987e58ebe296	$NPU/chip3 @ git 8f50fa5:kvw_tb.v
+7d10b3bf381741fb1b82c5ae3844f54f	37789	L0_rtl/repo_8f50fa5/layer_core.v	2e3f6e5f61cbe2a6f11bbe65ef994104	$NPU/chip3 @ git 8f50fa5:layer_core.v
+d428b2a60de2c353736320f47ee21985	53110	L0_rtl/repo_8f50fa5/layer_loop.v	592c2e496c648c0d13af2dd2479be35c	$NPU/chip3 @ git 8f50fa5:layer_loop.v
+e1ec9f6fe4b0ce5d63cf825365d25ce5	41627	L0_rtl/repo_8f50fa5/layer_seq.v	034cac4ba7584f7f47ab102d0d22e109	$NPU/chip3 @ git 8f50fa5:layer_seq.v
+be63952411d27e568309ed1f63f0eac6	6090	L0_rtl/repo_8f50fa5/layer_top.v	dbd1b0d038051a15eb26d0ba5dd244d4	$NPU/chip3 @ git 8f50fa5:layer_top.v
+45f957abd5693cfb84025534a7e856b1	1806	L0_rtl/repo_8f50fa5/lloop_asm.py	473dc5923edcf8b817f3ae6ec88e3c06	$NPU/chip3 @ git 8f50fa5:lloop_asm.py
+fda858e1eeef235ca57a916989316041	1029	L0_rtl/repo_8f50fa5/lloop_regs.py	e3ed7e588675daa5b8ed3e81fd914ee7	$NPU/chip3 @ git 8f50fa5:lloop_regs.py
+f4f29c006ea6da5e1051fb28cc2d7fc4	1462	L0_rtl/repo_8f50fa5/lseq_asm.py	bfef6a3644f2d72516eb406e561f51e3	$NPU/chip3 @ git 8f50fa5:lseq_asm.py
+347ced5dc19f5d2de92bd3333090d397	965	L0_rtl/repo_8f50fa5/lseq_regs.py	76b27789cd898a1be9690aa8948b0ce7	$NPU/chip3 @ git 8f50fa5:lseq_regs.py
+62588c5b02f97a649d117f72fe5c7222	6742	L0_rtl/repo_8f50fa5/mem_sys.v	c8be74d96446dd3ef770580c5323d0cc	$NPU/chip3 @ git 8f50fa5:mem_sys.v
+48187ff822eebbe0011a6879052542d9	16074	L0_rtl/repo_8f50fa5/mk_core.py	5f135ff57949af46903b38a35f4c1b76	$NPU/chip3 @ git 8f50fa5:mk_core.py
+cb0d7b4c32db93eb393220361aa779b5	4584	L0_rtl/repo_8f50fa5/mk_ext.py	aaec081722fc0cf9ec28ac403a08b656	$NPU/chip3 @ git 8f50fa5:mk_ext.py
+45eee52b5e9171b38b4bc054dda1b2bb	20502	L0_rtl/repo_8f50fa5/mk_loop.py	783875ef18cef05d1aacc5a6a13ba6d2	$NPU/chip3 @ git 8f50fa5:mk_loop.py
+149672836f9f51bf438118a658cc1d27	6288	L0_rtl/repo_8f50fa5/mk_seq.py	f907404fd509b5d86718591eb06c6e5e	$NPU/chip3 @ git 8f50fa5:mk_seq.py
+d42413ad99f89c7555f3274dfa7f76b9	44027	L0_rtl/repo_8f50fa5/mlp_top.v	23d7647096623b7999391fffa2c316d0	$NPU/chip3 @ git 8f50fa5:mlp_top.v
+3e085f5f60d590d07b1bd6dfdee3a99b	2319	L0_rtl/repo_8f50fa5/ms_rd.v	9aa114cf5536afb6006ff35e32d5d83a	$NPU/chip3 @ git 8f50fa5:ms_rd.v
+2f49f2353a4fd9a19cdfd2a1aab54fbe	1868	L0_rtl/repo_8f50fa5/mut_f1b.sh	0106a4b573cc31496891047c7a2ca6a5	$NPU/chip3 @ git 8f50fa5:mut_f1b.sh
+1a37ec2aa32b967c0cdc86f168e08187	1513	L0_rtl/repo_8f50fa5/mut_n1b.sh	1cd948bd3b43f97c0d9a2d75e0680c2e	$NPU/chip3 @ git 8f50fa5:mut_n1b.sh
+2df9b92994b9ec72fde4ca1fc27fde38	1555	L0_rtl/repo_8f50fa5/mut_n1b2.sh	8b5d672c7a9da214eccf6bd25afe813a	$NPU/chip3 @ git 8f50fa5:mut_n1b2.sh
+0ea7a699804cbabac1612f38555cfb5c	1839	L0_rtl/repo_8f50fa5/mut_o1.sh	a4ef30e29a197b95fed06eb4d03fb334	$NPU/chip3 @ git 8f50fa5:mut_o1.sh
+1dcc722b541819d3212eb011ce3294ee	1644	L0_rtl/repo_8f50fa5/mut_r3a.sh	0ee31807ec02672b511809f0eb42ba4b	$NPU/chip3 @ git 8f50fa5:mut_r3a.sh
+d03a682b63496e2232ea35511213093b	1382	L0_rtl/repo_8f50fa5/mut_r3b1.sh	3aeeb5762efb8ef857d166fca2251fdb	$NPU/chip3 @ git 8f50fa5:mut_r3b1.sh
+ac5041f324fcc89c208febde00fd6938	1969	L0_rtl/repo_8f50fa5/mut_r3b1b.sh	2924fcea40168d6f50a4424123d9ced7	$NPU/chip3 @ git 8f50fa5:mut_r3b1b.sh
+58ef3eab2a30ee84828cd4db37a99835	1675	L0_rtl/repo_8f50fa5/mut_r3b2.sh	421ab5f00d0d36c05c76384aa6fadb94	$NPU/chip3 @ git 8f50fa5:mut_r3b2.sh
+cd7d5a28bd34e8ae3a4a12fc4c23b7e9	787	L0_rtl/repo_8f50fa5/new_times.txt	cd7d5a28bd34e8ae3a4a12fc4c23b7e9	$NPU/chip3 @ git 8f50fa5:new_times.txt
+85cc294e77929c3b193c49c4a18ddd05	3549	L0_rtl/repo_8f50fa5/npu_board.v	2b7be229e965194ab5b508603970fd47	$NPU/chip3 @ git 8f50fa5:npu_board.v
+e4d252e5a4cbfe1ca3cd8ac64c5a8030	10254	L0_rtl/repo_8f50fa5/npu_top.v	8d005b2f412af757243bc21bcba49cd0	$NPU/chip3 @ git 8f50fa5:npu_top.v
+1fa092b97799376ee93a5e8fab5c70be	17699	L0_rtl/repo_8f50fa5/nq_top.v	343d46577f1521d47f78d8d80568d387	$NPU/chip3 @ git 8f50fa5:nq_top.v
+babc74ff01c39a50f8cbfcb79e826172	15146	L0_rtl/repo_8f50fa5/outfuse3.v	0f80d9e8db9a6b97dc53c800bd563541	$NPU/chip3 @ git 8f50fa5:outfuse3.v
+b84d60c9ca4e7437b8c8d911b3106a22	763	L0_rtl/repo_8f50fa5/p1_b0.txt	b84d60c9ca4e7437b8c8d911b3106a22	$NPU/chip3 @ git 8f50fa5:p1_b0.txt
+e03e3cd3b68fad2b17605423ba45c876	6785	L0_rtl/repo_8f50fa5/patch_dec4.py	fc32503e4b5a2516067949da032e7bd0	$NPU/chip3 @ git 8f50fa5:patch_dec4.py
+19ac1deaadab0b01b9fe2c12af396749	2271	L0_rtl/repo_8f50fa5/patch_dec5.py	88ba4a345b3efe9e74cc96a3b35f4a81	$NPU/chip3 @ git 8f50fa5:patch_dec5.py
+4cea3d6e217ff9d303096f8bcf2c6a16	5445	L0_rtl/repo_8f50fa5/patch_extmem.py	7b8efc92dc8eb2df5250b95a4783e23e	$NPU/chip3 @ git 8f50fa5:patch_extmem.py
+b78a1980bff74dc3a2956398d10a46f2	16925	L0_rtl/repo_8f50fa5/pj_top.v	47de53694841c26a00e5237888f71501	$NPU/chip3 @ git 8f50fa5:pj_top.v
+076c9c4046aa37d135b832d2f9b01251	381	L0_rtl/repo_8f50fa5/pwr_dump.v	da7111a93d982217e5bb54f384371925	$NPU/chip3 @ git 8f50fa5:pwr_dump.v
+ca5a878bd59d0f94655913e5444b6297	1094	L0_rtl/repo_8f50fa5/pwr_scale.py	8fbbfdecb461906d7b4d380ddd79791f	$NPU/chip3 @ git 8f50fa5:pwr_scale.py
+954884ed583e9ea290387a3f10b7ea9a	2336	L0_rtl/repo_8f50fa5/r2_run_ld.txt	d3ce21134fe87b130b54881a1d99fb41	$NPU/chip3 @ git 8f50fa5:r2_run_ld.txt
+92c60f550dce2f7a17ec42dff6632621	2336	L0_rtl/repo_8f50fa5/r2_run_pd.txt	36c9fa61480dca1d82daebf2a1d9ad60	$NPU/chip3 @ git 8f50fa5:r2_run_pd.txt
+64422d11a7af61fbc4ddfd4569bce18d	1693	L0_rtl/repo_8f50fa5/r2_top.txt	d1ccf063980f16e87a34bff4ee832315	$NPU/chip3 @ git 8f50fa5:r2_top.txt
+b3ee52dfe568ddaec6e069e015e795cb	701	L0_rtl/repo_8f50fa5/reg_all.sh	3cc1786d028f6c17d820d87cd1bf5fa4	$NPU/chip3 @ git 8f50fa5:reg_all.sh
+6a8c509943d056b3326bd27060811797	433	L0_rtl/repo_8f50fa5/reg_lm2.sh	7c83e2e8a62c417afe0d7ad7567d9d8f	$NPU/chip3 @ git 8f50fa5:reg_lm2.sh
+1d62311f755a8a0ca491e28b8f5c5412	16562	L0_rtl/repo_8f50fa5/rmsnorm.v	57b0bf82768a3b8d4789a73477ed3bf7	$NPU/chip3 @ git 8f50fa5:rmsnorm.v
+8c1820792b4012cc85c8e665b31d9ca2	13459	L0_rtl/repo_8f50fa5/rowquant.v	b98e3c32c115b1fab6a636a2c7c96226	$NPU/chip3 @ git 8f50fa5:rowquant.v
+8d62095902742584ee0b9eed26ff129e	5120	L0_rtl/repo_8f50fa5/rsqrt_lut.hex	8d62095902742584ee0b9eed26ff129e	$NPU/chip3 @ git 8f50fa5:rsqrt_lut.hex
+69fe04970c9df681e4dd5e76cae79768	641	L0_rtl/repo_8f50fa5/run_blk.sh	34ef54ed37c9c1abe2c3f995cbbf5da5	$NPU/chip3 @ git 8f50fa5:run_blk.sh
+5a965440bffa2f25703137ff885cb5cd	874	L0_rtl/repo_8f50fa5/run_da.sh	bff6e0c5e66dd731dbb47a689a9078e9	$NPU/chip3 @ git 8f50fa5:run_da.sh
+96825dd4ec804553e070c0b625b12711	907	L0_rtl/repo_8f50fa5/run_dam.sh	e57c4c6b6a4df57eaee9b5154727cf3d	$NPU/chip3 @ git 8f50fa5:run_dam.sh
+8fd8883529428f4ecf9432791e25aea0	1166	L0_rtl/repo_8f50fa5/run_dc.sh	a897f60efd9ddf08da18f521af99166c	$NPU/chip3 @ git 8f50fa5:run_dc.sh
+16197422b50d7445faba88c16e12dd97	561	L0_rtl/repo_8f50fa5/run_gv.sh	e28faf4f3ebfb294353a50bbfc1151c3	$NPU/chip3 @ git 8f50fa5:run_gv.sh
+2dd04ecdc1a5829815e759d7a2cbe94c	718	L0_rtl/repo_8f50fa5/run_gvm.sh	ca1e3ba94aa8420a8e30231bc466bd9d	$NPU/chip3 @ git 8f50fa5:run_gvm.sh
+b3a8241c38df19a16c5f2ad862a04816	915	L0_rtl/repo_8f50fa5/run_kvw.sh	1a03b15ae9e0cc5ab8358a344f16fcd2	$NPU/chip3 @ git 8f50fa5:run_kvw.sh
+9635e9cf01ab42db6862a68456b0f870	755	L0_rtl/repo_8f50fa5/run_lc.sh	d69f29fb6503c614793a1c5352d7593b	$NPU/chip3 @ git 8f50fa5:run_lc.sh
+eda87f0741ebb97aaa089c0eb0579673	841	L0_rtl/repo_8f50fa5/run_lc_silu.sh	9fe0689932c619cdca425ce1868a26b4	$NPU/chip3 @ git 8f50fa5:run_lc_silu.sh
+8db878cd6a9316d171e6449ac5b76c13	1182	L0_rtl/repo_8f50fa5/run_ld.sh	f687849fe066d4417792f08799da7c03	$NPU/chip3 @ git 8f50fa5:run_ld.sh
+a8945d3d16b3e2e0577c2e977576aa4f	849	L0_rtl/repo_8f50fa5/run_lm.sh	e385a01d03d7905f49fb983eb7218314	$NPU/chip3 @ git 8f50fa5:run_lm.sh
+7ade203d81e1e6ae2697092946384f95	495	L0_rtl/repo_8f50fa5/run_ln.sh	38279c5733789dc7a013e29cb36a711d	$NPU/chip3 @ git 8f50fa5:run_ln.sh
+aed40aa5323cb1af3157c4033e5aa288	755	L0_rtl/repo_8f50fa5/run_ls.sh	6607654953a9b45b4ea013147526b4bb	$NPU/chip3 @ git 8f50fa5:run_ls.sh
+5a0999e696ea7b9db088b0b2596be63a	667	L0_rtl/repo_8f50fa5/run_mlp.sh	aa23e2f0be674862a13e62f99a2a5305	$NPU/chip3 @ git 8f50fa5:run_mlp.sh
+6aefcb829d0495e86a42c4f775ebb9da	574	L0_rtl/repo_8f50fa5/run_ms.sh	4d85e30d90b7ca13d5fe4e079e6813c1	$NPU/chip3 @ git 8f50fa5:run_ms.sh
+802afec0f2ebd69f63d66c61c5f0e7e8	924	L0_rtl/repo_8f50fa5/run_n1a.sh	02fb465c91bc4d4354a841547244d8cb	$NPU/chip3 @ git 8f50fa5:run_n1a.sh
+c8bac3b11cc2abbc39b55a10753e7dc9	851	L0_rtl/repo_8f50fa5/run_n1a_lc.sh	6d5476acf6a7f8b3a7b0b5b7d08e2b06	$NPU/chip3 @ git 8f50fa5:run_n1a_lc.sh
+50a03702d5da33b04bc5a7ab3a0290d9	937	L0_rtl/repo_8f50fa5/run_n1a_mlp.sh	eeb4de42c58447e15a53a9fe7f992af1	$NPU/chip3 @ git 8f50fa5:run_n1a_mlp.sh
+faf73597ea60f44ccfe24ebb00a9ab2c	691	L0_rtl/repo_8f50fa5/run_n1a_nq.sh	de664cad3a05156b6e0022d4ccf11852	$NPU/chip3 @ git 8f50fa5:run_n1a_nq.sh
+9470ae0b0f0aac77e6d546c943d733a5	1772	L0_rtl/repo_8f50fa5/run_n1b.sh	ce4ef61122d8862092ed4f86e0047efe	$NPU/chip3 @ git 8f50fa5:run_n1b.sh
+7442dedb62fd7b92a0f6c258ba331b31	1833	L0_rtl/repo_8f50fa5/run_n1b2.sh	ddeda4408cf8a66e5d39146301f83b47	$NPU/chip3 @ git 8f50fa5:run_n1b2.sh
+3607dee623024bc98eb0db4aa09e42b4	613	L0_rtl/repo_8f50fa5/run_nq.sh	30ee4f742eb6ff85b1a14a3092652fcb	$NPU/chip3 @ git 8f50fa5:run_nq.sh
+f6f4e6c1b0dbbe88cc4ffc4ece1b59eb	1099	L0_rtl/repo_8f50fa5/run_o1_lc.sh	610feb7ce5cb986a628aad87afbaf60f	$NPU/chip3 @ git 8f50fa5:run_o1_lc.sh
+c75051d9872dfa40dbe431e626feebbf	1011	L0_rtl/repo_8f50fa5/run_o1_lm.sh	1deeb83d648d96130cd135453b3aa293	$NPU/chip3 @ git 8f50fa5:run_o1_lm.sh
+b15afa31841f5e5839f5b201640b4164	508	L0_rtl/repo_8f50fa5/run_ofl.sh	8fa0f9904082b4ad2bd9aab75e912bbc	$NPU/chip3 @ git 8f50fa5:run_ofl.sh
+b76cff00b238d8c5147db5ac5763cfbd	1096	L0_rtl/repo_8f50fa5/run_pd.sh	27663895a418e8432349643817c082de	$NPU/chip3 @ git 8f50fa5:run_pd.sh
+55ade84586d993f341e5d7e45a53366b	734	L0_rtl/repo_8f50fa5/run_qkn.sh	c164c75d708be548b480502a0cd63081	$NPU/chip3 @ git 8f50fa5:run_qkn.sh
+08e5606cf9989ed0a7767cc1c327d29f	1036	L0_rtl/repo_8f50fa5/run_r1blk.sh	f967423e2f2e439d0fc1fcc29349c2a3	$NPU/chip3 @ git 8f50fa5:run_r1blk.sh
+495d12357c71b93f88bf5b87c27d17f9	867	L0_rtl/repo_8f50fa5/run_r1mlp.sh	e19364b475d1857a688a9af677fc3497	$NPU/chip3 @ git 8f50fa5:run_r1mlp.sh
+98262331203c9801ab67924e5c05d9f1	1455	L0_rtl/repo_8f50fa5/run_r2.sh	b532266d3729ea07a6a5b5850d24895f	$NPU/chip3 @ git 8f50fa5:run_r2.sh
+999f1e491b4b57b4ed5adb35c2ffc7d2	1129	L0_rtl/repo_8f50fa5/run_r3a.sh	fb68964fb431b42ef0f6db78ffff9d14	$NPU/chip3 @ git 8f50fa5:run_r3a.sh
+1db9343598a48f1599a57be04150ecf8	897	L0_rtl/repo_8f50fa5/run_r3a_lc.sh	41c2911da55343948f5c8c7da7a8c8a7	$NPU/chip3 @ git 8f50fa5:run_r3a_lc.sh
+c1a27cd862d23803f551f6f3ebe20c86	1196	L0_rtl/repo_8f50fa5/run_r3b1.sh	08bc8fc30840810718778b5a26d5a862	$NPU/chip3 @ git 8f50fa5:run_r3b1.sh
+1f035ca4acb6ead07eed8ce469f8bdd7	965	L0_rtl/repo_8f50fa5/run_r3b1_lc.sh	8b9631fb707619972ca97c988d392576	$NPU/chip3 @ git 8f50fa5:run_r3b1_lc.sh
+df2ca2bf84d8b81287bf0a56466c1a4b	1400	L0_rtl/repo_8f50fa5/run_r3b1b.sh	48b975ed10f6e00092ee9979f29c7752	$NPU/chip3 @ git 8f50fa5:run_r3b1b.sh
+4baf86e3434fe284363b07961eb324eb	1102	L0_rtl/repo_8f50fa5/run_r3b1b_lc.sh	d827ffdcee185dcabaaee7cebc526918	$NPU/chip3 @ git 8f50fa5:run_r3b1b_lc.sh
+ba34cc3da1930f9d2b3672827f0a5cf3	1307	L0_rtl/repo_8f50fa5/run_r3b2.sh	6b0b7b1dc9bac546dc70b1e9e233a4e9	$NPU/chip3 @ git 8f50fa5:run_r3b2.sh
+9dc0bd3474239bd7dbe45a3cac34813e	1097	L0_rtl/repo_8f50fa5/run_r3b2_lc.sh	9d57eb67a87600f17533a7e382631f75	$NPU/chip3 @ git 8f50fa5:run_r3b2_lc.sh
+3c287baa9a9677d29575dd5ed3e52ca9	358	L0_rtl/repo_8f50fa5/run_rn.sh	a13960fe13efc6d28fb3b7d5af2e74f0	$NPU/chip3 @ git 8f50fa5:run_rn.sh
+3d6007b1d0c96cc88d95d8410b8f2b28	1018	L0_rtl/repo_8f50fa5/run_top.sh	f3a63ee34279ce93d800e2ca8fcb9f87	$NPU/chip3 @ git 8f50fa5:run_top.sh
+26591acdcbd3239f381a3be95072c1a6	571	L0_rtl/repo_8f50fa5/run_vu.sh	88d4a6a067f9c5b879e644659c4f4436	$NPU/chip3 @ git 8f50fa5:run_vu.sh
+7ca0a20f71305f951d01e418df304c35	768	L0_rtl/repo_8f50fa5/silu_lut.hex	7ca0a20f71305f951d01e418df304c35	$NPU/chip3 @ git 8f50fa5:silu_lut.hex
+c60470341bb4cb482640daf77215a0a1	11388	L0_rtl/repo_8f50fa5/softmax.v	326e8d14083be31fec2f57a46209a216	$NPU/chip3 @ git 8f50fa5:softmax.v
+2f1346b8e28f1dcd12397bf1ee1dbd08	1456	L0_rtl/repo_8f50fa5/sram_1r1w.v	918aceb5b0bae8e76e9781cfb37670bd	$NPU/chip3 @ git 8f50fa5:sram_1r1w.v
+2bee2b8c5e6e869064a9f01f7f5abf3f	2174	L0_rtl/repo_8f50fa5/step2_extmem.sh	b76a1d58a7c6657b38e9901171141a0e	$NPU/chip3 @ git 8f50fa5:step2_extmem.sh
+f182827ae657a53067022e52643d5702	812	L0_rtl/repo_8f50fa5/step_a7.sh	1472e96754cd5dc39da65622fd3abb4e	$NPU/chip3 @ git 8f50fa5:step_a7.sh
+7e209f813081e798e0e613ab1a137cc1	1305	L0_rtl/repo_8f50fa5/step_d3.sh	be895481805d68d96ba34055b5798890	$NPU/chip3 @ git 8f50fa5:step_d3.sh
+ba723c053101beae87893e40a499fd6a	847	L0_rtl/repo_8f50fa5/step_d3b.sh	67e8a50b553f05a8fe4b632fb7084c90	$NPU/chip3 @ git 8f50fa5:step_d3b.sh
+3406b98872afe66858268b3a7f880ce4	2810	L0_rtl/repo_8f50fa5/step_d4.sh	c99d5c1e5c5e758a29d93d96a2fede76	$NPU/chip3 @ git 8f50fa5:step_d4.sh
+f8e6d0ec264579ac1bd34db489dbe330	2802	L0_rtl/repo_8f50fa5/step_d5.sh	3f1e4d9067b43ff43e9458284f2aa86e	$NPU/chip3 @ git 8f50fa5:step_d5.sh
+bba110033a7606c5817868131cefe2e8	4807	L0_rtl/repo_8f50fa5/step_g1.sh	66027b51434a7d228af3fab69e4310db	$NPU/chip3 @ git 8f50fa5:step_g1.sh
+1c5be72f6327210cda1310c2281178a9	5678	L0_rtl/repo_8f50fa5/step_m1.sh	d01c742f417c81ae6a80bde195eb8185	$NPU/chip3 @ git 8f50fa5:step_m1.sh
+1558da7f06c1999a710a749257e51baa	1347	L0_rtl/repo_8f50fa5/step_m2.sh	746ef211348619908d87d52cb33c898e	$NPU/chip3 @ git 8f50fa5:step_m2.sh
+f02cdf0c5cadbb6e2d89ba8fb983b100	3080	L0_rtl/repo_8f50fa5/step_m3.sh	5eb1a903bfecabd712508be11b1fb3bf	$NPU/chip3 @ git 8f50fa5:step_m3.sh
+d5e5c68855308ab67ff9411bf310e7b0	7337	L0_rtl/repo_8f50fa5/step_n1a.sh	6483458a38e0793845c4a7b82e6addf1	$NPU/chip3 @ git 8f50fa5:step_n1a.sh
+03e71e640f7d801ee29b069de042d0d3	3376	L0_rtl/repo_8f50fa5/step_n1a_fix.sh	885cf533352b62f163ce13d77b1e7c4b	$NPU/chip3 @ git 8f50fa5:step_n1a_fix.sh
+fccadaaf69eb92af280a21c622eea788	10070	L0_rtl/repo_8f50fa5/step_p1.sh	e183065a5f2ed00dd5d8842b3e6ea26b	$NPU/chip3 @ git 8f50fa5:step_p1.sh
+8d8acad581e46afaf08b433d2d071e99	7368	L0_rtl/repo_8f50fa5/step_p2.sh	764c727383ae85970f908f316bc0d8a2	$NPU/chip3 @ git 8f50fa5:step_p2.sh
+9cf4af8cb1c8dda1c6fcddb11f1aed35	8181	L0_rtl/repo_8f50fa5/step_p3.sh	1de54cfcc8be958c403f200fb6067c65	$NPU/chip3 @ git 8f50fa5:step_p3.sh
+aa85dd073b4dedcf0547cc59f1d94649	6204	L0_rtl/repo_8f50fa5/step_p3b.sh	cb9c47e93597fe126f4a9e7882c6e567	$NPU/chip3 @ git 8f50fa5:step_p3b.sh
+5487034b3249f3fc40d7c41bf0a38d84	3462	L0_rtl/repo_8f50fa5/step_p4.sh	8a6040eee1b24859300dab9f386ee4ad	$NPU/chip3 @ git 8f50fa5:step_p4.sh
+75bd150cbfada335558a04b171d4a1bd	7620	L0_rtl/repo_8f50fa5/step_r1.sh	b2bc16734841f5d8112c9c88f3bf6ccb	$NPU/chip3 @ git 8f50fa5:step_r1.sh
+0cd827cec7280314d7682e0d33413766	8198	L0_rtl/repo_8f50fa5/step_r2.sh	bb92cc5f395898be71c384dad09b9f42	$NPU/chip3 @ git 8f50fa5:step_r2.sh
+a4653611fb0047f00289f5be9cf0bb55	4006	L0_rtl/repo_8f50fa5/step_t1a.sh	f499101132e27c7325bbe3ee824a4762	$NPU/chip3 @ git 8f50fa5:step_t1a.sh
+d2967cd10b9853c810ca25e0734b7c3d	3867	L0_rtl/repo_8f50fa5/step_t1b1.sh	a7c0426decb9c89715e1c3ab59fbfe6d	$NPU/chip3 @ git 8f50fa5:step_t1b1.sh
+30baef817f7006395a7898b89c4100d4	4368	L0_rtl/repo_8f50fa5/step_t1b2.sh	d39b714b8f8fa772f4a9c3aa9b006b76	$NPU/chip3 @ git 8f50fa5:step_t1b2.sh
+5e1278d2dd0880992435f5b16e49e13c	4991	L0_rtl/repo_8f50fa5/step_t1b3.sh	a7232d26f78559c88a8b5c490cf5d745	$NPU/chip3 @ git 8f50fa5:step_t1b3.sh
+ed74b771dfc254b19f91560123faabb4	5565	L0_rtl/repo_8f50fa5/step_t1b4.sh	90efac29c2285a0f0226e50c6d38f90f	$NPU/chip3 @ git 8f50fa5:step_t1b4.sh
+c2b3d254261a9954130c94112ce93845	3979	L0_rtl/repo_8f50fa5/step_t1c.sh	47560831b7613b956e2aecb8afd47105	$NPU/chip3 @ git 8f50fa5:step_t1c.sh
+77f19e0cf298f576bc206a9aa4920d25	3817	L0_rtl/repo_8f50fa5/step_t1d.sh	f946ed96352022183a7069c0690a119a	$NPU/chip3 @ git 8f50fa5:step_t1d.sh
+ba705ad607aeb77a82b48cae85cc7158	6742	L0_rtl/repo_8f50fa5/step_t1d2.sh	0ad6f06e64fd3eb1ce0d6711cb371c67	$NPU/chip3 @ git 8f50fa5:step_t1d2.sh
+30794c7e7e1cc23179da137ef0c3a2ed	3816	L0_rtl/repo_8f50fa5/step_t1d3.sh	714f2ba7729b5ec81e4bfb442ad81fc7	$NPU/chip3 @ git 8f50fa5:step_t1d3.sh
+b26c293441f5e245c6c4118285e291d7	7144	L0_rtl/repo_8f50fa5/step_t1e1.sh	903a756ff5e76bd085b6d395d09a6b5a	$NPU/chip3 @ git 8f50fa5:step_t1e1.sh
+38e38115a62b607d512f343e029cb6c7	7604	L0_rtl/repo_8f50fa5/step_t1e2.sh	bf087f0d1b649e58bc46817c09e456ae	$NPU/chip3 @ git 8f50fa5:step_t1e2.sh
+125e5b651f7d5a858f5ee967090cae6a	7665	L0_rtl/repo_8f50fa5/step_t1e3.sh	41608430d0759752c8aeaee53affc95b	$NPU/chip3 @ git 8f50fa5:step_t1e3.sh
+9c169855b52b94929980d5dcbd145156	6444	L0_rtl/repo_8f50fa5/step_t1e4.sh	35d4f7a29738d14acd62cd109b2eaad4	$NPU/chip3 @ git 8f50fa5:step_t1e4.sh
+14a219d13356dc84966904021b0c6175	4668	L0_rtl/repo_8f50fa5/step_v1a.sh	d8fb3694273edafabf563290ecd08f91	$NPU/chip3 @ git 8f50fa5:step_v1a.sh
+e3fb71bcf8c5e424c4e0380006eaf19c	4615	L0_rtl/repo_8f50fa5/step_v1b.sh	eff8fd1a94eea7c849ff433bd7a44ddc	$NPU/chip3 @ git 8f50fa5:step_v1b.sh
+7d6c359344cd6a6001da6cf3d458aa02	3903	L0_rtl/repo_8f50fa5/step_v1b2.sh	023485f2f3e39609faa3ffd528b287f7	$NPU/chip3 @ git 8f50fa5:step_v1b2.sh
+aa20b56dbdb613e866bec43592400c3d	4452	L0_rtl/repo_8f50fa5/step_v1b3.sh	b1ddf0a7bf6bcf1c044bbacea0980490	$NPU/chip3 @ git 8f50fa5:step_v1b3.sh
+d5b96a6a26d380d20b7c0772be47b157	3965	L0_rtl/repo_8f50fa5/step_v1b4.sh	a153ffd8e7948db1613c896da5bdd372	$NPU/chip3 @ git 8f50fa5:step_v1b4.sh
+84be4890a58e2dc702d8c87ceaf395d8	4242	L0_rtl/repo_8f50fa5/step_v1b5.sh	ca2d3293c1e3fe0fdcde7077c9ae93ec	$NPU/chip3 @ git 8f50fa5:step_v1b5.sh
+5808fb3f5c77e48862d4271358135606	5744	L0_rtl/repo_8f50fa5/step_v1c.sh	eb4d16fe06ec5ae89b335fc78a126195	$NPU/chip3 @ git 8f50fa5:step_v1c.sh
+a7b42115b80a5bf3db33a7eff9084295	2400	L0_rtl/repo_8f50fa5/step_w1.sh	1b7372173f80888dcc20bcec0b5ce1f6	$NPU/chip3 @ git 8f50fa5:step_w1.sh
+93976d16fab45651f5cb7b709aabf07d	1094	L0_rtl/repo_8f50fa5/step_w2.sh	88ae8b7c260484fa68e8291b2fdd03f7	$NPU/chip3 @ git 8f50fa5:step_w2.sh
+5b9b7f4f2d58e4199d0b1a1ddb1e2c3c	4217	L0_rtl/repo_8f50fa5/step_w3.sh	4a20270821580544c015e3577f720a70	$NPU/chip3 @ git 8f50fa5:step_w3.sh
+1cb4c2dbf8dfcaae3dcb8337b2775624	4492	L0_rtl/repo_8f50fa5/step_w4.sh	ebdeb49934e3af830b8eb26c79b957dc	$NPU/chip3 @ git 8f50fa5:step_w4.sh
+66344f0a61e47ed157f032c6f95a3dd1	1804	L0_rtl/repo_8f50fa5/step_w5.sh	eea3c7753a59359a8e27139547b13c26	$NPU/chip3 @ git 8f50fa5:step_w5.sh
+fc1ae09a8fa31cd313e2adccc27c32fa	16682	L0_rtl/repo_8f50fa5/test_b0.py	b0c21df0ef99294cc5176c45bac5adbc	$NPU/chip3 @ git 8f50fa5:test_b0.py
+8784df794358aabf478e906ad4ea76ba	8762	L0_rtl/repo_8f50fa5/test_blk.py	4a5f5a481aa2ea18ee3d7aafc38df8fe	$NPU/chip3 @ git 8f50fa5:test_blk.py
+ddc941877c4b2e3476ee55880c3c10f6	7087	L0_rtl/repo_8f50fa5/test_da.py	d592a77edfe4040cb3581e9981d6779e	$NPU/chip3 @ git 8f50fa5:test_da.py
+8b252cc49ab225acb55d9b72069baafb	7544	L0_rtl/repo_8f50fa5/test_dam.py	c43f9980fd21a1e34a70009a979a37ee	$NPU/chip3 @ git 8f50fa5:test_dam.py
+cf5fe9052c1cd5275a272e98d15a754d	19360	L0_rtl/repo_8f50fa5/test_dc.py	31f73225f7abe071202ef6ced5058859	$NPU/chip3 @ git 8f50fa5:test_dc.py
+43848438d1e2a4bc441c2ad3e3746826	5915	L0_rtl/repo_8f50fa5/test_gv.py	8949c360c8c6306813bf8ca653758cdd	$NPU/chip3 @ git 8f50fa5:test_gv.py
+876acebacb48566047ed309f3c6d64a9	5877	L0_rtl/repo_8f50fa5/test_gv.py.pre_s3	5af5c6a05c631777e8cfe73d3df0d6ce	$NPU/chip3 @ git 8f50fa5:test_gv.py.pre_s3
+f8213efcb870fb487f501896d609b7b1	9771	L0_rtl/repo_8f50fa5/test_gvm.py	0905b1526e17e638261bea40cb9e5cf4	$NPU/chip3 @ git 8f50fa5:test_gvm.py
+7eedf6afafd4973f6c0ba7eed589013d	9314	L0_rtl/repo_8f50fa5/test_kvw.py	ea436867cda7ecbf5369c249c956aa3b	$NPU/chip3 @ git 8f50fa5:test_kvw.py
+48329b7436225014de5b8bd6ef29ff74	12757	L0_rtl/repo_8f50fa5/test_lc.py	1ff9236d902015b925381a1a6e9ee25c	$NPU/chip3 @ git 8f50fa5:test_lc.py
+0c624e99e8887a29763e2161d11e5ca9	11304	L0_rtl/repo_8f50fa5/test_ld.py	bfd85789965a53b51270e65dfec84d46	$NPU/chip3 @ git 8f50fa5:test_ld.py
+6e6a3f6b2a80931f45f34bdffaa1ca99	12705	L0_rtl/repo_8f50fa5/test_lm.py	e1c0db41fd0939f4b08531836f7f6d5a	$NPU/chip3 @ git 8f50fa5:test_lm.py
+a23a0ed90bfa5e7cf4f32df6ee1939f6	5620	L0_rtl/repo_8f50fa5/test_ln.py	0d11e75fac533eab5d3625cd47091291	$NPU/chip3 @ git 8f50fa5:test_ln.py
+fe1b3c5fa9b82a3ddc55a47fc3bcb72b	10577	L0_rtl/repo_8f50fa5/test_ls.py	6502ffda7c25113dc42e496591d40580	$NPU/chip3 @ git 8f50fa5:test_ls.py
+91b3a5f1c50ae59d652841b3e95a6f25	19596	L0_rtl/repo_8f50fa5/test_mlp.py	244cbac4a2fa097b1de1c6353d101d25	$NPU/chip3 @ git 8f50fa5:test_mlp.py
+b46a4f9adb271eec75ce373bb4f8d6aa	4725	L0_rtl/repo_8f50fa5/test_ms.py	8e2e847cd5cf124fde3d702660161ea2	$NPU/chip3 @ git 8f50fa5:test_ms.py
+a2d804914db68bb7dd8622949b5379c7	8847	L0_rtl/repo_8f50fa5/test_nq.py	819c748407a22e4edc398b85aee8e021	$NPU/chip3 @ git 8f50fa5:test_nq.py
+60acdbc755e186456a25a4bd4a420a39	5133	L0_rtl/repo_8f50fa5/test_of3lut.py	b1daa3b68a5f8396a106efac69466d1a	$NPU/chip3 @ git 8f50fa5:test_of3lut.py
+e94c4d3304d2fe4c8d03bae081f94a7e	15670	L0_rtl/repo_8f50fa5/test_pd.py	7939f9dbaba6885f486238edb51050ec	$NPU/chip3 @ git 8f50fa5:test_pd.py
+92b6b98bad2e33ac3db23d7ca8351da0	8168	L0_rtl/repo_8f50fa5/test_qkn.py	1719bb62b624bcf00a17e13ac057f3d1	$NPU/chip3 @ git 8f50fa5:test_qkn.py
+ef9acb60acdeee22e75af092120067b9	5019	L0_rtl/repo_8f50fa5/test_rmsnorm.py	7a16922ce4c3282b83390181e188baee	$NPU/chip3 @ git 8f50fa5:test_rmsnorm.py
+ee804a72a348e8badfc21b754a6b4a2b	6673	L0_rtl/repo_8f50fa5/test_rnch.py	95956625a71cdb2d975a477bf699b08b	$NPU/chip3 @ git 8f50fa5:test_rnch.py
+c008799c1148320f386eb77730432542	12989	L0_rtl/repo_8f50fa5/test_top.py	10908cbe829729b4f3a792a2850c4b92	$NPU/chip3 @ git 8f50fa5:test_top.py
+124de08494c8fb14e171446bd38b18b5	8044	L0_rtl/repo_8f50fa5/test_vu.py	bf83af19df84171452d01df9489c7a55	$NPU/chip3 @ git 8f50fa5:test_vu.py
+05794ee3cf9529ff71e6852362066e3b	4019	L0_rtl/repo_8f50fa5/tile5.v	152291a03fc4aea62f4285b973305bd9	$NPU/chip3 @ git 8f50fa5:tile5.v
+a51396664a27b91d0a7de23dccda7328	7805	L0_rtl/repo_8f50fa5/vec_misc.v	ffb31dc7a95e9491e57cf5c0b3b392c9	$NPU/chip3 @ git 8f50fa5:vec_misc.v
+70e74fe24ba6c8e4bef1f1c7a37aade4	19325	L0_rtl/repo_8f50fa5/vec_unit.v	503f3a6b094b6ebaa4f46ab119aad689	$NPU/chip3 @ git 8f50fa5:vec_unit.v
+9cc37f2cffde418c9cac3cd49b6807cb	331	L0_rtl/repo_8f50fa5/n1a/Makefile.rnch	9cc37f2cffde418c9cac3cd49b6807cb	$NPU/chip3 @ git 8f50fa5:n1a/Makefile.rnch
+3472b420cfe4e6fa6d7dc16e97c11d6a	10595	L0_rtl/repo_8f50fa5/n1a/al_ref.py	557dabb8f4d2fe7b10f26b886fbeb34f	$NPU/chip3 @ git 8f50fa5:n1a/al_ref.py
+1322a8a190faec9752c4b3e35c576bdf	21109	L0_rtl/repo_8f50fa5/n1a/gemm_top5.v	59e65534ddf515ddcbaa5143030f0699	$NPU/chip3 @ git 8f50fa5:n1a/gemm_top5.v
+21a488940cf82abf8aea16a3c84710ce	23801	L0_rtl/repo_8f50fa5/n1a/mlp_top.v	7d5554a7f729949b6ea43d118da4ca5f	$NPU/chip3 @ git 8f50fa5:n1a/mlp_top.v
+1fa092b97799376ee93a5e8fab5c70be	17699	L0_rtl/repo_8f50fa5/n1a/nq_top.v	343d46577f1521d47f78d8d80568d387	$NPU/chip3 @ git 8f50fa5:n1a/nq_top.v
+bb14b45b80c2f392d92395763d6d3fac	8283	L0_rtl/repo_8f50fa5/n1a/outfuse3.v	630caef38f932160fb9b3b82692d5334	$NPU/chip3 @ git 8f50fa5:n1a/outfuse3.v
+fff9339ba1e13b045c97307f10a557eb	15625	L0_rtl/repo_8f50fa5/n1a/rmsnorm.v	0cef99ba77bc6814bc6e2248c6805604	$NPU/chip3 @ git 8f50fa5:n1a/rmsnorm.v
+802afec0f2ebd69f63d66c61c5f0e7e8	924	L0_rtl/repo_8f50fa5/n1a/run_n1a.sh	02fb465c91bc4d4354a841547244d8cb	$NPU/chip3 @ git 8f50fa5:n1a/run_n1a.sh
+c8bac3b11cc2abbc39b55a10753e7dc9	851	L0_rtl/repo_8f50fa5/n1a/run_n1a_lc.sh	6d5476acf6a7f8b3a7b0b5b7d08e2b06	$NPU/chip3 @ git 8f50fa5:n1a/run_n1a_lc.sh
+50a03702d5da33b04bc5a7ab3a0290d9	937	L0_rtl/repo_8f50fa5/n1a/run_n1a_mlp.sh	eeb4de42c58447e15a53a9fe7f992af1	$NPU/chip3 @ git 8f50fa5:n1a/run_n1a_mlp.sh
+faf73597ea60f44ccfe24ebb00a9ab2c	691	L0_rtl/repo_8f50fa5/n1a/run_n1a_nq.sh	de664cad3a05156b6e0022d4ccf11852	$NPU/chip3 @ git 8f50fa5:n1a/run_n1a_nq.sh
+999cc45fec388590d2dc348db3907cad	11761	L0_rtl/repo_8f50fa5/n1a/test_lc.py	7400020ff1a21376b299bc2cb6416c52	$NPU/chip3 @ git 8f50fa5:n1a/test_lc.py
+01ab2a80c6a88c72a1cb763f83ef940f	16571	L0_rtl/repo_8f50fa5/n1a/test_mlp.py	f7627639585f383994262d1ecbbb51dc	$NPU/chip3 @ git 8f50fa5:n1a/test_mlp.py
+a2d804914db68bb7dd8622949b5379c7	8847	L0_rtl/repo_8f50fa5/n1a/test_nq.py	819c748407a22e4edc398b85aee8e021	$NPU/chip3 @ git 8f50fa5:n1a/test_nq.py
+166741afb9b18c85ff1982e21214d715	6494	L0_rtl/repo_8f50fa5/n1a/test_rnch.py	735637b2337b9aeaf02a536ac2a93330	$NPU/chip3 @ git 8f50fa5:n1a/test_rnch.py
+94a61deea195846ceae7eb05f6268cf2	2906	L0_rtl/repo_8f50fa5/n1a/tile5.v	a172225db144737cc1a13c2bf93ae154	$NPU/chip3 @ git 8f50fa5:n1a/tile5.v
+43ca1639b0147eefd3bb166a451123ef	4755	L0_rtl/repo_8f50fa5/n1a/vec_misc.v	334893162881267574d5e4375695f8ae	$NPU/chip3 @ git 8f50fa5:n1a/vec_misc.v
+84010aebcee1a7743f3aef224eb8a8b5	621	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.blk	84010aebcee1a7743f3aef224eb8a8b5	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.blk
+102ec5e2eee0aa0ca0b33a2d307a50eb	326	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.da	102ec5e2eee0aa0ca0b33a2d307a50eb	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.da
+b962298371d4c8c11e74c875d66ec347	292	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.gv	b962298371d4c8c11e74c875d66ec347	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.gv
+0680a681fe19ddfc01dc78f9616acf0f	687	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.lc	0680a681fe19ddfc01dc78f9616acf0f	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.lc
+4d11721ce26a26faad3c7695401f6f3b	763	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.lm	4d11721ce26a26faad3c7695401f6f3b	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.lm
+7a5d0593ec0f739d5f40f1519607a132	282	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.ln	7a5d0593ec0f739d5f40f1519607a132	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.ln
+ed3ecb3e6da951e9113fa892e49eef5f	678	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.ls	ed3ecb3e6da951e9113fa892e49eef5f	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.ls
+1f7093a21418d0a03bf137c9edfa81f3	542	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.mlp	1f7093a21418d0a03bf137c9edfa81f3	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.mlp
+17fd750fd62e9375ea6c5af483ab8937	360	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.ms	17fd750fd62e9375ea6c5af483ab8937	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.ms
+183c56015824fb4b2965d93df81efa47	512	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.nq	183c56015824fb4b2965d93df81efa47	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.nq
+cf8e7852f98c873d7af6ccb3706c6239	295	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.ofl	cf8e7852f98c873d7af6ccb3706c6239	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.ofl
+63d7b8dc7ad0d759434ae4d229f3aaad	353	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.qkn	63d7b8dc7ad0d759434ae4d229f3aaad	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.qkn
+8ffab86c0e9fee932630122f33e74ab8	292	L0_rtl/repo_8f50fa5/bak_extmem/Makefile.rn	8ffab86c0e9fee932630122f33e74ab8	$NPU/chip3 @ git 8f50fa5:bak_extmem/Makefile.rn
+f9d488a021d8440ad8ad83758656f5a0	16015	L0_rtl/repo_8f50fa5/bak_extmem/gemm_top5.v	4ffaae8de4e750efb1359146e99564e9	$NPU/chip3 @ git 8f50fa5:bak_extmem/gemm_top5.v
+7027a593488f01a89fdaa54c691ff070	32449	L0_rtl/repo_8f50fa5/bak_extmem/layer_core.v	4432b413460ccc36cf7aa140c505d61b	$NPU/chip3 @ git 8f50fa5:bak_extmem/layer_core.v
+ac132f2adae6c3b31f8423f44e118695	42851	L0_rtl/repo_8f50fa5/bak_extmem/layer_loop.v	7f8ce68ac779bb64a35b4e2e06c9ee3e	$NPU/chip3 @ git 8f50fa5:bak_extmem/layer_loop.v
+5cf984954e65b1a388b7213a07d9d482	36456	L0_rtl/repo_8f50fa5/bak_extmem/layer_seq.v	58280fd20f3fdb61b63afc3fb6a942db	$NPU/chip3 @ git 8f50fa5:bak_extmem/layer_seq.v
+2d0a5a5454dc9d79e0112672f6c3b98f	977	L0_rtl/repo_8f50fa5/bak_extmem/lloop_regs.py	a835e5c5ffe7c8c2e0fafae012ad7879	$NPU/chip3 @ git 8f50fa5:bak_extmem/lloop_regs.py
+3839f884fdcacafbe1d5d16cbcd7fa5e	965	L0_rtl/repo_8f50fa5/bak_extmem/lseq_regs.py	8a410067cc85451e41b955f6a0dd35ea	$NPU/chip3 @ git 8f50fa5:bak_extmem/lseq_regs.py
+56133b1ae658d36615493d013e906ed4	15338	L0_rtl/repo_8f50fa5/bak_extmem/mk_core.py	586996307ef82cf0c1e028471000fc50	$NPU/chip3 @ git 8f50fa5:bak_extmem/mk_core.py
+4156935a7beec6bf166e296595dfa41a	9190	L0_rtl/repo_8f50fa5/bak_extmem/mk_loop.py	fc29e4d416d2c7720a66b9913a9d5691	$NPU/chip3 @ git 8f50fa5:bak_extmem/mk_loop.py
+009d9d927e1d1b22fc0b8290d962bd22	7178	L0_rtl/repo_8f50fa5/r1/attn_block.v	dce64fff5d75ec06f883570a9471cde2	$NPU/chip3 @ git 8f50fa5:r1/attn_block.v
+8343af99adf25e9b622b83702faa4210	15825	L0_rtl/repo_8f50fa5/r1/attn_top.v	a3a67c4c1e2e5b98562d781cb991327d	$NPU/chip3 @ git 8f50fa5:r1/attn_top.v
+3e2f6cdbc685b1458bc3641ac20f6b02	20711	L0_rtl/repo_8f50fa5/r1/gemm_top5.v	296e9bf9f0376f79e866c9d4096735da	$NPU/chip3 @ git 8f50fa5:r1/gemm_top5.v
+3466558d61ec1dcd8ab8b2596dfe5c18	22060	L0_rtl/repo_8f50fa5/r1/mlp_top.v	b390b788719d4a64af25aeb4adc7eb52	$NPU/chip3 @ git 8f50fa5:r1/mlp_top.v
+58db16336392e4e7c21f70266b562709	7651	L0_rtl/repo_8f50fa5/r1/outfuse3.v	b1f7b180accb718e847743e4b1cf9565	$NPU/chip3 @ git 8f50fa5:r1/outfuse3.v
+08e5606cf9989ed0a7767cc1c327d29f	1036	L0_rtl/repo_8f50fa5/r1/run_r1blk.sh	f967423e2f2e439d0fc1fcc29349c2a3	$NPU/chip3 @ git 8f50fa5:r1/run_r1blk.sh
+495d12357c71b93f88bf5b87c27d17f9	867	L0_rtl/repo_8f50fa5/r1/run_r1mlp.sh	e19364b475d1857a688a9af677fc3497	$NPU/chip3 @ git 8f50fa5:r1/run_r1mlp.sh
+764e85c31eb57f734829cbb6b1f917a0	8424	L0_rtl/repo_8f50fa5/r1/test_blk.py	be65a25c1df0376b1bdc3d7c95a5c059	$NPU/chip3 @ git 8f50fa5:r1/test_blk.py
+6fb39b113067972ff4049d7e7a84cb23	14917	L0_rtl/repo_8f50fa5/r1/test_mlp.py	0ce1cd17d92a33b886338cbe2a8a46b6	$NPU/chip3 @ git 8f50fa5:r1/test_mlp.py
+5227d7b19c859dec45adaffd9d67c1a9	2856	L0_rtl/repo_8f50fa5/r1/tile5.v	a015f50a340bd6cb0545ea368ca9385b	$NPU/chip3 @ git 8f50fa5:r1/tile5.v
+212870d6027d2e4d034e964b6a370269	10298	L0_rtl/repo_8f50fa5/r2/al_ref.py	0f16aeccdc2e9c943b58e195658715bb	$NPU/chip3 @ git 8f50fa5:r2/al_ref.py
+143de2c38a4c14d8bd96ada9004394dd	33394	L0_rtl/repo_8f50fa5/r2/layer_core.v	fec4eec5f8776c2ade508a92579df301	$NPU/chip3 @ git 8f50fa5:r2/layer_core.v
+70f2b4c87cc36a1e39111fd0286e3906	37398	L0_rtl/repo_8f50fa5/r2/layer_seq.v	57a1838262c16af84c756c8fd9fbd778	$NPU/chip3 @ git 8f50fa5:r2/layer_seq.v
+5eb2764a44907eab982c1f498ea8c182	965	L0_rtl/repo_8f50fa5/r2/lseq_regs.py	d750ffd85412a5a36ef47d14d174ee39	$NPU/chip3 @ git 8f50fa5:r2/lseq_regs.py
+14607b5377ea8d1b7ed8c479da144cd5	22631	L0_rtl/repo_8f50fa5/r2/mlp_top.v	49218b914ee871e9867e6899acee9857	$NPU/chip3 @ git 8f50fa5:r2/mlp_top.v
+b61efe99018ac27b7e86b5c7fe200d01	16677	L0_rtl/repo_8f50fa5/r2/nq_top.v	47f0454685301c9f9fc67546fdb22a6e	$NPU/chip3 @ git 8f50fa5:r2/nq_top.v
+01e7540234432b3995a101cdbf72c147	13612	L0_rtl/repo_8f50fa5/r2/pj_top.v	a61355c82ebb42757b14a24c4a08a8d3	$NPU/chip3 @ git 8f50fa5:r2/pj_top.v
+98262331203c9801ab67924e5c05d9f1	1455	L0_rtl/repo_8f50fa5/r2/run_r2.sh	b532266d3729ea07a6a5b5850d24895f	$NPU/chip3 @ git 8f50fa5:r2/run_r2.sh
+41ff658b9507e8d741e5eaaf482d905c	10695	L0_rtl/repo_8f50fa5/r2/test_lc.py	9c3f31727fffc0040b9bc979e0b1901a	$NPU/chip3 @ git 8f50fa5:r2/test_lc.py
+fe1b3c5fa9b82a3ddc55a47fc3bcb72b	10577	L0_rtl/repo_8f50fa5/r2/test_ls.py	6502ffda7c25113dc42e496591d40580	$NPU/chip3 @ git 8f50fa5:r2/test_ls.py
+6a1967acb0258a1b490391de3da8f384	8045	L0_rtl/repo_8f50fa5/r2/test_nq.py	82fe9d1b982df5e1d9893d9b04074fea	$NPU/chip3 @ git 8f50fa5:r2/test_nq.py
+51e774e014854146f76f49f169aa40e9	6239	L0_rtl/repo_8f50fa5/r2/tools/int4_eval.py	6920f9d78a2c17398824e0ab66ff18f1	$NPU/chip3 @ git 8f50fa5:r2/tools/int4_eval.py
+868c8d1d9796bd6b36588310960e9e54	4783	L0_rtl/repo_8f50fa5/syn/gen_cells.py	42a521bfadc19015532bcc9cd0db7413	$NPU/chip3 @ git 8f50fa5:syn/gen_cells.py
+a1b8fcd58d3db2c6846f57fbafeed46d	7518	L0_rtl/repo_8f50fa5/syn/gen_sram.py	a48795c8e68a65981ffb0eee7ef6479d	$NPU/chip3 @ git 8f50fa5:syn/gen_sram.py
+47e4f57a147846dee39e295db4f82add	8451	L0_rtl/repo_8f50fa5/syn/pwr_annot.py	1a6ff913d703d26eb2d68dd8aaa181c5	$NPU/chip3 @ git 8f50fa5:syn/pwr_annot.py
+12b6bdf97c7a13223d05116749651795	943	L0_rtl/repo_8f50fa5/syn/run_s1.sh	37051e8c90f80013a9c6f429b00c4a81	$NPU/chip3 @ git 8f50fa5:syn/run_s1.sh
+b3fd9ed0154c9600a94e568f9ca10847	595	L0_rtl/repo_8f50fa5/syn/run_s7.sh	a946662020ad50661f01d8259abc2e67	$NPU/chip3 @ git 8f50fa5:syn/run_s7.sh
+066bbd839f1bcbd2fdd5ad95a95847a9	26707	L0_rtl/repo_8f50fa5/syn/run_syn.py	543439f89f4426d5b45e7d104381927b	$NPU/chip3 @ git 8f50fa5:syn/run_syn.py
+ff7acad4955912c6f81e6ecd91731694	994	L0_rtl/repo_8f50fa5/syn/sync_ram_macro.v	413f6af4e20ef9df30a8ef1b7e04be0a	$NPU/chip3 @ git 8f50fa5:syn/sync_ram_macro.v
+30ebd54d029df35cdd4e96bbb2e858f2	1580	L0_rtl/repo_8f50fa5/m1/patch_b0.py	661d217a56aacb7c0bc4f92f1c786e5b	$NPU/chip3 @ git 8f50fa5:m1/patch_b0.py
+bc3c01e68ac67eff3293be14f419f81d	1073	L0_rtl/repo_8f50fa5/m1/patch_syn.py	3824c11a6982f41912706cbfccae0366	$NPU/chip3 @ git 8f50fa5:m1/patch_syn.py
+118571cd3e274a39a5e495979cca4b9f	1245	L0_rtl/repo_8f50fa5/eq_t1b/run_all.sh	a8a9debdd4802e1956f9e17925ceeb95	$NPU/chip3 @ git 8f50fa5:eq_t1b/run_all.sh
+6053977050dd114169436e4648a474d9	528	L0_rtl/repo_8f50fa5/eq_t1b/run_ateq.sh	6053977050dd114169436e4648a474d9	$NPU/chip3 @ git 8f50fa5:eq_t1b/run_ateq.sh
+56c0b8e90c9894291eb12bfaa35e1a79	620	L0_rtl/repo_8f50fa5/eq_t1b/run_eq.sh	89bf91f425f5c9ada9531d206a3b1591	$NPU/chip3 @ git 8f50fa5:eq_t1b/run_eq.sh
+9985b0f02f4cb5d7146888deb6eaf8bf	544	L0_rtl/repo_8f50fa5/eq_t1b/run_kveq.sh	9985b0f02f4cb5d7146888deb6eaf8bf	$NPU/chip3 @ git 8f50fa5:eq_t1b/run_kveq.sh
+6f9f2afa795c8a6eb06efbf8babbe28d	511	L0_rtl/repo_8f50fa5/eq_t1b/run_nqeq.sh	6f9f2afa795c8a6eb06efbf8babbe28d	$NPU/chip3 @ git 8f50fa5:eq_t1b/run_nqeq.sh
+fa02aaaec2553ca608764d96c3ee9d7f	3353	L0_rtl/repo_8f50fa5/eq_t1b/tb_at.sv	5b6e5aa62429f320d4a69434e11efb40	$NPU/chip3 @ git 8f50fa5:eq_t1b/tb_at.sv
+7cfca9472bacf8980ce8520b5bc4cce9	2274	L0_rtl/repo_8f50fa5/eq_t1b/tb_common.svh	5e5bdecc45920f5fc64412fe1557d625	$NPU/chip3 @ git 8f50fa5:eq_t1b/tb_common.svh
+3e60b1dd7d6e8a8f5e476f4e06678ac9	5656	L0_rtl/repo_8f50fa5/eq_t1b/tb_kv.sv	2fc1169323f32575ed2bc9934d8453c7	$NPU/chip3 @ git 8f50fa5:eq_t1b/tb_kv.sv
+c439b6e1f037e013a5a1d533183b43b4	4420	L0_rtl/repo_8f50fa5/eq_t1b/tb_mlp.sv	c439b6e1f037e013a5a1d533183b43b4	$NPU/chip3 @ git 8f50fa5:eq_t1b/tb_mlp.sv
+5f085265a52e0548a57e6a10e4fb4666	4520	L0_rtl/repo_8f50fa5/eq_t1b/tb_mlpg.sv	d601d5b58e4f10bb1875e9c1ccbf46ca	$NPU/chip3 @ git 8f50fa5:eq_t1b/tb_mlpg.sv
+3ce54237483e332dcee0b2f3a9f9c64d	5858	L0_rtl/repo_8f50fa5/eq_t1b/tb_nq.sv	e3fb12431ec9eefd24a4bb0e7b7198d2	$NPU/chip3 @ git 8f50fa5:eq_t1b/tb_nq.sv
+dda4dde2d86f04054bf7d0537109c747	3296	L0_rtl/repo_8f50fa5/eq_t1b/tb_pj.sv	dda4dde2d86f04054bf7d0537109c747	$NPU/chip3 @ git 8f50fa5:eq_t1b/tb_pj.sv
+51e774e014854146f76f49f169aa40e9	6239	L0_rtl/repo_8f50fa5/tools/int4_eval.py	6920f9d78a2c17398824e0ab66ff18f1	$NPU/chip3 @ git 8f50fa5:tools/int4_eval.py
+95ec68c556cdf3a13b0509596640b8bb	28797	L0_rtl/repo_8f50fa5/p3b/kv_prep.v	3b1a9ca1cf14d75ec82f01fc0d6f1a90	$NPU/chip3 @ git 8f50fa5:p3b/kv_prep.v
+535f8371119d4773b499d0506e663c3c	12480	L0_rtl/repo_8f50fa5/p3b/rowquant.v	e271931ebe0524b889dd48153f6d74ea	$NPU/chip3 @ git 8f50fa5:p3b/rowquant.v
+92e011e0842250f7c9b14661601d3e50	6918	L0_rtl/repo_8f50fa5/p1/attn_block.v	8f4fd4dfdf5f29617f084748ab331263	$NPU/chip3 @ git 8f50fa5:p1/attn_block.v
+f6f23eb1f8fae4ad917a0b5f0e430c3f	13757	L0_rtl/repo_8f50fa5/p1/attn_top.v	6003a24b1bd8ad209323b43d20d75b57	$NPU/chip3 @ git 8f50fa5:p1/attn_top.v
+e6abe7d8219443e366b8bf32bd37e691	19762	L0_rtl/repo_8f50fa5/p1/gemm_top5.v	a0f5f17ee9498feb1911f997234afa00	$NPU/chip3 @ git 8f50fa5:p1/gemm_top5.v
+ee1d17abbe530cc52c2ec2eb2de053ef	24530	L0_rtl/repo_8f50fa5/p1/kv_prep.v	96cc5371f3d322279d957a08eeb01057	$NPU/chip3 @ git 8f50fa5:p1/kv_prep.v
+6f07d656081b66c47f6bf1e32111b131	18930	L0_rtl/repo_8f50fa5/p1/mlp_top.v	1a09d89a3f426db7771de98603a2a22b	$NPU/chip3 @ git 8f50fa5:p1/mlp_top.v
+7f0c8341667fb72e90936c458871655b	13007	L0_rtl/repo_8f50fa5/p1/nq_top.v	2ecfd1220f5f0711ff618d764e8b1e1d	$NPU/chip3 @ git 8f50fa5:p1/nq_top.v
+25f31ba9e0d0adee64bf327c66339f24	4489	L0_rtl/repo_8f50fa5/p1/patch_tests.py	7b2bbabd8fc363f1fd52c39000c53f33	$NPU/chip3 @ git 8f50fa5:p1/patch_tests.py
+86f54cc0d2678d37d39fccd86eadaa5b	11650	L0_rtl/repo_8f50fa5/p1/pj_top.v	e104a4ebca5f93d13ce45998307f609d	$NPU/chip3 @ git 8f50fa5:p1/pj_top.v
+ba274a6724eec2b35dedc2068188856f	6939	L0_rtl/repo_8f50fa5/p2/attn_block.v	d3cd24aed3f00d549641afac78e56360	$NPU/chip3 @ git 8f50fa5:p2/attn_block.v
+9174e2b6922e451f920b7898ef902a96	26678	L0_rtl/repo_8f50fa5/p2/kv_prep.v	a34eda59beb42f9f1c429bf17dbb9795	$NPU/chip3 @ git 8f50fa5:p2/kv_prep.v
+c45f0be5a4c72ddd71adce3a3c24be8e	13322	L0_rtl/repo_8f50fa5/p2/nq_top.v	b3983f7b50e9dc3efea2496c9d97139b	$NPU/chip3 @ git 8f50fa5:p2/nq_top.v
+f3edb666e9ad7b302cd7e1cb6015451b	595	L0_rtl/repo_8f50fa5/p2/patch_layer.py	1a60dc79420ff6de56c0ada2a0fd286c	$NPU/chip3 @ git 8f50fa5:p2/patch_layer.py
+92b6b98bad2e33ac3db23d7ca8351da0	8168	L0_rtl/repo_8f50fa5/p2/test_qkn.py	1719bb62b624bcf00a17e13ac057f3d1	$NPU/chip3 @ git 8f50fa5:p2/test_qkn.py
+7cc8cf311c7dc8e6c194a252146f9f57	14719	L0_rtl/repo_8f50fa5/p3/attn_top.v	32b40cec69fc8cd1418185962aeee0f0	$NPU/chip3 @ git 8f50fa5:p3/attn_top.v
+bba9ff0a5e28cb29654ceb0bfe58f669	28330	L0_rtl/repo_8f50fa5/p3/kv_prep.v	9ce3e5077b3a4464ab16a6fded0e2a31	$NPU/chip3 @ git 8f50fa5:p3/kv_prep.v
+4fd8171b5708949c9d7dad3ab1e64f58	21014	L0_rtl/repo_8f50fa5/p3/mlp_top.v	eb4b24526d22f3c0dff2256d1a8ad02e	$NPU/chip3 @ git 8f50fa5:p3/mlp_top.v
+fc190c2e0217e04caf80348c2da538d4	16483	L0_rtl/repo_8f50fa5/p3/nq_top.v	3ef9210658f640564124419d7ee90f23	$NPU/chip3 @ git 8f50fa5:p3/nq_top.v
+d9c4de802d854b2415a947063e111854	1823	L0_rtl/repo_8f50fa5/p3/patch_tests.py	75aca59d3af7f02a0786ca641c1886a7	$NPU/chip3 @ git 8f50fa5:p3/patch_tests.py
+2a89920f15116d5a13b993dce9d7ca76	13418	L0_rtl/repo_8f50fa5/p3/pj_top.v	9360331f4a65e65f5abdee690c41f8f8	$NPU/chip3 @ git 8f50fa5:p3/pj_top.v
+bd84728f1940116c7f4547104b9f8ecf	13078	L0_rtl/repo_8f50fa5/p3/rmsnorm.v	8e7b53c164d1738491216130179e963b	$NPU/chip3 @ git 8f50fa5:p3/rmsnorm.v
+6f52c36780c74ba686585920af8cb919	12093	L0_rtl/repo_8f50fa5/p3/rowquant.v	5bde0dd940eedeab643f475d3c7edbc5	$NPU/chip3 @ git 8f50fa5:p3/rowquant.v
+195740e6041ec9799b4228113f9bfa4c	10817	L0_rtl/repo_8f50fa5/p3/softmax.v	f06d6980186c2ad9825e816ac742726a	$NPU/chip3 @ git 8f50fa5:p3/softmax.v
+c4c6e96cba82921d33f6b39ab9e87357	16663	L0_rtl/chip/npu_chip.v	f12440699595ed3cba3ae21fa200a765	$SCR/chip4/npu_chip.v
+d2ce5271ee17d29ba9151d882c3bdb3c	3721	L0_rtl/regress/accept_f2l.sh	af37a6be8a49d589cec24f1efb7539e5	(server copy, collect_missing.sh / miss.tgz)
+45eee52b5e9171b38b4bc054dda1b2bb	20502	L0_rtl/regress/mk_loop.py	783875ef18cef05d1aacc5a6a13ba6d2	(server copy, collect_missing.sh / miss.tgz)
+2f49f2353a4fd9a19cdfd2a1aab54fbe	1868	L0_rtl/regress/mut_f1b.sh	0106a4b573cc31496891047c7a2ca6a5	(server copy, collect_missing.sh / miss.tgz)
+0ea7a699804cbabac1612f38555cfb5c	1839	L0_rtl/regress/mut_o1.sh	a4ef30e29a197b95fed06eb4d03fb334	(server copy, collect_missing.sh / miss.tgz)
+ac5041f324fcc89c208febde00fd6938	1969	L0_rtl/regress/mut_r3b1b.sh	2924fcea40168d6f50a4424123d9ced7	(server copy, collect_missing.sh / miss.tgz)
+42d6bbf786584d5f6454af90149d2996	327	L0_rtl/regress/npu_env.sh	428a7c762bfd4aad4ffb86de11616c9e	(server copy, collect_missing.sh / miss.tgz)
+6a8c509943d056b3326bd27060811797	433	L0_rtl/regress/reg_lm2.sh	7c83e2e8a62c417afe0d7ad7567d9d8f	(server copy, collect_missing.sh / miss.tgz)
+4da78a45a7778420ecbe705607963e9a	6439	L0_rtl/regress/regress_f2l.sh	8fb558871c528b2a5e73a04055af708b	(server copy, collect_missing.sh / miss.tgz)
+90174ade47719a5ac93a3e6911411016	4102	L0_rtl/regress/regress_hpc.sh	76ab3c11b1c3ed0f1f7c1d545db6f97b	(server copy, collect_missing.sh / miss.tgz)
+69fe04970c9df681e4dd5e76cae79768	641	L0_rtl/regress/run_blk.sh	34ef54ed37c9c1abe2c3f995cbbf5da5	(server copy, collect_missing.sh / miss.tgz)
+9635e9cf01ab42db6862a68456b0f870	755	L0_rtl/regress/run_lc.sh	d69f29fb6503c614793a1c5352d7593b	(server copy, collect_missing.sh / miss.tgz)
+eda87f0741ebb97aaa089c0eb0579673	841	L0_rtl/regress/run_lc_silu.sh	9fe0689932c619cdca425ce1868a26b4	(server copy, collect_missing.sh / miss.tgz)
+aed40aa5323cb1af3157c4033e5aa288	755	L0_rtl/regress/run_ls.sh	6607654953a9b45b4ea013147526b4bb	(server copy, collect_missing.sh / miss.tgz)
+5a0999e696ea7b9db088b0b2596be63a	667	L0_rtl/regress/run_mlp.sh	aa23e2f0be674862a13e62f99a2a5305	(server copy, collect_missing.sh / miss.tgz)
+802afec0f2ebd69f63d66c61c5f0e7e8	924	L0_rtl/regress/run_n1a.sh	02fb465c91bc4d4354a841547244d8cb	(server copy, collect_missing.sh / miss.tgz)
+3607dee623024bc98eb0db4aa09e42b4	613	L0_rtl/regress/run_nq.sh	30ee4f742eb6ff85b1a14a3092652fcb	(server copy, collect_missing.sh / miss.tgz)
+f6f4e6c1b0dbbe88cc4ffc4ece1b59eb	1099	L0_rtl/regress/run_o1_lc.sh	610feb7ce5cb986a628aad87afbaf60f	(server copy, collect_missing.sh / miss.tgz)
+c75051d9872dfa40dbe431e626feebbf	1011	L0_rtl/regress/run_o1_lm.sh	1deeb83d648d96130cd135453b3aa293	(server copy, collect_missing.sh / miss.tgz)
+55ade84586d993f341e5d7e45a53366b	734	L0_rtl/regress/run_qkn.sh	c164c75d708be548b480502a0cd63081	(server copy, collect_missing.sh / miss.tgz)
+df2ca2bf84d8b81287bf0a56466c1a4b	1400	L0_rtl/regress/run_r3b1b.sh	48b975ed10f6e00092ee9979f29c7752	(server copy, collect_missing.sh / miss.tgz)
+3d6007b1d0c96cc88d95d8410b8f2b28	1018	L0_rtl/regress/run_top.sh	f3a63ee34279ce93d800e2ca8fcb9f87	(server copy, collect_missing.sh / miss.tgz)
+21f70203f8f2b4c718bf7fa303e365c0	3569	L0_rtl/tile_cluster/gemm_stub.v	1e7cbcee52b113da6121a760bdff1b63	$NPU/jobs/tbpair/gemm_stub.v
+67d4a5e98fc797526885c4bc9c998826	8504	L0_rtl/tile_cluster/npu_array.v	04b96f5d02a414692dec4afb46552968	$NPU/jobs/tbpair/npu_array.v
+1f02e4268b615cb40ca802a5591e9ffd	13340	L0_rtl/tile_cluster/npu_tile.v	2a1f7a3b427e8c3dcf3172236e1276db	$NPU/jobs/tbpair/npu_tile.v
+92fe8820824ae98a64a3008d9baa79da	12518	L0_rtl/tile_cluster/tb_array.v	051f26e0c6a5e00aab9145ae76e3c1d7	$NPU/jobs/tbpair/tb_array.v
+abffc9b2c2542083437ca69b0f23a235	8482	evidence/lecg.py	abffc9b2c2542083437ca69b0f23a235	$SCR/v12/lecg.py
+e820f933e890b4574a0bf177ef4047b5	4398	evidence/lecg_37997141.out	64d1bb4f523babc520da7d59431cf2df	$SCR/v12/lecg_37997141.out
+5ab0805a4445033e3a0215c5e6a6f04d	616	evidence/nd_37998344.out	c7b0d45e376d20942c46b5e2ec9e4663	$SCR/v12/nd_37998344.out
+b9e2f1c0991f0dc95adbe5cc6355ab87	1691	evidence/step_icgu.sh	24a32e40ba531fdb7442d7aa636b2102	$SCR/v12/step_icgu.sh
+639c86801949380784f30783351e8563	2420	evidence/step_lecg.sh	dbdec88f420a2877f205a77a48168643	$SCR/v12/step_lecg.sh
+2f88d19bea254413dbde854eba1b7265	486	evidence/step_nd.sh	f413d8efe282d9afc2a89af09824c2b2	$SCR/v12/step_nd.sh
+0c9700d1f43561e092b129de700ab1e8	4581	evidence/step_resyn.sh	dd17004c306bac4d39b28395702600e9	$SCR/v12/step_resyn.sh
+fb8bcfef5d22983bd811b8e0c9c4dfe5	6709	evidence/resyn/git_status.txt	fb8bcfef5d22983bd811b8e0c9c4dfe5	$SCR/v12/resyn/git_status.txt
+0116d3640d1d4005837c1cd0849c234c	166	evidence/resyn/helpers_md5.txt	7efb955eb65b863d756c4c5956f5bea8	$SCR/v12/resyn/helpers_md5.txt
+cd92be44c492e42d07044a63e83032dd	304	evidence/resyn/rtl_md5_git.txt	cd92be44c492e42d07044a63e83032dd	$SCR/v12/resyn/rtl_md5_git.txt
+93653d77ebdbada796392e1d5a8915c6	250	evidence/resyn/rtl_md5_patched.txt	93653d77ebdbada796392e1d5a8915c6	$SCR/v12/resyn/rtl_md5_patched.txt
+a3d4f2e0760e35d4ae999e79c5d85a35	2547	evidence/scripts/step_gcmp.sh	5567a06e5e872738d28ebea2d6605838	(server copy, collect_missing.sh / miss.tgz)
+b80c1f86b4ec035d3553b57ce00841d3	1934	evidence/gds_compare/gdschk.out	ccc9a18b8542fa01da38e165a9f20b5c	$SCR/v11/gdschk.out
+28a95ed22e9cd4187d64cc6790021b0d	2578	evidence/gds_compare/step_gcmp2.sh	bcde32cc234f6f60bbfdfe5a39ab42da	$NPU/v2/v11/step_gcmp2.sh
+09a260dba1dcb90c0750d2d8bce67bb6	2310	evidence/gds_compare/step_gdschk.sh	b872a49eac2ba086679a29e224476757	$NPU/v2/v11/step_gdschk.sh
+57a066b49f9c4ebd3ea050d593f36477	2792	evidence/gds_compare/step_prov.sh	a04ced4bc3a18c120dffe62f2f36b972	$NPU/v2/v11/step_prov.sh
+4e805aaa723300e3af707cd29aefe573	806675	evidence/lec/kepler_check.log	4e805aaa723300e3af707cd29aefe573	$SCR/v12/lec/kepler_check.log
+e36f6ce90905b3c1dbde720e6c312447	15732	evidence/lec/kepler_run.log	e36f6ce90905b3c1dbde720e6c312447	$SCR/v12/lec/kepler_run.log
+543163b043ae8ac4cd14cfd5d06810a3	890	evidence/lec/lec_mg.yml	543163b043ae8ac4cd14cfd5d06810a3	$SCR/v12/lec/lec_mg.yml
+332cbcd53181f60fe221d28718bc6ea9	1653	evidence/lec/merge.txt	ce2ce538c3bd23cfbf6eb4f9bc16dde9	$SCR/v12/lec/merge.txt
+2389db344e6c9dd2f54f2a3ae2a8372d	379	evidence/lec/netdiff.txt	2389db344e6c9dd2f54f2a3ae2a8372d	$SCR/v12/lec/netdiff.txt
+4dd9946555fc69b42ae04cc880be02af	435	evidence/lec/netdiff_v2.txt	4dd9946555fc69b42ae04cc880be02af	$SCR/v12/lec/netdiff_v2.txt
+21f70203f8f2b4c718bf7fa303e365c0	3569	L4_chip_v1.0/tbchip/gemm_stub.v	1e7cbcee52b113da6121a760bdff1b63	$NPU/jobs/tbpair/gemm_stub.v
+67d4a5e98fc797526885c4bc9c998826	8504	L4_chip_v1.0/tbchip/npu_array.v	04b96f5d02a414692dec4afb46552968	$NPU/jobs/tbpair/npu_array.v
+9bb6ca37be1a355fb96d71001bb380e7	16742	L4_chip_v1.0/tbchip/npu_chip.v	7a43c23ab557dca7507635e22585ffb5	$NPU/jobs/tbpair/npu_chip.v
+1f02e4268b615cb40ca802a5591e9ffd	13340	L4_chip_v1.0/tbchip/npu_tile.v	2a1f7a3b427e8c3dcf3172236e1276db	$NPU/jobs/tbpair/npu_tile.v
+ae9da2c37703ac701b23267f2ad3a330	4558	L4_chip_v1.0/tbchip/run_chip_tb.sh	c5b4a807c0beb59771ac6a36f61349ef	$NPU/jobs/tbpair/run_chip_tb.sh
+f404784e9fe82ee25f5b2749b5618669	5136	L4_chip_v1.0/tbchip/run_pair_tb.sh	20d46d2ee26a0689ac28500fa353c8cd	$NPU/jobs/tbpair/run_pair_tb.sh
+92fe8820824ae98a64a3008d9baa79da	12518	L4_chip_v1.0/tbchip/tb_array.v	051f26e0c6a5e00aab9145ae76e3c1d7	$NPU/jobs/tbpair/tb_array.v
+bf85280c95dfbf032e8978553674f973	192	L4_chip_v1.0/frozen/md5.txt	bf85280c95dfbf032e8978553674f973	$NPU/frozen/chip_v1/md5.txt
+8c70f06ecf1be620063b75d43edc30c8	61	L4_chip_v1.0/chip4/area.txt	8c70f06ecf1be620063b75d43edc30c8	$SCR/chip4/area.txt
+adfefc3531e9ad8653774cbea95775d1	3759	L4_chip_v1.0/chip4/chip_stitch.tcl	c5f46a9f549b8cf64cca98621127eaff	$SCR/chip4/chip_stitch.tcl
+1510962889cd6bf4684bee45fc492e88	23036	L4_chip_v1.0/chip4/chiptrunk.tcl	62534bc1850c312358dcc0da18060eb6	$SCR/chip4/chiptrunk.tcl
+fdeb6c94ade48ca9244e1e977070586f	12218	L4_chip_v1.0/chip4/chk.txt	fdeb6c94ade48ca9244e1e977070586f	$SCR/chip4/chk.txt
+37c065cb4fa0bbd15520fb6ceef683ec	1649	L4_chip_v1.0/chip4/chk3.tcl	1f14cc07686a596f02261e2be9f4f1fc	$SCR/chip4/chk3.tcl
+9c0ce684594ed4153d1f76dd754887cf	3044	L4_chip_v1.0/chip4/ckdiag.tcl	24d031ba6215aee2951682844295e2d9	$SCR/chip4/ckdiag.tcl
+e8f82a64a200bc34f65ce787f3600bf5	1215	L4_chip_v1.0/chip4/config.mk	815ac062ba90fba614326b8965fe46c3	$SCR/chip4/config.mk
+21166fdda504872744d00418ceaf393f	294	L4_chip_v1.0/chip4/constraint.sdc	768a3c41b8433b0a578e2b668d5529d8	$SCR/chip4/constraint.sdc
+21166fdda504872744d00418ceaf393f	294	L4_chip_v1.0/chip4/constraint_sta.sdc	768a3c41b8433b0a578e2b668d5529d8	$SCR/chip4/constraint_sta.sdc
+f42843e56acb650a4818819b8ab793a8	1647	L4_chip_v1.0/chip4/cttest.tcl	ecb88824b3b6372188efb67438efd01e	$SCR/chip4/cttest.tcl
+1bc27c90ea40941d3afec732377e64ff	3004	L4_chip_v1.0/chip4/detail_route_nohr.tcl	a36dc3d90b15d34633243d228e452a2d	$SCR/chip4/detail_route_nohr.tcl
+f492764788bbeeb142eec26386bdf95c	3028	L4_chip_v1.0/chip4/detail_route_orig.tcl	f492764788bbeeb142eec26386bdf95c	$SCR/chip4/detail_route_orig.tcl
+a329761b651a4a0d19a4bf8a942cb470	1871	L4_chip_v1.0/chip4/diag5a.tcl	a1fa0ff48486d2ca058a25a226799b0f	$SCR/chip4/diag5a.tcl
+f387eae517aca8fc47c34428fd770f05	52837	L4_chip_v1.0/chip4/diag5a_slew.txt	f387eae517aca8fc47c34428fd770f05	$SCR/chip4/diag5a_slew.txt
+977ebb405802de0a090dbd2312bf1d2b	229682	L4_chip_v1.0/chip4/eco2_sel.txt	977ebb405802de0a090dbd2312bf1d2b	$SCR/chip4/eco2_sel.txt
+156aae9cfb34f1e55d69df8cb7002ef7	140317	L4_chip_v1.0/chip4/eco2_slew.txt	156aae9cfb34f1e55d69df8cb7002ef7	$SCR/chip4/eco2_slew.txt
+4cbe6e95c95df9bc507cac2120e25dec	7818	L4_chip_v1.0/chip4/eco2apply.tcl	5125c5c25102c4e016b8361b8293d062	$SCR/chip4/eco2apply.tcl
+1d4e8c09ef3f40a2807d9fa8e61771be	2317	L4_chip_v1.0/chip4/eco2sel.tcl	fbf6abb991418ebf0531fe13f7ec6ecf	$SCR/chip4/eco2sel.tcl
+e71adad33dd85de1acf85acc75d9f39d	23791	L4_chip_v1.0/chip4/eco3_sel.txt	e71adad33dd85de1acf85acc75d9f39d	$SCR/chip4/eco3_sel.txt
+f25b991690e6b1825726935bcaea074f	7161	L4_chip_v1.0/chip4/eco3apply.tcl	32b01806a96deecca12386bf828983a4	$SCR/chip4/eco3apply.tcl
+58ce76d7a5cf92f9747492e66653b54c	2546	L4_chip_v1.0/chip4/eco3sel.tcl	6a5c20397ceb5ba204bd2b435738f676	$SCR/chip4/eco3sel.tcl
+5cdb446e8a31a7e14b34693897201deb	898323	L4_chip_v1.0/chip4/eco4_after.txt	5cdb446e8a31a7e14b34693897201deb	$SCR/chip4/eco4_after.txt
+2e29cd7625ddc2792bc51f4a8d14082d	902496	L4_chip_v1.0/chip4/eco4_base.txt	2e29cd7625ddc2792bc51f4a8d14082d	$SCR/chip4/eco4_base.txt
+0e0b2a9a20f6a930f03bfff71380fe1c	118234	L4_chip_v1.0/chip4/eco4_sel.txt	0e0b2a9a20f6a930f03bfff71380fe1c	$SCR/chip4/eco4_sel.txt
+e45ef07e26f151338f8f78516c98beb7	9056	L4_chip_v1.0/chip4/eco4apply.tcl	5b727674c63081cb4b8e2e31030159e3	$SCR/chip4/eco4apply.tcl
+5f482ccd5c7d7c9b0d90033b21092c88	2349	L4_chip_v1.0/chip4/eco4base.out	5f482ccd5c7d7c9b0d90033b21092c88	$SCR/chip4/eco4base.out
+dc3217167b9b65e92f71db3d06d9e5a6	239	L4_chip_v1.0/chip4/eco4base.tcl	9f9f797665eb8cf19de144553d9d4d39	$SCR/chip4/eco4base.tcl
+1aca28e68e433cf3a0d56bcd82f02fe9	708	L4_chip_v1.0/chip4/eco4meas.tcl	1aca28e68e433cf3a0d56bcd82f02fe9	$SCR/chip4/eco4meas.tcl
+37c614c34f963491b9ffdfcc27286358	4077	L4_chip_v1.0/chip4/eco4sel.tcl	fff7ec28750a1bfd44a50826ce1087fb	$SCR/chip4/eco4sel.tcl
+b17c88d1acfed823a7899774883eac8b	898240	L4_chip_v1.0/chip4/eco5_after.txt	b17c88d1acfed823a7899774883eac8b	$SCR/chip4/eco5_after.txt
+5cdb446e8a31a7e14b34693897201deb	898323	L4_chip_v1.0/chip4/eco5_base.txt	5cdb446e8a31a7e14b34693897201deb	$SCR/chip4/eco5_base.txt
+9f4cb681119c896d2236c9ed49c965b5	657	L4_chip_v1.0/chip4/eco5_mpin.txt	9f4cb681119c896d2236c9ed49c965b5	$SCR/chip4/eco5_mpin.txt
+51c7debcdd6dee6057036868dc13485b	57283	L4_chip_v1.0/chip4/eco5_sel.txt	51c7debcdd6dee6057036868dc13485b	$SCR/chip4/eco5_sel.txt
+a5ec59c05006c5b127a49ba720a62ba9	1429	L4_chip_v1.0/chip4/eco5_slew_after.txt	a5ec59c05006c5b127a49ba720a62ba9	$SCR/chip4/eco5_slew_after.txt
+46372763bbeb55def97978a140907d64	1717	L4_chip_v1.0/chip4/eco5_slew_base.txt	46372763bbeb55def97978a140907d64	$SCR/chip4/eco5_slew_base.txt
+01092a02c0f20f91ab5614cbd794323f	39949	L4_chip_v1.0/chip4/eco5_slewraw.txt	01092a02c0f20f91ab5614cbd794323f	$SCR/chip4/eco5_slewraw.txt
+f75434465683a7145bf6eec1d1695687	10234	L4_chip_v1.0/chip4/eco5apply.tcl	ced6bca40ac2611709beacf1a92720a2	$SCR/chip4/eco5apply.tcl
+b9787a159597c75d22ecf568e1d992a1	2324	L4_chip_v1.0/chip4/eco5base.out	b9787a159597c75d22ecf568e1d992a1	$SCR/chip4/eco5base.out
+baf474e20aaa40c78e3fb3a844145628	322	L4_chip_v1.0/chip4/eco5base.tcl	9000b126bfe2419c2eb332d3d4833b72	$SCR/chip4/eco5base.tcl
+4e9cef44b4ce906e092eb7104a802c74	948	L4_chip_v1.0/chip4/eco5meas.tcl	4e9cef44b4ce906e092eb7104a802c74	$SCR/chip4/eco5meas.tcl
+0bc51f3e9a1bb56fbf882717c1b9f26c	1948	L4_chip_v1.0/chip4/eco5sel.tcl	7c64de359b36d1f8be36a8dbc789b622	$SCR/chip4/eco5sel.tcl
+96588cc9e33429a07a06ce831b9d0dc8	898316	L4_chip_v1.0/chip4/eco6_after.txt	96588cc9e33429a07a06ce831b9d0dc8	$SCR/chip4/eco6_after.txt
+b17c88d1acfed823a7899774883eac8b	898240	L4_chip_v1.0/chip4/eco6_base.txt	b17c88d1acfed823a7899774883eac8b	$SCR/chip4/eco6_base.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L4_chip_v1.0/chip4/eco6_mpin.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/chip4/eco6_mpin.txt
+a5ec59c05006c5b127a49ba720a62ba9	1429	L4_chip_v1.0/chip4/eco6_slew_after.txt	a5ec59c05006c5b127a49ba720a62ba9	$SCR/chip4/eco6_slew_after.txt
+a5ec59c05006c5b127a49ba720a62ba9	1429	L4_chip_v1.0/chip4/eco6_slew_base.txt	a5ec59c05006c5b127a49ba720a62ba9	$SCR/chip4/eco6_slew_base.txt
+22d90014755dbf9c7a60f91b0f8e72b2	9827	L4_chip_v1.0/chip4/eco6apply.tcl	e6bfd7dfb0b2c9e0f959657dd6c31abb	$SCR/chip4/eco6apply.tcl
+a0de29afc4fba0ae11659503e69280bf	2358	L4_chip_v1.0/chip4/eco6base.out	a0de29afc4fba0ae11659503e69280bf	$SCR/chip4/eco6base.out
+5c963e09504fb94884df5cd07260b5db	322	L4_chip_v1.0/chip4/eco6base.tcl	6e114ac003da1ad0acb12e254e6824dc	$SCR/chip4/eco6base.tcl
+4e9cef44b4ce906e092eb7104a802c74	948	L4_chip_v1.0/chip4/eco6meas.tcl	4e9cef44b4ce906e092eb7104a802c74	$SCR/chip4/eco6meas.tcl
+ab2e3f47bdc1bcee4f39eaf6491e3192	222477	L4_chip_v1.0/chip4/eco_cmds.tcl	ab2e3f47bdc1bcee4f39eaf6491e3192	$SCR/chip4/eco_cmds.tcl
+dac9186871ec31ed8bfc0a0969ce2d63	3455	L4_chip_v1.0/chip4/ecoapply.tcl	11b6a9f54c85ba8e453a87686f45d485	$SCR/chip4/ecoapply.tcl
+214e6091d252cad3c249fe33e7963595	9810	L4_chip_v1.0/chip4/ecochk.tcl	ad9eb3ef05167343a2c4ac7960bd576a	$SCR/chip4/ecochk.tcl
+0d449217e967261c9fa01afa7a78ab7a	120661	L4_chip_v1.0/chip4/ecochk_est_240.txt	0d449217e967261c9fa01afa7a78ab7a	$SCR/chip4/ecochk_est_240.txt
+8513d5553b268dc59f55e6126dfd9573	349	L4_chip_v1.0/chip4/ecochk_est_280.txt	8513d5553b268dc59f55e6126dfd9573	$SCR/chip4/ecochk_est_280.txt
+d41d8cd98f00b204e9800998ecf8427e	0	L4_chip_v1.0/chip4/ecochk_est_320.txt	d41d8cd98f00b204e9800998ecf8427e	$SCR/chip4/ecochk_est_320.txt
+278d6f75ee64f66f0c90647bc5414e58	8972	L4_chip_v1.0/chip4/ecodry.tcl	b9a4d0dbde20b9aebe7c0ae9fdb71e71	$SCR/chip4/ecodry.tcl
+59e348da91ddbf4529fdc5d6bf3af99e	4426	L4_chip_v1.0/chip4/ecofix.tcl	b2bb2d5d9bd84f2da48ca44350319abb	$SCR/chip4/ecofix.tcl
+eeae8b46173a5219f560d08439ebbde3	3313	L4_chip_v1.0/chip4/ecoverify.tcl	eacd860a00f87227c8d034e6480fa418	$SCR/chip4/ecoverify.tcl
+25c0d10cc430a2a20b9e809375843d8b	576	L4_chip_v1.0/chip4/final_report_noir.tcl	6be1f1dd610e21b016b12a3860b891d5	$SCR/chip4/final_report_noir.tcl
+f557e49bf00ba7420d59c85ea004643a	412	L4_chip_v1.0/chip4/final_report_orig.tcl	f557e49bf00ba7420d59c85ea004643a	$SCR/chip4/final_report_orig.tcl
+7a548a11be1ddff336145b7dfdedda8d	9117	L4_chip_v1.0/chip4/gdiag.tcl	1ad236f76b0ab39c3389c5e9e9eaf463	$SCR/chip4/gdiag.tcl
+cfe966d95034a6613f4e1f2053ec6cb6	123974	L4_chip_v1.0/chip4/gdiag_rep.txt	cfe966d95034a6613f4e1f2053ec6cb6	$SCR/chip4/gdiag_rep.txt
+76843e004fa8cff0c5557f9f5f262e39	2717	L4_chip_v1.0/chip4/gdsf.txt	76843e004fa8cff0c5557f9f5f262e39	$SCR/chip4/gdsf.txt
+b29b3ab94fb12dbddb903c9a9c0ca4bf	3939	L4_chip_v1.0/chip4/gdsum.py	8c5cdd4d17b5b06362795c69a3edf15c	$SCR/chip4/gdsum.py
+3d347136042eb428e9684c982d2f5911	1347	L4_chip_v1.0/chip4/glue_exc.tcl	606e63531faa196faba614b314b6a4cf	$SCR/chip4/glue_exc.tcl
+dfe443dcf37df6b3d02512cf626dd0be	33241	L4_chip_v1.0/chip4/grt_worst.txt	dfe443dcf37df6b3d02512cf626dd0be	$SCR/chip4/grt_worst.txt
+b4260cf1f1dddf001a5203c1a048f84b	140	L4_chip_v1.0/chip4/grtchk.tcl	d94b3fb62478352c986fe00c761c899f	$SCR/chip4/grtchk.tcl
+c692136f883ca90024af908d1b480b85	115	L4_chip_v1.0/chip4/hooks.txt	c692136f883ca90024af908d1b480b85	$SCR/chip4/hooks.txt
+4ec2c0c95d19b328087a96abe06cf166	221897	L4_chip_v1.0/chip4/io_pins.tcl	32869c41da19b05d8bff0b4cc4aa1b07	$SCR/chip4/io_pins.tcl
+32e6524babb776f6e1b36f92f50afe4e	1145	L4_chip_v1.0/chip4/libs.txt	32e6524babb776f6e1b36f92f50afe4e	$SCR/chip4/libs.txt
+55b668ad84bd2a31f58c2cf4f1e8803b	863	L4_chip_v1.0/chip4/macro_place.tcl	a356b028ebc05807d2cc5ecaafe1dcc1	$SCR/chip4/macro_place.tcl
+c4c6e96cba82921d33f6b39ab9e87357	16663	L4_chip_v1.0/chip4/npu_chip.v	f12440699595ed3cba3ae21fa200a765	$SCR/chip4/npu_chip.v
+2c1b697c23e8976187a2dcd191c1fb11	2898	L4_chip_v1.0/chip4/open_nohr.tcl	e3893499200864d62ec0ce611630af94	$SCR/chip4/open_nohr.tcl
+25915049e586ff81f253d1e4d3792b0c	2981	L4_chip_v1.0/chip4/open_orig.tcl	25915049e586ff81f253d1e4d3792b0c	$SCR/chip4/open_orig.tcl
+53922ba559dbc84754ab60573b9a6234	2123	L4_chip_v1.0/chip4/pdn_chip.tcl	3874a0c1e207a51730363ff4bf38becf	$SCR/chip4/pdn_chip.tcl
+3c9475af6aeab32587a58a6b7604e3a2	2070	L4_chip_v1.0/chip4/pdnchk.tcl	70cc16c776c1e635153d8c2e319ca5a6	$SCR/chip4/pdnchk.tcl
+59cb212cf17cdab08d6b599d147cdfb0	1624	L4_chip_v1.0/chip4/placechk.tcl	e95fbb23d23f4f3256d5b1011d3da3d2	$SCR/chip4/placechk.tcl
+f422999d639a9968f4a7052fe19fcbe7	2194	L4_chip_v1.0/chip4/rcx5a.tcl	397a4f5914fe7e983e34d1c6c5be5a47	$SCR/chip4/rcx5a.tcl
+861e34e3838bc71df98f965b9e5901a9	1611	L4_chip_v1.0/chip4/s2post.tcl	599a66317e202afef2388c463e87cd7c	$SCR/chip4/s2post.tcl
+c2c9d7aeb8a3629148bc1b260cb984bf	8249	L4_chip_v1.0/chip4/s2pre.tcl	d02b133f31d65f144732d9dcefc0f8d8	$SCR/chip4/s2pre.tcl
+7dded00a12a335ba1ad522c43dde3d0f	2233	L4_chip_v1.0/chip4/slew5.tcl	7dded00a12a335ba1ad522c43dde3d0f	$SCR/chip4/slew5.tcl
+170af11cf8688699090148842cb21575	38036	L4_chip_v1.0/chip4/slew5.txt	170af11cf8688699090148842cb21575	$SCR/chip4/slew5.txt
+a0b3e6da2b826f09f748eb74c91eec4b	61230	L4_chip_v1.0/chip4/slew5_pre_eco5.txt	a0b3e6da2b826f09f748eb74c91eec4b	$SCR/chip4/slew5_pre_eco5.txt
+1c2a51e5bed530f239292e60473015e4	25117	L4_chip_v1.0/chip4/slew5_raw.txt	1c2a51e5bed530f239292e60473015e4	$SCR/chip4/slew5_raw.txt
+01092a02c0f20f91ab5614cbd794323f	39949	L4_chip_v1.0/chip4/slew5_raw_pre_eco5.txt	01092a02c0f20f91ab5614cbd794323f	$SCR/chip4/slew5_raw_pre_eco5.txt
+7875176077a31e2a9b35d5e73faae4af	2233	L4_chip_v1.0/chip4/slew6.tcl	7875176077a31e2a9b35d5e73faae4af	$SCR/chip4/slew6.tcl
+f123494fe059f463ee1bf82741eeb7f2	31660	L4_chip_v1.0/chip4/slew6.txt	f123494fe059f463ee1bf82741eeb7f2	$SCR/chip4/slew6.txt
+740192351d41aa46fdff00ec6a7681cf	20725	L4_chip_v1.0/chip4/slew6_raw.txt	740192351d41aa46fdff00ec6a7681cf	$SCR/chip4/slew6_raw.txt
+eaa8a5f43fe59cedad5f93e7e1009406	3283	L4_chip_v1.0/chip4/tchk.tcl	53e77ac5c167d92077bfcdd6a15ae370	$SCR/chip4/tchk.tcl
+626541c2ec37a2ea655113a84687f21a	7342	L4_chip_v1.0/jobs_chip1/bchk.sh	f24b4f7fe59fb8b0f4fdd141aace496d	$NPU/jobs/chip1/bchk.sh
+adfefc3531e9ad8653774cbea95775d1	3759	L4_chip_v1.0/jobs_chip1/chip_stitch.tcl	c5f46a9f549b8cf64cca98621127eaff	$NPU/jobs/chip1/chip_stitch.tcl
+1510962889cd6bf4684bee45fc492e88	23036	L4_chip_v1.0/jobs_chip1/chiptrunk.tcl	62534bc1850c312358dcc0da18060eb6	$NPU/jobs/chip1/chiptrunk.tcl
+76a2517314348e8d390a6ce5b951ae63	4840	L4_chip_v1.0/jobs_chip1/chk_drt.sh	29faaad591151184a2ca61c55e791125	$NPU/jobs/chip1/chk_drt.sh
+7a548a11be1ddff336145b7dfdedda8d	9117	L4_chip_v1.0/jobs_chip1/gdiag.tcl	1ad236f76b0ab39c3389c5e9e9eaf463	$NPU/jobs/chip1/gdiag.tcl
+b29b3ab94fb12dbddb903c9a9c0ca4bf	3939	L4_chip_v1.0/jobs_chip1/gdsum.py	8c5cdd4d17b5b06362795c69a3edf15c	$NPU/jobs/chip1/gdsum.py
+3d347136042eb428e9684c982d2f5911	1347	L4_chip_v1.0/jobs_chip1/glue_exc.tcl	606e63531faa196faba614b314b6a4cf	$NPU/jobs/chip1/glue_exc.tcl
+21a828120acdb35d441d6f1fadcc7eff	4577	L4_chip_v1.0/jobs_chip1/meas_wire.sh	351440f54f0e54edb7fed3b69b164c68	$NPU/jobs/chip1/meas_wire.sh
+5a1bf53d2209da6de8677f5017254155	6183	L4_chip_v1.0/jobs_chip1/mpin.py	9171c5309ed4a177a3ea1f009b0bde31	$NPU/jobs/chip1/mpin.py
+861e34e3838bc71df98f965b9e5901a9	1611	L4_chip_v1.0/jobs_chip1/s2post.tcl	599a66317e202afef2388c463e87cd7c	$NPU/jobs/chip1/s2post.tcl
+c2c9d7aeb8a3629148bc1b260cb984bf	8249	L4_chip_v1.0/jobs_chip1/s2pre.tcl	d02b133f31d65f144732d9dcefc0f8d8	$NPU/jobs/chip1/s2pre.tcl
+037a3c82350fea4a13765e91d0bf4c5e	67337	L4_chip_v1.0/jobs_chip1/step_chip.sh	cce4ffab774357d1afdef5b1f3c773c5	$NPU/jobs/chip1/step_chip.sh
+80425d24076071cfa3610fe5ce2917ba	3926	L4_chip_v1.0/jobs_chip1/step_chk3.sh	593bf3c2c7e182a6efb867ddc8d6a1c4	$NPU/jobs/chip1/step_chk3.sh
+9744a41ed035550388c5fe9bd6a31d91	5670	L4_chip_v1.0/jobs_chip1/step_diag5a.sh	e094dcabf6e22ba12b06974592f0f651	$NPU/jobs/chip1/step_diag5a.sh
+5fa476d95245166d5e6d89dfc435bf4e	3056	L4_chip_v1.0/jobs_chip1/step_drt3.sh	fd811ac81ce0d6bdea35e69654fef16a	$NPU/jobs/chip1/step_drt3.sh
+d41cb7db690d3b753d37a691afa67eee	16797	L4_chip_v1.0/jobs_chip1/step_eco2.sh	3084adddd693d1911a9f16f7687ffcbe	$NPU/jobs/chip1/step_eco2.sh
+7aa3e1ef240f516320fa2f8fafdc2036	16228	L4_chip_v1.0/jobs_chip1/step_eco3.sh	b36870d263c2c72eedf02fd2333496a1	$NPU/jobs/chip1/step_eco3.sh
+cbb0b1aefeac4aee51224aa98eed983d	29154	L4_chip_v1.0/jobs_chip1/step_eco4.sh	8abec599084f303db61980f0617f6520	$NPU/jobs/chip1/step_eco4.sh
+4bb5167c82faf95aeb01e0d3e9162c74	27399	L4_chip_v1.0/jobs_chip1/step_eco5.sh	81900c361b55dfd1053b96058d42dcb4	$NPU/jobs/chip1/step_eco5.sh
+baa5f2151da1ab572b51f34345719f52	7294	L4_chip_v1.0/jobs_chip1/step_eco_apply.sh	b26e6771f3c6429d3cb92cca4c37c188	$NPU/jobs/chip1/step_eco_apply.sh
+c7a2e03dd59ecf372d17357e2fe38616	18936	L4_chip_v1.0/jobs_chip1/step_eco_chk.sh	66ef30127e4d17f0579de2b46daab6a9	$NPU/jobs/chip1/step_eco_chk.sh
+41e242808ed32654133cb93547c77564	13381	L4_chip_v1.0/jobs_chip1/step_eco_dry.sh	59347b7a114f5067511ca53714785e5a	$NPU/jobs/chip1/step_eco_dry.sh
+0c3a738cd303ec544e851b8cf8a141d7	8006	L4_chip_v1.0/jobs_chip1/step_eco_fix.sh	d9bcfb8589d6f4f5ed5e6e6b141173e5	$NPU/jobs/chip1/step_eco_fix.sh
+07d0b84962f63c4bb551f12e7d6a16ad	5183	L4_chip_v1.0/jobs_chip1/step_eco_verify.sh	920c0523914e978123b1eafcc5b4ae7d	$NPU/jobs/chip1/step_eco_verify.sh
+67e9fd082574d696fee10bbe9fa869e3	7177	L4_chip_v1.0/jobs_chip1/step_finish.sh	2bd6a44802b7c0e2ca3e9f1704a5baeb	$NPU/jobs/chip1/step_finish.sh
+3d25a2161ef4ec61ab599c4a0cca5e0e	9495	L4_chip_v1.0/jobs_chip1/step_rcx.sh	41823dd2e02348d8127367247eb3666a	$NPU/jobs/chip1/step_rcx.sh
+7d06b0e75798996c64efffb3515f9984	3594	L4_chip_v1.0/jobs_chip1/step_rep6.sh	37abc434661e2749ca9ea82a555030a3	$NPU/jobs/chip1/step_rep6.sh
+6cff28fd42707845dd9df0f2ba37e851	5748	L4_chip_v1.0/jobs_chip1/step_slew5.sh	6fc8589b93bae14b97dd512f30b51392	$NPU/jobs/chip1/step_slew5.sh
+893250b258ad5ebc20a00ab713479083	4007	README.md	-	(written for the release)
+f87e5982a556984b1b0024c31e6ed177	21568	ZENODO.tsv	-	(written for the release)

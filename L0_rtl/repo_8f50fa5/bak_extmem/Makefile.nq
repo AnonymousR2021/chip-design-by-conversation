@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/array_ov3.v $(PWD)/array_sk3.v $(PWD)/outfuse3.v $(PWD)/tile5.v $(PWD)/gemm_top5.v $(PWD)/rmsnorm.v $(PWD)/rowquant.v $(PWD)/nq_top.v
+COCOTB_TOPLEVEL = nq_top
+TOPLEVEL = nq_top
+COCOTB_TEST_MODULES = test_nq
+MODULE = test_nq
+COMPILE_ARGS += -Pnq_top.R=$(NQ_R) -Pnq_top.C=$(NQ_C) -Pnq_top.S=$(NQ_S) -Pnq_top.LAT=$(NQ_LAT) -Pnq_top.THR=$(NQ_THR) -Pnq_top.NBUF=$(NQ_NBUF)
+SIM_BUILD = sim_build_nq
+include $(shell cocotb-config --makefiles)/Makefile.sim

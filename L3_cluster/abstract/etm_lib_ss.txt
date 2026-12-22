@@ -1,0 +1,306 @@
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13156, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13189, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13222, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13255, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13288, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13321, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13354, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14748, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14781, timing group from output port.
+[WARNING STA-1212] /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14814, timing group from output port.
+[INFO ODB-0227] LEF file: /OpenROAD-flow-scripts/flow/platforms/asap7/lef/asap7_tech_1x_201209.lef, created 30 layers, 9 vias
+[WARNING ODB-1220] LEF file: /OpenROAD-flow-scripts/flow/platforms/asap7/lef/asap7_tech_1x_201209.lef, rounded 36 conversions that are not on the 1000 DBU/micron grid (first: 0.01825 um -> 18 DBU near line 126). 4000 DBU/micron would represent them exactly.
+[INFO ODB-0227] LEF file: /out/npu_array.lef, created 1 library cells
+[WARNING ORD-2056] The following 202 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  A2O1A1Ixp33_ASAP7_75t_R
+  A2O1A1O1Ixp25_ASAP7_75t_R
+  AO211x2_ASAP7_75t_R
+  AO21x1_ASAP7_75t_R
+  AO21x2_ASAP7_75t_R
+  AO221x1_ASAP7_75t_R
+  AO221x2_ASAP7_75t_R
+  AO222x2_ASAP7_75t_R
+  AO22x1_ASAP7_75t_R
+  AO22x2_ASAP7_75t_R
+  AO31x2_ASAP7_75t_R
+  AO322x2_ASAP7_75t_R
+  AO32x1_ASAP7_75t_R
+  AO32x2_ASAP7_75t_R
+  AO331x1_ASAP7_75t_R
+  AO331x2_ASAP7_75t_R
+  AO332x1_ASAP7_75t_R
+  AO332x2_ASAP7_75t_R
+  AO333x1_ASAP7_75t_R
+  AO333x2_ASAP7_75t_R
+  AO33x2_ASAP7_75t_R
+  AOI211x1_ASAP7_75t_R
+  AOI211xp5_ASAP7_75t_R
+  AOI21x1_ASAP7_75t_R
+  AOI21xp33_ASAP7_75t_R
+  AOI21xp5_ASAP7_75t_R
+  AOI221x1_ASAP7_75t_R
+  AOI221xp5_ASAP7_75t_R
+  AOI222xp33_ASAP7_75t_R
+  AOI22x1_ASAP7_75t_R
+  AOI22xp33_ASAP7_75t_R
+  AOI22xp5_ASAP7_75t_R
+  AOI311xp33_ASAP7_75t_R
+  AOI31xp33_ASAP7_75t_R
+  AOI31xp67_ASAP7_75t_R
+  AOI321xp33_ASAP7_75t_R
+  AOI322xp5_ASAP7_75t_R
+  AOI32xp33_ASAP7_75t_R
+  AOI331xp33_ASAP7_75t_R
+  AOI332xp33_ASAP7_75t_R
+  AOI333xp33_ASAP7_75t_R
+  AOI33xp33_ASAP7_75t_R
+  BUFx10_ASAP7_75t_R
+  BUFx12_ASAP7_75t_R
+  BUFx12f_ASAP7_75t_R
+  BUFx16f_ASAP7_75t_R
+  BUFx24_ASAP7_75t_R
+  BUFx2_ASAP7_75t_R
+  BUFx3_ASAP7_75t_R
+  BUFx4_ASAP7_75t_R
+  BUFx4f_ASAP7_75t_R
+  BUFx5_ASAP7_75t_R
+  BUFx6f_ASAP7_75t_R
+  BUFx8_ASAP7_75t_R
+  CKINVDCx10_ASAP7_75t_R
+  CKINVDCx11_ASAP7_75t_R
+  CKINVDCx12_ASAP7_75t_R
+  CKINVDCx14_ASAP7_75t_R
+  CKINVDCx16_ASAP7_75t_R
+  CKINVDCx20_ASAP7_75t_R
+  CKINVDCx5p33_ASAP7_75t_R
+  CKINVDCx6p67_ASAP7_75t_R
+  CKINVDCx8_ASAP7_75t_R
+  CKINVDCx9p33_ASAP7_75t_R
+  HB1xp67_ASAP7_75t_R
+  HB2xp67_ASAP7_75t_R
+  HB3xp67_ASAP7_75t_R
+  HB4xp67_ASAP7_75t_R
+  INVx11_ASAP7_75t_R
+  INVx13_ASAP7_75t_R
+  INVx1_ASAP7_75t_R
+  INVx2_ASAP7_75t_R
+  INVx3_ASAP7_75t_R
+  INVx4_ASAP7_75t_R
+  INVx5_ASAP7_75t_R
+  INVx6_ASAP7_75t_R
+  INVx8_ASAP7_75t_R
+  INVxp33_ASAP7_75t_R
+  INVxp67_ASAP7_75t_R
+  O2A1O1Ixp33_ASAP7_75t_R
+  O2A1O1Ixp5_ASAP7_75t_R
+  OA211x2_ASAP7_75t_R
+  OA21x2_ASAP7_75t_R
+  OA221x2_ASAP7_75t_R
+  OA222x2_ASAP7_75t_R
+  OA22x2_ASAP7_75t_R
+  OA31x2_ASAP7_75t_R
+  OA331x1_ASAP7_75t_R
+  OA331x2_ASAP7_75t_R
+  OA332x1_ASAP7_75t_R
+  OA332x2_ASAP7_75t_R
+  OA333x1_ASAP7_75t_R
+  OA333x2_ASAP7_75t_R
+  OA33x2_ASAP7_75t_R
+  OAI211xp5_ASAP7_75t_R
+  OAI21x1_ASAP7_75t_R
+  OAI21xp33_ASAP7_75t_R
+  OAI21xp5_ASAP7_75t_R
+  OAI221xp5_ASAP7_75t_R
+  OAI222xp33_ASAP7_75t_R
+  OAI22x1_ASAP7_75t_R
+  OAI22xp33_ASAP7_75t_R
+  OAI22xp5_ASAP7_75t_R
+  OAI311xp33_ASAP7_75t_R
+  OAI31xp33_ASAP7_75t_R
+  OAI31xp67_ASAP7_75t_R
+  OAI321xp33_ASAP7_75t_R
+  OAI322xp33_ASAP7_75t_R
+  OAI32xp33_ASAP7_75t_R
+  OAI331xp33_ASAP7_75t_R
+  OAI332xp33_ASAP7_75t_R
+  OAI333xp33_ASAP7_75t_R
+  OAI33xp33_ASAP7_75t_R
+  DFFASRHQNx1_ASAP7_75t_R
+  DFFHQNx1_ASAP7_75t_R
+  DFFHQNx2_ASAP7_75t_R
+  DFFHQNx3_ASAP7_75t_R
+  DFFHQx4_ASAP7_75t_R
+  DFFLQNx1_ASAP7_75t_R
+  DFFLQNx2_ASAP7_75t_R
+  DFFLQNx3_ASAP7_75t_R
+  DFFLQx4_ASAP7_75t_R
+  DHLx1_ASAP7_75t_R
+  DHLx2_ASAP7_75t_R
+  DHLx3_ASAP7_75t_R
+  DLLx1_ASAP7_75t_R
+  DLLx2_ASAP7_75t_R
+  DLLx3_ASAP7_75t_R
+  ICGx1_ASAP7_75t_R
+  ICGx2_ASAP7_75t_R
+  ICGx2p67DC_ASAP7_75t_R
+  ICGx3_ASAP7_75t_R
+  ICGx4DC_ASAP7_75t_R
+  ICGx4_ASAP7_75t_R
+  ICGx5_ASAP7_75t_R
+  ICGx5p33DC_ASAP7_75t_R
+  ICGx6p67DC_ASAP7_75t_R
+  ICGx8DC_ASAP7_75t_R
+  SDFHx1_ASAP7_75t_R
+  SDFHx2_ASAP7_75t_R
+  SDFHx3_ASAP7_75t_R
+  SDFHx4_ASAP7_75t_R
+  SDFLx1_ASAP7_75t_R
+  SDFLx2_ASAP7_75t_R
+  SDFLx3_ASAP7_75t_R
+  SDFLx4_ASAP7_75t_R
+  AND2x2_ASAP7_75t_R
+  AND2x4_ASAP7_75t_R
+  AND2x6_ASAP7_75t_R
+  AND3x1_ASAP7_75t_R
+  AND3x2_ASAP7_75t_R
+  AND3x4_ASAP7_75t_R
+  AND4x1_ASAP7_75t_R
+  AND4x2_ASAP7_75t_R
+  AND5x1_ASAP7_75t_R
+  AND5x2_ASAP7_75t_R
+  FAx1_ASAP7_75t_R
+  HAxp5_ASAP7_75t_R
+  MAJIxp5_ASAP7_75t_R
+  MAJx2_ASAP7_75t_R
+  MAJx3_ASAP7_75t_R
+  NAND2x1_ASAP7_75t_R
+  NAND2x1p5_ASAP7_75t_R
+  NAND2x2_ASAP7_75t_R
+  NAND2xp33_ASAP7_75t_R
+  NAND2xp5_ASAP7_75t_R
+  NAND2xp67_ASAP7_75t_R
+  NAND3x1_ASAP7_75t_R
+  NAND3x2_ASAP7_75t_R
+  NAND3xp33_ASAP7_75t_R
+  NAND4xp25_ASAP7_75t_R
+  NAND4xp75_ASAP7_75t_R
+  NAND5xp2_ASAP7_75t_R
+  NOR2x1_ASAP7_75t_R
+  NOR2x1p5_ASAP7_75t_R
+  NOR2x2_ASAP7_75t_R
+  NOR2xp33_ASAP7_75t_R
+  NOR2xp67_ASAP7_75t_R
+  NOR3x1_ASAP7_75t_R
+  NOR3x2_ASAP7_75t_R
+  NOR3xp33_ASAP7_75t_R
+  NOR4xp25_ASAP7_75t_R
+  NOR4xp75_ASAP7_75t_R
+  NOR5xp2_ASAP7_75t_R
+  OR2x2_ASAP7_75t_R
+  OR2x4_ASAP7_75t_R
+  OR2x6_ASAP7_75t_R
+  OR3x1_ASAP7_75t_R
+  OR3x2_ASAP7_75t_R
+  OR3x4_ASAP7_75t_R
+  OR4x1_ASAP7_75t_R
+  OR4x2_ASAP7_75t_R
+  OR5x1_ASAP7_75t_R
+  OR5x2_ASAP7_75t_R
+  TIEHIx1_ASAP7_75t_R
+  TIELOx1_ASAP7_75t_R
+  XNOR2x1_ASAP7_75t_R
+  XNOR2x2_ASAP7_75t_R
+  XNOR2xp5_ASAP7_75t_R
+  XOR2x1_ASAP7_75t_R
+  XOR2x2_ASAP7_75t_R
+  XOR2xp5_ASAP7_75t_R
+EP busy -2757.9 4181.75
+EP cfg_gelu 5347.1 -4058.76
+EP cfg_int8 5338.18 -4048.51
+EP cfg_out8 5344.34 -4055.16
+EP cfg_p14 5314.21 -4025.54
+EP cfg_res 5322.9 -4034.74
+EP cfg_rsrow 5340.27 -4050.69
+EP cfg_wsrc 5337.94 -4049.11
+EP done -2828.72 4250.13
+EP h_we 5261.18 -3973.85
+EP h_wide 5310.43 -4021.2
+EP rst 5057.8 -3973.23
+EP start 5262.24 -3969.09
+EP cfg_abase[0] 5342.46 -4055.0
+EP cfg_abase[7] 5335.11 -4047.16
+EP cfg_abase[15] 5326.52 -4038.55
+EP cfg_acc[0] 5328.52 -4037.51
+EP cfg_acc[1] 5341.04 -4052.75
+EP cfg_ks[0] 5346.05 -4057.23
+EP cfg_ks[7] 5318.68 -4028.39
+EP cfg_ks[15] 5338.57 -4048.35
+EP cfg_mb[0] 5312.13 -4023.93
+EP cfg_mb[7] 5316.04 -4026.49
+EP cfg_mb[15] 5340.15 -4052.18
+EP cfg_mbase[0] 5308.22 -4022.69
+EP cfg_mbase[7] 5299.05 -4010.36
+EP cfg_mbase[15] 5329.37 -4041.09
+EP cfg_nb[0] 5345.72 -4057.09
+EP cfg_nb[7] 5334.17 -4046.48
+EP cfg_nb[15] 5312.35 -4024.14
+EP cfg_nblk[0] 5328.83 -4040.52
+EP cfg_nblk[7] 5379.94 -4093.55
+EP cfg_nblk[15] 5317.19 -4027.49
+EP cfg_rsoff[0] 5312.85 -4023.7
+EP cfg_rsoff[7] 5334.17 -4046.68
+EP cfg_rsoff[15] 5346.59 -4057.68
+EP cfg_shift1[0] 5312.01 -4023.55
+EP cfg_shift1[2] 5334.95 -4045.83
+EP cfg_shift1[4] 5340.05 -4049.98
+EP cfg_wbase[0] 5346.12 -4057.48
+EP cfg_wbase[15] 5307.29 -4021.2
+EP cfg_wbase[31] 5330.47 -4043.65
+EP cl_mr_addr[0] -3594.4 4984.51
+EP cl_mr_addr[15] -3623.87 5021.14
+EP cl_mr_addr[31] -3726.14 5132.41
+EP cl_mr_ready[0] 4825.63 -3889.73
+EP cl_mr_src[0] -3721.51 5124.51
+EP cl_mr_v[0] -2931.87 4332.62
+EP cl_ms_rd[0] 5447.02 -4161.47
+EP cl_ms_rd[255] 5330.48 -4044.43
+EP cl_ms_rd[511] 5395.48 -4110.23
+EP cl_ms_rv[0] 5329.76 -4042.77
+EP cl_ow_wa[0] -2808.73 4230.69
+EP cl_ow_wa[9] -2831.43 4253.62
+EP cl_ow_wa[19] -2810.91 4236.09
+EP cl_ow_wd[0] -2791.78 4216.77
+EP cl_ow_wd[127] -2855.46 4279.17
+EP cl_ow_wd[255] -2812.51 4235.65
+EP cl_ow_we[0] -2863.31 4290.18
+EP h_addr[0] 5323.54 -4036.7
+EP h_addr[15] 5324.87 -4034.85
+EP h_addr[31] 5311.76 -4023.35
+EP h_aux[0] 5324.69 -4038.05
+EP h_aux[7] 5317.6 -4028.49
+EP h_aux[15] 5316.32 -4027.74
+EP h_blk[0] 5317.21 -4027.06
+EP h_blk[3] 5313.68 -4023.54
+EP h_blk[7] 5306.62 -4015.92
+EP h_data[0] 5333.12 -4042.88
+EP h_data[255] 5318.21 -4029.09
+EP h_data[511] 5310.58 -4019.01
+EP h_sel[0] 5315.65 -4025.42
+EP h_sel[1] 5316.46 -4025.98
+EP h_sel[3] 5304.65 -4015.94
+EP o_blk[0] 5304.02 -4014.51
+EP o_blk[3] 5316.61 -4027.05
+EP o_blk[7] 5332.92 -4044.14
+EP o_raddr[0] 5335.33 -4046.44
+EP o_raddr[7] 5336.96 -4048.19
+EP o_raddr[15] 5305.8 -4019.14
+EP o_rdata[0] -2816.36 4240.07
+EP o_rdata[127] -2832.83 4255.29
+EP o_rdata[255] -2778.17 4202.48
+EP ow_blk[0] 5330.02 -4043.01
+EP ow_blk[1] 5441.94 -4157.81
+EP ow_blk[3] 5333.65 -4046.62
+EP st_mask[0] 5328.04 -4039.68
+EP st_mask[7] 5338.94 -4049.52
+EP st_mask[15] 5385.72 -4097.91
+==END==

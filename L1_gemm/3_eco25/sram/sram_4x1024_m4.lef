@@ -1,0 +1,485 @@
+VERSION 5.7 ;
+BUSBITCHARS "[]" ;
+MACRO sram_4x1024_m4
+  FOREIGN sram_4x1024_m4 0 0 ;
+  SYMMETRY X Y R90 ;
+  SIZE 10.962 BY 21.060 ;
+  CLASS BLOCK ;
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 0.480 0.024 0.504 ;
+    END
+  END clk
+  PIN re
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 0.912 0.024 0.936 ;
+    END
+  END re
+  PIN ra[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 1.344 0.024 1.368 ;
+    END
+  END ra[0]
+  PIN ra[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 1.776 0.024 1.800 ;
+    END
+  END ra[1]
+  PIN ra[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 2.208 0.024 2.232 ;
+    END
+  END ra[2]
+  PIN ra[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 2.640 0.024 2.664 ;
+    END
+  END ra[3]
+  PIN ra[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 3.072 0.024 3.096 ;
+    END
+  END ra[4]
+  PIN ra[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 3.504 0.024 3.528 ;
+    END
+  END ra[5]
+  PIN ra[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 3.936 0.024 3.960 ;
+    END
+  END ra[6]
+  PIN ra[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 4.368 0.024 4.392 ;
+    END
+  END ra[7]
+  PIN ra[8]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 4.800 0.024 4.824 ;
+    END
+  END ra[8]
+  PIN ra[9]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 5.232 0.024 5.256 ;
+    END
+  END ra[9]
+  PIN ra[10]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 5.664 0.024 5.688 ;
+    END
+  END ra[10]
+  PIN ra[11]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 6.096 0.024 6.120 ;
+    END
+  END ra[11]
+  PIN ra[12]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 6.528 0.024 6.552 ;
+    END
+  END ra[12]
+  PIN ra[13]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 6.960 0.024 6.984 ;
+    END
+  END ra[13]
+  PIN ra[14]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 7.392 0.024 7.416 ;
+    END
+  END ra[14]
+  PIN ra[15]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 7.824 0.024 7.848 ;
+    END
+  END ra[15]
+  PIN rd[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 8.256 0.024 8.280 ;
+    END
+  END rd[0]
+  PIN rd[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 8.688 0.024 8.712 ;
+    END
+  END rd[1]
+  PIN rd[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 9.120 0.024 9.144 ;
+    END
+  END rd[2]
+  PIN rd[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 9.552 0.024 9.576 ;
+    END
+  END rd[3]
+  PIN we
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 9.984 0.024 10.008 ;
+    END
+  END we
+  PIN wa[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 10.416 0.024 10.440 ;
+    END
+  END wa[0]
+  PIN wa[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 10.848 0.024 10.872 ;
+    END
+  END wa[1]
+  PIN wa[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 11.280 0.024 11.304 ;
+    END
+  END wa[2]
+  PIN wa[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 11.712 0.024 11.736 ;
+    END
+  END wa[3]
+  PIN wa[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 12.144 0.024 12.168 ;
+    END
+  END wa[4]
+  PIN wa[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 12.576 0.024 12.600 ;
+    END
+  END wa[5]
+  PIN wa[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 13.008 0.024 13.032 ;
+    END
+  END wa[6]
+  PIN wa[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 13.440 0.024 13.464 ;
+    END
+  END wa[7]
+  PIN wa[8]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 13.872 0.024 13.896 ;
+    END
+  END wa[8]
+  PIN wa[9]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 14.304 0.024 14.328 ;
+    END
+  END wa[9]
+  PIN wa[10]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 14.736 0.024 14.760 ;
+    END
+  END wa[10]
+  PIN wa[11]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 15.168 0.024 15.192 ;
+    END
+  END wa[11]
+  PIN wa[12]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 15.600 0.024 15.624 ;
+    END
+  END wa[12]
+  PIN wa[13]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 16.032 0.024 16.056 ;
+    END
+  END wa[13]
+  PIN wa[14]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 16.464 0.024 16.488 ;
+    END
+  END wa[14]
+  PIN wa[15]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 16.896 0.024 16.920 ;
+    END
+  END wa[15]
+  PIN wd[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 17.328 0.024 17.352 ;
+    END
+  END wd[0]
+  PIN wd[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 17.760 0.024 17.784 ;
+    END
+  END wd[1]
+  PIN wd[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 18.192 0.024 18.216 ;
+    END
+  END wd[2]
+  PIN wd[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 18.624 0.024 18.648 ;
+    END
+  END wd[3]
+  PIN wm[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER M4 ;
+      RECT 0.000 19.056 0.024 19.080 ;
+    END
+  END wm[0]
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER M4 ;
+      RECT 0.096 0.000 10.866 0.096 ;
+      RECT 0.096 0.768 10.866 0.864 ;
+      RECT 0.096 1.536 10.866 1.632 ;
+      RECT 0.096 2.304 10.866 2.400 ;
+      RECT 0.096 3.072 10.866 3.168 ;
+      RECT 0.096 3.840 10.866 3.936 ;
+      RECT 0.096 4.608 10.866 4.704 ;
+      RECT 0.096 5.376 10.866 5.472 ;
+      RECT 0.096 6.144 10.866 6.240 ;
+      RECT 0.096 6.912 10.866 7.008 ;
+      RECT 0.096 7.680 10.866 7.776 ;
+      RECT 0.096 8.448 10.866 8.544 ;
+      RECT 0.096 9.216 10.866 9.312 ;
+      RECT 0.096 9.984 10.866 10.080 ;
+      RECT 0.096 10.752 10.866 10.848 ;
+      RECT 0.096 11.520 10.866 11.616 ;
+      RECT 0.096 12.288 10.866 12.384 ;
+      RECT 0.096 13.056 10.866 13.152 ;
+      RECT 0.096 13.824 10.866 13.920 ;
+      RECT 0.096 14.592 10.866 14.688 ;
+      RECT 0.096 15.360 10.866 15.456 ;
+      RECT 0.096 16.128 10.866 16.224 ;
+      RECT 0.096 16.896 10.866 16.992 ;
+      RECT 0.096 17.664 10.866 17.760 ;
+      RECT 0.096 18.432 10.866 18.528 ;
+      RECT 0.096 19.200 10.866 19.296 ;
+      RECT 0.096 19.968 10.866 20.064 ;
+      RECT 0.096 20.736 10.866 20.832 ;
+    END
+  END VSS
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER M4 ;
+      RECT 0.096 0.384 10.866 0.480 ;
+      RECT 0.096 1.152 10.866 1.248 ;
+      RECT 0.096 1.920 10.866 2.016 ;
+      RECT 0.096 2.688 10.866 2.784 ;
+      RECT 0.096 3.456 10.866 3.552 ;
+      RECT 0.096 4.224 10.866 4.320 ;
+      RECT 0.096 4.992 10.866 5.088 ;
+      RECT 0.096 5.760 10.866 5.856 ;
+      RECT 0.096 6.528 10.866 6.624 ;
+      RECT 0.096 7.296 10.866 7.392 ;
+      RECT 0.096 8.064 10.866 8.160 ;
+      RECT 0.096 8.832 10.866 8.928 ;
+      RECT 0.096 9.600 10.866 9.696 ;
+      RECT 0.096 10.368 10.866 10.464 ;
+      RECT 0.096 11.136 10.866 11.232 ;
+      RECT 0.096 11.904 10.866 12.000 ;
+      RECT 0.096 12.672 10.866 12.768 ;
+      RECT 0.096 13.440 10.866 13.536 ;
+      RECT 0.096 14.208 10.866 14.304 ;
+      RECT 0.096 14.976 10.866 15.072 ;
+      RECT 0.096 15.744 10.866 15.840 ;
+      RECT 0.096 16.512 10.866 16.608 ;
+      RECT 0.096 17.280 10.866 17.376 ;
+      RECT 0.096 18.048 10.866 18.144 ;
+      RECT 0.096 18.816 10.866 18.912 ;
+      RECT 0.096 19.584 10.866 19.680 ;
+      RECT 0.096 20.352 10.866 20.448 ;
+    END
+  END VDD
+  OBS
+    LAYER M1 ;
+    RECT 0 0 10.962 21.060 ;
+    LAYER M2 ;
+    RECT 0 0 10.962 21.060 ;
+    LAYER M3 ;
+    RECT 0 0 10.962 21.060 ;
+    LAYER M4 ;
+    RECT 0 0 10.962 21.060 ;
+  END
+END sram_4x1024_m4
+
+END LIBRARY

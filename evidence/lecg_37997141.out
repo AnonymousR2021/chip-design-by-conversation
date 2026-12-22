@@ -1,0 +1,57 @@
+== start Mon Dec 21 01:00:46 AM EST 2026  <node>
+   9a4935ebcafea2d691449f65ffcb3b51  $NPU/chip3/syn/net_F2-n/netlist.v
+   01ad70dcb0eeac4979ba1fef075fc9cc  $SCR/gds_F2-n_r22/netlist.v
+   93a5ea6d811e5fc3b73a469ca21b74b6  $SCR/eco25/orfs/results/asap7/gemm16x16x8/base/1_synth_lec.v
+   6f273abec5a1aa2f4509b1b06a254461  $SCR/eco25/orfs/results/asap7/gemm16x16x8/base/6_final_lec.v
+   3aad900c550dd167f9d68bd6a1f7e656  $SCR/v12/lecg.py
+== (1) structural diff r18 netlist -> r22 netlist  01:00
+ND parsed: N0 inst 1486791 assign 26115 unparsed 0 modules 0; N22 inst 1486997 assign 26115 unparsed 0 modules 0
+ND removed 0  added 206 {'TIELOx1_ASAP7_75t_R': 69, 'ICGx2_ASAP7_75t_R': 69, 'TIEHIx1_ASAP7_75t_R': 68}  changed 2947
+ND assigns only-in-N0 0  only-in-N22 0
+ND changed instances checked 2947; ok 2915; errors {'ENA not TIEHI': 32}; ICGs used 68 of 69
+ND VERDICT FAIL
+== (2a) merge ICG clones  01:01
+MG parsed: synth inst 1486998 unparsed 0; final inst 1653518 unparsed 0 modules 1
+MG sequential: synth 216953 final 216964; only-in-synth 0; only-in-final 11
+MG only-in-final sequential cells: {'ICGx2_ASAP7_75t_R': 11}
+   clone clone_1_icgu_19 ICGx2_ASAP7_75t_R  CLK<-clk ENA<-net5150 SE<-net4558  twins ['icgu_19']
+   clone clone_1_icgu_20 ICGx2_ASAP7_75t_R  CLK<-clk ENA<-net5152 SE<-net4560  twins ['icgu_20']
+   clone clone_1__2627323_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216488_ SE<-net580  twins ['_2627323_']
+   clone clone_1__2627727_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216717_ SE<-net176  twins ['_2627727_']
+   clone clone_1__2627547_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216439_ SE<-net356  twins ['_2627547_']
+   clone clone_1__2627678_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216680_ SE<-net225  twins ['_2627678_']
+   clone clone_1__2627327_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216484_ SE<-net576  twins ['_2627327_']
+   clone clone_1__2627329_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216482_ SE<-net574  twins ['_2627329_']
+   clone clone_1_icgu_52 ICGx2_ASAP7_75t_R  CLK<-clk ENA<-net5187 SE<-net4595  twins ['icgu_52']
+   clone clone_1__2624986_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216380_ SE<-net2917  twins ['_2624986_']
+   clone clone_1__2627850_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-m_we SE<-net53  twins ['_2627850_']
+MG clones 11; uniquely matched 11; unmatched/ambiguous 0
+MG names with clone/split by cell (comb, informational): {'BUFx8_ASAP7_75t_R': 35, 'BUFx12f_ASAP7_75t_R': 32, 'ICGx2_ASAP7_75t_R': 11, 'BUFx4_ASAP7_75t_R': 2, 'BUFx6f_ASAP7_75t_R': 2}
+MG wrote $SCR/v12/lec/6_final_lec_mg.v: dropped 11 clone ICGs, rewired 11 statements
+MG OK
+   f8f6736926818f760a653a62e7ce2ce0  $SCR/v12/lec/6_final_lec_mg.v
+   config (no libs):
+     | format: verilog
+     | input_paths:
+     |   - /gds/orfs/results/asap7/gemm16x16x8/base/1_synth_lec.v
+     |   - /lec/6_final_lec_mg.v
+     | liberty_files:
+     | log_file: /lec/kepler_check.log
+== (2b) Kepler: 1_synth_lec vs merged 6_final  01:01
+   Kepler: /OpenROAD-flow-scripts/tools/install/kepler-formal/bin/kepler-formal
+   exit 0
+   unsupported 0  skipped 0
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:25.052] [miter_logger] [info] size of diff0 inputs: 5208
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:25.052] [miter_logger] [info] size of diff1 inputs: 5208
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:26.946] [miter_logger] [info] size of common outputs: 447160
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:26.946] [miter_logger] [info] size of diff0 outputs: 0
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:26.946] [miter_logger] [info] size of diff1 outputs: 0
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:27.159] [miter_logger] [info] size of PIs in circuit 0: 228863
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:27.159] [miter_logger] [info] size of PIs in circuit 1: 228863
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:27.159] [miter_logger] [info] size of POs in circuit 0: 447160
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:27.159] [miter_logger] [info] size of POs in circuit 1: 447160
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:37.986] [miter_logger] [info] SAT solver finished: UNSAT
+   $SCR/v12/lec/kepler_check.log:[2026-12-21 01:02:37.986] [miter_logger] [info] Circuits are IDENTICAL
+   $SCR/v12/lec/kepler_run.log:2026-12-21 01:02:37,987 [naja] [info] No difference was found.
+LECG VERDICT: No difference was found.
+== end Mon Dec 21 01:02:42 AM EST 2026

@@ -1,0 +1,181 @@
+source /OpenROAD-flow-scripts/flow/platforms/asap7/liberty_suppressions.tcl
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.gz
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_SS_nldm_220122.lib.gz
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_SS_nldm_211120.lib.gz
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib
+read_liberty -corner wc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz
+read_liberty -corner wc /gds/sram/sram_128x512_m8.lib
+read_liberty -corner wc /gds/sram/sram_16x1024_m16.lib
+read_liberty -corner wc /gds/sram/sram_256x1024_m256.lib
+read_liberty -corner wc /gds/sram/sram_256x256_m256.lib
+read_liberty -corner wc /gds/sram/sram_384x1024_m384.lib
+read_liberty -corner wc /gds/sram/sram_4x1024_m4.lib
+read_liberty -corner wc /gds/sram/sram_5x1024_m5.lib
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_FF_nldm_211120.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_FF_nldm_220122.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_FF_nldm_211120.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz
+read_liberty -corner bc /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_FF_nldm_220123.lib
+read_liberty -corner bc /gds/sram/sram_128x512_m8.lib
+[WARNING STA-1140] /gds/sram/sram_128x512_m8.lib line 1, library sram_128x512_m8 already exists.
+read_liberty -corner bc /gds/sram/sram_16x1024_m16.lib
+[WARNING STA-1140] /gds/sram/sram_16x1024_m16.lib line 1, library sram_16x1024_m16 already exists.
+read_liberty -corner bc /gds/sram/sram_256x1024_m256.lib
+[WARNING STA-1140] /gds/sram/sram_256x1024_m256.lib line 1, library sram_256x1024_m256 already exists.
+read_liberty -corner bc /gds/sram/sram_256x256_m256.lib
+[WARNING STA-1140] /gds/sram/sram_256x256_m256.lib line 1, library sram_256x256_m256 already exists.
+read_liberty -corner bc /gds/sram/sram_384x1024_m384.lib
+[WARNING STA-1140] /gds/sram/sram_384x1024_m384.lib line 1, library sram_384x1024_m384 already exists.
+read_liberty -corner bc /gds/sram/sram_4x1024_m4.lib
+[WARNING STA-1140] /gds/sram/sram_4x1024_m4.lib line 1, library sram_4x1024_m4 already exists.
+read_liberty -corner bc /gds/sram/sram_5x1024_m5.lib
+[WARNING STA-1140] /gds/sram/sram_5x1024_m5.lib line 1, library sram_5x1024_m5 already exists.
+read_db /gds/orfs/results/asap7/gemm16x16x8/base/eco_in/5_2_route.odb
+Took 7 seconds: read_db /gds/orfs/results/asap7/gemm16x16x8/base/eco_in/5_2_route.odb
+read_sdc /gds/orfs/results/asap7/gemm16x16x8/base/eco_in/5_route.sdc
+source /OpenROAD-flow-scripts/flow/platforms/asap7/setRC.tcl
+[WARNING STA-0450] virtual clock vclk can not be propagated.
+CORNERS wc bc
+STEP loaded
+PRE wc hold 0.452194 viol 0 setup -156.683777
+PRE bc hold -24.617531 viol 6 setup 249.365753
+PERIOD 1000.000000 -> 1250.000000
+MID wc hold 0.452194 viol 0 setup 93.316246
+MID bc hold -24.617531 viol 6 setup 499.365784
+[INFO RSZ-0046] Found 853 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   Area   |   WNS   |   TNS   | Endpoint
+--------------------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |    +0.0% | -24.618 | -69.621 | _2743798_/D
+       10 |       0 |      16 |            0 |    +0.0% |   1.619 |   0.000 | _2812711_/D
+       20 |       0 |      34 |            0 |    +0.0% |   4.582 |   0.000 | _2746452_/D
+       30 |       0 |      44 |            0 |    +0.0% |   6.276 |   0.000 | _2701228_/D
+       40 |       0 |      54 |            0 |    +0.0% |   7.322 |   0.000 | _2663457_/D
+       50 |       0 |      64 |            0 |    +0.0% |   8.248 |   0.000 | _2727612_/D
+       60 |       0 |      74 |            0 |    +0.0% |   8.940 |   0.000 | _2702572_/D
+       70 |       0 |      83 |            0 |    +0.0% |   9.483 |   0.000 | _2772346_/D
+       80 |       0 |      92 |            0 |    +0.0% |  10.038 |   0.000 | _2831205_/D
+       90 |       0 |     102 |            0 |    +0.0% |  10.462 |   0.000 | _2772326_/D
+      100 |       0 |     112 |            0 |    +0.0% |  10.930 |   0.000 | _2663740_/D
+      110 |       0 |     122 |            0 |    +0.0% |  11.540 |   0.000 | _2701227_/D
+      120 |       0 |     133 |            0 |    +0.0% |  11.788 |   0.000 | _2831210_/D
+      130 |       0 |     143 |            0 |    +0.0% |  12.162 |   0.000 | _2780868_/D
+      140 |       0 |     155 |            0 |    +0.0% |  12.618 |   0.000 | _2735915_/D
+      150 |       0 |     166 |            0 |    +0.0% |  12.936 |   0.000 | _2780781_/D
+      160 |       0 |     177 |            0 |    +0.0% |  13.291 |   0.000 | _2807716_/D
+      170 |       0 |     187 |            0 |    +0.0% |  13.509 |   0.000 | _2780787_/D
+      180 |       0 |     197 |            0 |    +0.0% |  13.726 |   0.000 | _2749218_/D
+      190 |       0 |     206 |            0 |    +0.0% |  13.943 |   0.000 | _2701244_/D
+      200 |       0 |     216 |            0 |    +0.0% |  14.159 |   0.000 | _2670486_/D
+      210 |       0 |     226 |            0 |    +0.0% |  14.443 |   0.000 | _2759393_/D
+      220 |       0 |     236 |            0 |    +0.0% |  14.596 |   0.000 | _2772341_/D
+      230 |       0 |     247 |            0 |    +0.0% |  14.848 |   0.000 | _2791665_/D
+      240 |       0 |     257 |            0 |    +0.0% |  14.978 |   0.000 | _2779846_/D
+      250 |       0 |     267 |            0 |    +0.0% |  15.107 |   0.000 | _2701162_/D
+      260 |       0 |     277 |            0 |    +0.0% |  15.297 |   0.000 | _2791575_/D
+      270 |       0 |     287 |            0 |    +0.0% |  15.447 |   0.000 | _2779915_/D
+      280 |       0 |     297 |            0 |    +0.0% |  15.605 |   0.000 | _2650102_/D
+      290 |       0 |     308 |            0 |    +0.0% |  15.754 |   0.000 | _2749400_/D
+      300 |       0 |     318 |            0 |    +0.0% |  15.907 |   0.000 | _2784745_/D
+      310 |       0 |     328 |            0 |    +0.0% |  16.115 |   0.000 | _2679068_/D
+      320 |       0 |     338 |            0 |    +0.0% |  16.214 |   0.000 | _2780388_/D
+      330 |       0 |     348 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      340 |       0 |     358 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      350 |       0 |     368 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      360 |       0 |     378 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      370 |       0 |     388 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      380 |       0 |     398 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      390 |       0 |     408 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      400 |       0 |     418 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      410 |       0 |     428 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      420 |       0 |     438 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      430 |       0 |     448 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      440 |       0 |     458 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      450 |       0 |     468 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      460 |       0 |     478 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      470 |       0 |     488 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      480 |       0 |     498 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      490 |       0 |     508 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      500 |       0 |     518 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      510 |       0 |     527 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      520 |       0 |     537 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      530 |       0 |     547 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      540 |       0 |     557 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      550 |       0 |     567 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      560 |       0 |     577 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      570 |       0 |     587 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      580 |       0 |     597 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      590 |       0 |     607 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      600 |       0 |     617 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      610 |       0 |     627 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      620 |       0 |     636 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      630 |       0 |     646 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      640 |       0 |     656 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      650 |       0 |     666 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      660 |       0 |     676 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      670 |       0 |     686 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      680 |       0 |     696 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      690 |       0 |     706 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      700 |       0 |     715 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      710 |       0 |     725 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      720 |       0 |     735 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      730 |       0 |     745 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      740 |       0 |     755 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      750 |       0 |     764 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      760 |       0 |     774 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      770 |       0 |     783 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      780 |       0 |     793 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      790 |       0 |     803 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      800 |       0 |     813 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      810 |       0 |     823 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      820 |       0 |     833 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      830 |       0 |     843 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      840 |       0 |     853 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+      850 |       0 |     863 |            0 |    +0.0% |   5.179 |   0.000 | _2814150_/D
+    final |       0 |     868 |            0 |    +0.0% |  20.003 |   0.000 | _2792139_/D
+--------------------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 868 hold buffers.
+[INFO RSZ-0506] Runtime: 216.32s
+POST wc hold 20.003332 viol 0 setup 93.316246
+POST bc hold 20.007940 viol 0 setup 499.365784
+ECO cells_added 868 of 1714420
+[INFO DPL-0006] Core area: 591880.95 um^2
+[INFO DPL-0007] Movable instances area: 216778.05 um^2
+[INFO DPL-0008] Fixed instances area within core: 99533.83 um^2
+[INFO DPL-0009] Utilization: 53.4%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (5 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 1715137 cells
+[INFO DPL-0393]   height 78 row(s): 130 cells
+[INFO DPL-0393]   height 138 row(s): 18 cells
+[INFO DPL-0393]   height 256 row(s): 2 cells
+[INFO DPL-0393]   height 493 row(s): 1 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       3398 |       678 |      2720
+        1 |        123 |        28 |        95
+        2 |         18 |         2 |        16
+        3 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 3.
+[INFO DPL-0500] Runtime: 26.17s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves               25931
+total displacement        424.8 u
+average displacement        0.0 u
+max displacement            1.5 u
+original HPWL         8413132.9 u
+legalized HPWL        8413460.5 u
+delta HPWL                    0 %
+
+STEP legal
+LEGAL wc hold 20.003332 viol 0 setup 93.316246
+LEGAL bc hold 20.007940 viol 0 setup 499.365784
+STEP stripped 1656395
+STEP written

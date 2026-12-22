@@ -1,0 +1,6 @@
+B0 R=4 C=4 M=8 DM=16 H=2 D=8 F=32 NL=2 total=14418 G_run=3176 G_wait=364 V_attn=4316 V_mlp=2028 V_nq=3036 V_pj=740 other=758
+B0 R=8 C=4 M=8 DM=16 H=1 D=8 F=8 NL=2 total=9714 G_run=1160 G_wait=292 V_attn=2158 V_mlp=1740 V_nq=3036 V_pj=676 other=652
+B0 R=4 C=8 M=8 DM=32 H=2 D=16 F=64 NL=2 total=15882 G_run=4032 G_wait=1048 V_attn=4240 V_mlp=2028 V_nq=3036 V_pj=740 other=758
+B0 R=4 C=4 M=12 DM=32 H=4 D=8 F=32 NL=3 total=54072 G_run=15660 G_wait=1182 V_attn=19656 V_mlp=5130 V_nq=8118 V_pj=2094 other=2232
+B0 R=4 C=8 M=16 DM=64 H=4 D=16 F=128 NL=1 total=36323 G_run=18912 G_wait=670 V_attn=8572 V_mlp=2662 V_nq=3606 V_pj=930 other=971
+B0 R=8 C=8 M=16 DM=64 H=4 D=16 F=128 NL=1 total=27227 G_run=9816 G_wait=670 V_attn=8572 V_mlp=2662 V_nq=3606 V_pj=930 other=971

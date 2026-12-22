@@ -1,0 +1,10 @@
+./run_top.sh: line 3: $HOME/chip/venv/bin/activate: No such file or directory
+419115.00ns INFO     cocotb.npu_board                   [APB] 11049 accesses in total
+419115.00ns INFO     cocotb.npu_board                   TOP C=4 HG=2 LAT=4 THR=1 DM=32 H=4 HKV=2 D=8 F=48 QKN=1 T0=5 NL=2: 3 tokens all bit-identical; cycles per token [6574, 6602, 6626]; last token: decode engine busy 5598 (fetch/parameter-write overhead 1028, 16%), DRAM reads (weights+mult) 1312 beats = 20%
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             419115.00          25.49      16442.22  **
+451865.00ns INFO     cocotb.npu_board                   [APB] 11657 accesses in total
+451865.00ns INFO     cocotb.npu_board                   TOP C=4 HG=1 LAT=4 THR=1 DM=32 H=2 HKV=2 D=8 F=32 QKN=0 T0=0 NL=3: 3 tokens all bit-identical; cycles per token [7249, 7285, 7327]; last token: decode engine busy 5933 (fetch/parameter-write overhead 1394, 19%), DRAM reads (weights+mult) 1608 beats = 22%
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             451865.00          27.16      16640.18  **
+595635.00ns INFO     cocotb.npu_board                   [APB] 21359 accesses in total
+595635.00ns INFO     cocotb.npu_board                   TOP C=8 HG=2 LAT=8 THR=1 DM=64 H=4 HKV=2 D=16 F=64 QKN=1 T0=9 NL=2: 2 tokens all bit-identical; cycles per token [8406, 8430]; last token: decode engine busy 7430 (fetch/parameter-write overhead 1000, 12%), DRAM reads (weights+mult) 1728 beats = 20%
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             595635.00          44.66      13335.80  **

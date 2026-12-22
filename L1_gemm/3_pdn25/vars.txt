@@ -1,0 +1,4 @@
+make: Entering directory '/OpenROAD-flow-scripts/flow'
+mkdir -p /gds/orfs/objects/asap7/gemm16x16x8/base
+/OpenROAD-flow-scripts/flow/util/generate-vars.sh /gds/orfs/objects/asap7/gemm16x16x8/base/vars
+make: Leaving directory '/OpenROAD-flow-scripts/flow'

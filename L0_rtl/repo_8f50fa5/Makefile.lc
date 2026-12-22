@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/array_ov3.v $(PWD)/array_sk3.v $(PWD)/outfuse3.v $(PWD)/tile5.v $(PWD)/gemm_top5.v $(PWD)/mem_sys.v $(PWD)/rmsnorm.v $(PWD)/rowquant.v $(PWD)/vec_misc.v $(PWD)/softmax.v $(PWD)/attn_top.v $(PWD)/kv_prep.v $(PWD)/attn_block.v $(PWD)/nq_top.v $(PWD)/pj_top.v $(PWD)/mlp_top.v $(PWD)/layer_core.v
+COCOTB_TOPLEVEL = layer_core
+TOPLEVEL = layer_core
+COCOTB_TEST_MODULES = test_lc
+MODULE = test_lc
+COMPILE_ARGS += -Player_core.R=$(LC_R) -Player_core.C=$(LC_C) -Player_core.S=$(LC_S) -Player_core.LAT=$(LC_LAT) -Player_core.THR=$(LC_THR) -Player_core.NBUF=$(LC_NBUF) -Player_core.VW=$(or $(LC_VW),1)
+SIM_BUILD = sim_build_lc
+include $(shell cocotb-config --makefiles)/Makefile.sim

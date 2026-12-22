@@ -1,0 +1,5 @@
+ND parsed: N0 inst 1486791 assign 26115 unparsed 0 modules 0; N22 inst 1486998 assign 26115 unparsed 0 modules 0
+ND removed 0  added 207 {'TIEHIx1_ASAP7_75t_R': 69, 'TIELOx1_ASAP7_75t_R': 69, 'ICGx2_ASAP7_75t_R': 69}  changed 2947
+ND assigns only-in-N0 0  only-in-N22 0
+ND changed instances checked 2947; ok 2947; errors {}; ICGs used 69 of 69
+ND VERDICT PASS: N22 = N0 + tied-on ICGs (ENA=TIEHI, SE=TIELO), only flop CLK pins rewired

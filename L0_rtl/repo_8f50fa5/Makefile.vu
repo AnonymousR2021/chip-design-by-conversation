@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/rmsnorm.v $(PWD)/rowquant.v $(PWD)/vec_misc.v $(PWD)/vec_unit.v
+COCOTB_TOPLEVEL = vec_unit
+TOPLEVEL = vec_unit
+COCOTB_TEST_MODULES = test_vu
+MODULE = test_vu
+COMPILE_ARGS += -Pvec_unit.L=$(VU_L)
+SIM_BUILD = sim_build_vu
+include $(shell cocotb-config --makefiles)/Makefile.sim

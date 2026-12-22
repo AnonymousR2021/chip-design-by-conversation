@@ -1,0 +1,18 @@
+MG parsed: synth inst 1486998 unparsed 0; final inst 1653518 unparsed 0 modules 1
+MG sequential: synth 216953 final 216964; only-in-synth 0; only-in-final 11
+MG only-in-final sequential cells: {'ICGx2_ASAP7_75t_R': 11}
+   clone clone_1_icgu_19 ICGx2_ASAP7_75t_R  CLK<-clk ENA<-net5150 SE<-net4558  twins ['icgu_19']
+   clone clone_1_icgu_20 ICGx2_ASAP7_75t_R  CLK<-clk ENA<-net5152 SE<-net4560  twins ['icgu_20']
+   clone clone_1__2627323_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216488_ SE<-net580  twins ['_2627323_']
+   clone clone_1__2627727_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216717_ SE<-net176  twins ['_2627727_']
+   clone clone_1__2627547_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216439_ SE<-net356  twins ['_2627547_']
+   clone clone_1__2627678_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216680_ SE<-net225  twins ['_2627678_']
+   clone clone_1__2627327_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216484_ SE<-net576  twins ['_2627327_']
+   clone clone_1__2627329_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216482_ SE<-net574  twins ['_2627329_']
+   clone clone_1_icgu_52 ICGx2_ASAP7_75t_R  CLK<-clk ENA<-net5187 SE<-net4595  twins ['icgu_52']
+   clone clone_1__2624986_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-_0216380_ SE<-net2917  twins ['_2624986_']
+   clone clone_1__2627850_ ICGx2_ASAP7_75t_R  CLK<-clk ENA<-m_we SE<-net53  twins ['_2627850_']
+MG clones 11; uniquely matched 11; unmatched/ambiguous 0
+MG names with clone/split by cell (comb, informational): {'BUFx8_ASAP7_75t_R': 35, 'BUFx12f_ASAP7_75t_R': 32, 'ICGx2_ASAP7_75t_R': 11, 'BUFx4_ASAP7_75t_R': 2, 'BUFx6f_ASAP7_75t_R': 2}
+MG wrote $SCR/v12/lec/6_final_lec_mg.v: dropped 11 clone ICGs, rewired 11 statements
+MG OK

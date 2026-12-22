@@ -1,0 +1,140 @@
+`timescale 1ns/1ps
+// gemv_g128: matrix-vector unit for token-by-token LLM decoding (M = 1), INT8 activations x INT4 weights, weights scaled in groups along K.
+//   y[n] = sat16( rshift_round( (sum_g S[g][n] * sum_{k in g} x[k] * W[k][n]) * rscale, shift ) )
+//   Group size G = 2^cfg_glog2 (requires 1 <= cfg_glog2 <= 12, i.e. G >= 2; cfg_k an integer multiple of G, cfg_k <= XD).
+//   With cfg_glog2 = log2(cfg_k) there is only one group, i.e. per-output-channel scaling (same as the frozen INT4 per-channel format).
+// Data flow: the output is in blocks (tiles) of NL columns, cfg_nt blocks in total. Per block:
+//   weight stream w: K beats, beat k = W[k][t*NL + j], j = 0..NL-1, 4-bit signed each (bits 4j+3:4j)
+//   scale stream s: K/G beats, beat g = S[g][t*NL + j], 16-bit unsigned each (bits 16j+15:16j)
+//   Both streams use valid/ready handshakes and may stall at any time. At most one weight beat = NL multiply-adds per cycle; when bandwidth bound it exactly saturates the DMA.
+//   Output: one y_valid cycle per block (no backpressure), y_tile = block index, y_data = NL INT16.
+// x (INT8, from rowquant) is first written into xbuf via x_we; rscale = this token's rowquant scale, same meaning as the GEMM engine's rscale.
+// Pipeline: receive -> (multiply, in-group accumulate) -> (group sum x scale, in-block accumulate) -> (x rscale, shift, saturate) -> output. 3 cycles from block end to output.
+module gemv_g128 #(
+    parameter NL = 8,          // output channels in parallel (NL multiply-adds per cycle)
+    parameter XD = 4096,       // x buffer depth (max K)
+    parameter PSW = 24,        // in-group partial-sum width (G <= 4096: |x*w| <= 1024, 1024*4096 = 2^22)
+    parameter ACCW = 56        // in-block accumulation width
+) (
+    input clk, input rst,
+    input [15:0] cfg_k, input [3:0] cfg_glog2, input [15:0] cfg_nt,
+    input [15:0] cfg_rscale, input [5:0] cfg_shift,
+    input start, output reg busy, output reg done,
+    input x_we, input [15:0] x_waddr, input [7:0] x_wdata,
+    input w_valid, output w_ready, input [NL*4-1:0] w_data,
+    input s_valid, output s_ready, input [NL*16-1:0] s_data,
+    output reg y_valid, output reg [15:0] y_tile, output [NL*16-1:0] y_data
+);
+    // ---------------- x buffer ----------------
+    reg signed [7:0] xbuf [0:XD-1];
+    always @(posedge clk) if (x_we) xbuf[x_waddr] <= x_wdata;
+
+    // ---------------- receive stage ----------------
+    reg [15:0] k_in, t_in;
+    wire [15:0] gmask = (16'd1 << cfg_glog2) - 16'd1;
+    reg hold_valid;                                   // a group's partial sum is ready, waiting for its scale
+    wire s_fire = hold_valid && s_valid;
+    assign s_ready = hold_valid;
+    // while the previous group's partial sum has not been taken by the scale stream, the last beat of the next group may not enter (with G >= 2 this is enough to avoid overwriting; proof in the docs)
+    assign w_ready = busy && (t_in < cfg_nt) && (!hold_valid || s_valid);
+    wire w_fire = w_valid && w_ready;
+
+    wire g_first = ((k_in & gmask) == 16'd0);
+    wire g_last  = ((k_in & gmask) == gmask);
+    wire t_first = ((k_in >> cfg_glog2) == 16'd0);  // first group of the block
+    wire t_last  = (k_in == cfg_k - 16'd1);          // last beat of the block (so its group is the last group)
+
+    reg v1;
+    reg [NL*4-1:0] w_q;
+    reg signed [7:0] x_q;
+    reg gfirst_q, glast_q, tfirst_q, tlast_q;
+    reg [15:0] tile_q;
+    always @(posedge clk) begin
+        if (rst) begin
+            v1 <= 1'b0; k_in <= 16'd0; t_in <= 16'd0;
+        end else begin
+            v1 <= w_fire;
+            if (start && !busy) begin
+                k_in <= 16'd0; t_in <= 16'd0;
+            end else if (w_fire) begin
+                w_q <= w_data; x_q <= xbuf[k_in];
+                gfirst_q <= g_first; glast_q <= g_last; tfirst_q <= t_first; tlast_q <= t_last; tile_q <= t_in;
+                if (t_last) begin k_in <= 16'd0; t_in <= t_in + 16'd1; end
+                else k_in <= k_in + 16'd1;
+            end
+        end
+    end
+
+    // ---------------- group / block control ----------------
+    reg hold_tfirst, hold_tlast;
+    reg [15:0] hold_tile;
+    reg fin_valid;
+    reg [15:0] fin_tile;
+    always @(posedge clk) begin
+        if (rst) begin
+            hold_valid <= 1'b0; fin_valid <= 1'b0;
+        end else begin
+            if (v1 && glast_q) begin
+                hold_valid <= 1'b1; hold_tfirst <= tfirst_q; hold_tlast <= tlast_q; hold_tile <= tile_q;
+            end else if (s_fire) begin
+                hold_valid <= 1'b0;
+            end
+            fin_valid <= s_fire && hold_tlast;
+            if (s_fire && hold_tlast) fin_tile <= hold_tile;
+        end
+    end
+
+    // ---------------- datapath of each output channel ----------------
+    genvar j;
+    generate
+        for (j = 0; j < NL; j = j + 1) begin : lane
+            // stage 1: x * w, in-group accumulation
+            wire signed [3:0] wj = w_q[4*j+3:4*j];
+            wire signed [11:0] prod = x_q * wj;
+            reg signed [PSW-1:0] psum, hold;
+            wire signed [PSW-1:0] ps_new = gfirst_q ? prod : (psum + prod);
+            always @(posedge clk) begin
+                if (v1) begin
+                    psum <= ps_new;
+                    if (glast_q) hold <= ps_new;
+                end
+            end
+            // stage 2: group sum x group scale, in-block accumulation
+            wire signed [16:0] sj = {1'b0, s_data[16*j+15:16*j]};
+            wire signed [PSW+16:0] term = hold * sj;
+            reg signed [ACCW-1:0] acc, fin;
+            // note: both branches of the ternary must be signed, otherwise the whole addition becomes unsigned and term would be zero-extended
+            wire signed [ACCW-1:0] acc_base = hold_tfirst ? $signed({ACCW{1'b0}}) : acc;
+            wire signed [ACCW-1:0] acc_new = acc_base + term;
+            always @(posedge clk) begin
+                if (s_fire) begin
+                    acc <= acc_new;
+                    if (hold_tlast) fin <= acc_new;
+                end
+            end
+            // stage 3: x rscale, rounding shift (same as outfuse's rshift_round), saturate to INT16
+            wire signed [16:0] rs = {1'b0, cfg_rscale};
+            wire signed [ACCW+16:0] yp = fin * rs;
+            wire signed [ACCW+17:0] y2 = {yp, 1'b0};
+            wire signed [ACCW+17:0] ysh = y2 >>> cfg_shift;
+            wire signed [ACCW+17:0] yr = (ysh + 1) >>> 1;
+            wire [15:0] ysat = (yr > 32767) ? 16'h7fff : (yr < -32768) ? 16'h8000 : yr[15:0];
+            reg [15:0] y;
+            always @(posedge clk) if (fin_valid) y <= ysat;
+            assign y_data[16*j+15:16*j] = y;
+        end
+    endgenerate
+
+    // ---------------- output and completion ----------------
+    always @(posedge clk) begin
+        if (rst) begin
+            y_valid <= 1'b0; busy <= 1'b0; done <= 1'b0; y_tile <= 16'd0;
+        end else begin
+            y_valid <= fin_valid;
+            done <= 1'b0;
+            if (fin_valid) y_tile <= fin_tile;
+            if (start && !busy) busy <= 1'b1;
+            else if (y_valid && (y_tile == cfg_nt - 16'd1)) begin busy <= 1'b0; done <= 1'b1; end
+        end
+    end
+endmodule

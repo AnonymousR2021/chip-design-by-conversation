@@ -1,0 +1,569 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+
+-- Executing script file `ys.ys' --
+
+1. Executing Verilog-2005 frontend: bb.v
+Parsing SystemVerilog input from `bb.v' to AST representation.
+Generating RTLIL representation for module `\npu_tile'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: pipe_reg.v
+Parsing Verilog input from `pipe_reg.v' to AST representation.
+Generating RTLIL representation for module `\pipe_reg'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: npu_array.v
+Parsing Verilog input from `npu_array.v' to AST representation.
+Generating RTLIL representation for module `\npu_array'.
+Successfully finished Verilog frontend.
+Parameter \NCL = 1
+Parameter \NBT = 2
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\npu_array'.
+Parameter \NCL = 1
+Parameter \NBT = 2
+Generating RTLIL representation for module `$paramod$d0067bf73f8775a35f8b86ef15c0b53f303a8b5c\npu_array'.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+
+5.1. Analyzing design hierarchy..
+Top module:  \npu_array
+Used module:     \pipe_reg
+Parameter \W = 774
+
+5.2. Executing AST frontend in derive mode using pre-parsed AST for module `\pipe_reg'.
+Parameter \W = 774
+Generating RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000001100000110'.
+
+5.3. Analyzing design hierarchy..
+Top module:  \npu_array
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000001100000110
+
+5.4. Analyzing design hierarchy..
+Top module:  \npu_array
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000001100000110
+Removing unused module `\pipe_reg'.
+Removed 1 unused modules.
+
+6. Executing PROC pass (convert processes to netlists).
+
+6.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+6.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$npu_array.v:115$229 in module npu_array.
+Marked 2 switch rules as full_case in process $proc$npu_array.v:74$245 in module npu_array.
+Removed a total of 0 dead cases.
+
+6.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 17 assignments to connections.
+
+6.4. Executing PROC_INIT pass (extract init attributes).
+
+6.5. Executing PROC_ARST pass (detect async resets in processes).
+
+6.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~6 debug messages>
+
+6.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\npu_array.$proc$npu_array.v:45$226'.
+Creating decoders for process `\npu_array.$proc$npu_array.v:115$229'.
+     1/1: $0\gcnt[7:0]
+Creating decoders for process `\npu_array.$proc$npu_array.v:74$245'.
+     1/9: $2$memwr$\CL[0].fq$npu_array.v:77$225_EN[32:0]$254
+     2/9: $2$memwr$\CL[0].fq$npu_array.v:77$225_DATA[32:0]$253
+     3/9: $2$memwr$\CL[0].fq$npu_array.v:77$225_ADDR[3:0]$252
+     4/9: $0\CL[0].fcnt[4:0]
+     5/9: $1$memwr$\CL[0].fq$npu_array.v:77$225_EN[32:0]$251
+     6/9: $1$memwr$\CL[0].fq$npu_array.v:77$225_DATA[32:0]$250
+     7/9: $1$memwr$\CL[0].fq$npu_array.v:77$225_ADDR[3:0]$249
+     8/9: $0\CL[0].frp[3:0]
+     9/9: $0\CL[0].fwp[3:0]
+Creating decoders for process `\npu_array.$proc$npu_array.v:105$261'.
+Creating decoders for process `$paramod\pipe_reg\W=s32'00000000000000000000001100000110.$proc$pipe_reg.v:2$266'.
+
+6.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+6.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\npu_array.\t_d' using process `\npu_array.$proc$npu_array.v:45$226'.
+  created $dff cell `$procdff$316' with positive edge clock.
+Creating register for signal `\npu_array.\t_mask' using process `\npu_array.$proc$npu_array.v:45$226'.
+  created $dff cell `$procdff$317' with positive edge clock.
+Creating register for signal `\npu_array.\busy' using process `\npu_array.$proc$npu_array.v:115$229'.
+  created $dff cell `$procdff$318' with positive edge clock.
+Creating register for signal `\npu_array.\done' using process `\npu_array.$proc$npu_array.v:115$229'.
+  created $dff cell `$procdff$319' with positive edge clock.
+Creating register for signal `\npu_array.\o_rdata' using process `\npu_array.$proc$npu_array.v:115$229'.
+  created $dff cell `$procdff$320' with positive edge clock.
+Creating register for signal `\npu_array.\gcnt' using process `\npu_array.$proc$npu_array.v:115$229'.
+  created $dff cell `$procdff$321' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].fcnt' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$322' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].fwp' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$323' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].frp' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$324' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].k_cr' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$325' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].k_rv' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$326' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].k_rd' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$327' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].k_owb' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$328' with positive edge clock.
+Creating register for signal `\npu_array.$memwr$\CL[0].fq$npu_array.v:77$225_ADDR' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$329' with positive edge clock.
+Creating register for signal `\npu_array.$memwr$\CL[0].fq$npu_array.v:77$225_DATA' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$330' with positive edge clock.
+Creating register for signal `\npu_array.$memwr$\CL[0].fq$npu_array.v:77$225_EN' using process `\npu_array.$proc$npu_array.v:74$245'.
+  created $dff cell `$procdff$331' with positive edge clock.
+Creating register for signal `\npu_array.\cl_ow_we' using process `\npu_array.$proc$npu_array.v:105$261'.
+  created $dff cell `$procdff$332' with positive edge clock.
+Creating register for signal `\npu_array.\cl_ow_wa' using process `\npu_array.$proc$npu_array.v:105$261'.
+  created $dff cell `$procdff$333' with positive edge clock.
+Creating register for signal `\npu_array.\cl_ow_wd' using process `\npu_array.$proc$npu_array.v:105$261'.
+  created $dff cell `$procdff$334' with positive edge clock.
+Creating register for signal `\npu_array.\CL[0].cu' using process `\npu_array.$proc$npu_array.v:105$261'.
+  created $dff cell `$procdff$335' with positive edge clock.
+Creating register for signal `$paramod\pipe_reg\W=s32'00000000000000000000001100000110.\q' using process `$paramod\pipe_reg\W=s32'00000000000000000000001100000110.$proc$pipe_reg.v:2$266'.
+  created $dff cell `$procdff$336' with positive edge clock.
+
+6.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+6.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `npu_array.$proc$npu_array.v:45$226'.
+Found and cleaned up 3 empty switches in `\npu_array.$proc$npu_array.v:115$229'.
+Removing empty process `npu_array.$proc$npu_array.v:115$229'.
+Found and cleaned up 3 empty switches in `\npu_array.$proc$npu_array.v:74$245'.
+Removing empty process `npu_array.$proc$npu_array.v:74$245'.
+Removing empty process `npu_array.$proc$npu_array.v:105$261'.
+Removing empty process `$paramod\pipe_reg\W=s32'00000000000000000000001100000110.$proc$pipe_reg.v:2$266'.
+Cleaned up 6 empty switches.
+
+6.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module npu_array.
+<suppressed ~8 debug messages>
+Optimizing module $paramod\pipe_reg\W=s32'00000000000000000000001100000110.
+
+7. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\pipe_reg\W=s32'00000000000000000000001100000110.
+<suppressed ~1 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module npu_array.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\npu_array'.
+Computing hashes of 67 cells of `\npu_array'.
+Finding duplicate cells in `\npu_array'.
+Computing hashes of 65 cells of `\npu_array'.
+Finding duplicate cells in `\npu_array'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \npu_array..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$291.
+    dead port 1/2 on $mux $procmux$285.
+    dead port 1/2 on $mux $procmux$279.
+Removed 3 multiplexer ports.
+<suppressed ~34 debug messages>
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \npu_array.
+    Consolidated identical input bits for $mux cell $procmux$276:
+      Old ports: A=33'000000000000000000000000000000000, B=33'111111111111111111111111111111111, Y=$procmux$276_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$276_Y [0]
+      New connections: $procmux$276_Y [32:1] = { $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] $procmux$276_Y [0] }
+  Optimizing cells in module \npu_array.
+    Consolidated identical input bits for $mux cell $procmux$297:
+      Old ports: A=$2$memwr$\CL[0].fq$npu_array.v:77$225_EN[32:0]$254, B=33'000000000000000000000000000000000, Y=$procmux$297_Y
+      New ports: A=$procmux$276_Y [0], B=1'0, Y=$procmux$297_Y [0]
+      New connections: $procmux$297_Y [32:1] = { $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] $procmux$297_Y [0] }
+  Optimizing cells in module \npu_array.
+Performed a total of 2 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\npu_array'.
+Computing hashes of 62 cells of `\npu_array'.
+Finding duplicate cells in `\npu_array'.
+Removed a total of 0 cells.
+
+8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$335 ($dff) from module npu_array (D = \CL[0].p_ro, Q = \CL[0].cu [534:279], rval = 256'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000).
+Adding SRST signal on $procdff$316 ($dff) from module npu_array (D = { \h_we \start }, Q = { \t_d [756] \t_d [182] }, rval = 2'00).
+Adding SRST signal on $procdff$318 ($dff) from module npu_array (D = $or$npu_array.v:118$234_Y, Q = \busy, rval = 1'0).
+Adding SRST signal on $procdff$319 ($dff) from module npu_array (D = $and$npu_array.v:119$239_Y, Q = \done, rval = 1'0).
+Adding SRST signal on $procdff$321 ($dff) from module npu_array (D = $procmux$267_Y [5:0], Q = \gcnt [5:0], rval = 6'000000).
+Adding SRST signal on $procdff$321 ($dff) from module npu_array (D = $procmux$270_Y [7:6], Q = \gcnt [7:6], rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$348 ($sdff) from module npu_array (D = $procmux$270_Y [7:6], Q = \gcnt [7:6]).
+Adding EN signal on $auto$ff.cc:337:slice$345 ($sdff) from module npu_array (D = $sub$npu_array.v:116$231_Y [5:0], Q = \gcnt [5:0]).
+Adding SRST signal on $procdff$322 ($dff) from module npu_array (D = $sub$npu_array.v:79$258_Y, Q = \CL[0].fcnt, rval = 5'00000).
+Adding SRST signal on $procdff$323 ($dff) from module npu_array (D = $procmux$311_Y, Q = \CL[0].fwp, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$354 ($sdff) from module npu_array (D = $add$npu_array.v:77$255_Y, Q = \CL[0].fwp).
+Adding SRST signal on $procdff$324 ($dff) from module npu_array (D = $procmux$305_Y, Q = \CL[0].frp, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$356 ($sdff) from module npu_array (D = $add$npu_array.v:78$256_Y, Q = \CL[0].frp).
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 11 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 12 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 13 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 14 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 15 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 32 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 33 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 34 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 35 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 36 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 37 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 38 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 39 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 40 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 41 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 42 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 43 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 44 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 45 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 46 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 47 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 48 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 49 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 50 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 51 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 52 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 53 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 54 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 55 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 56 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 57 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 58 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 59 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 60 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 61 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 62 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 63 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 64 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 65 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 66 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 67 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 68 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 69 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 70 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 71 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 72 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 73 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 74 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 75 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 76 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 77 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 78 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 79 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 80 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 81 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 82 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 83 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 84 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 85 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 86 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 87 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 88 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 89 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 90 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 91 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 92 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 93 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 94 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 95 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 96 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 97 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 98 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 99 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 100 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 101 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 102 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 103 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 104 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 105 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 106 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 107 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 108 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 109 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 110 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 111 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 112 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 113 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 114 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 115 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 116 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 117 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 118 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 119 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 120 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 121 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 122 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 123 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 124 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 125 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 126 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 127 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 128 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 129 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 130 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 131 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 132 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 133 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 134 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 135 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 136 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 137 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 138 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 139 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 140 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 141 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 142 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 143 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 144 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 145 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 146 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 147 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 148 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 149 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 150 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 151 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 152 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 153 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 154 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 155 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 156 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 157 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 158 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 159 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 160 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 161 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 162 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 163 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 164 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 165 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 166 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 167 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 168 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 169 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 170 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 171 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 172 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 173 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 174 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 175 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 176 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 177 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 178 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 179 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 180 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 181 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 182 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 183 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 184 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 185 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 186 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 187 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 188 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 189 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 190 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 191 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 192 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 193 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 194 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 195 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 196 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 197 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 198 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 199 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 200 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 201 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 202 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 203 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 204 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 205 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 206 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 207 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 208 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 209 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 210 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 211 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 212 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 213 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 214 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 215 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 216 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 217 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 218 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 219 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 220 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 221 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 222 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 223 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 224 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 225 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 226 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 227 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 228 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 229 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 230 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 231 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 232 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 233 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 234 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 235 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 236 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 237 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 238 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 239 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 240 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 241 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 242 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 243 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 244 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 245 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 246 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 247 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 248 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 249 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 250 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 251 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 252 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 253 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 254 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 255 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 256 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 257 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 258 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 259 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 260 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 261 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 262 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 263 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 264 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 265 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 266 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 267 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 268 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 269 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 270 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 271 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 272 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 273 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 274 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 275 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 276 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 277 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+Setting constant 0-bit at position 278 on $auto$ff.cc:337:slice$340 ($dff) from module npu_array.
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \npu_array..
+Removed 15 unused cells and 95 unused wires.
+<suppressed ~43 debug messages>
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module npu_array.
+<suppressed ~1 debug messages>
+
+8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \npu_array..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \npu_array.
+Performed a total of 0 changes.
+
+8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\npu_array'.
+Computing hashes of 52 cells of `\npu_array'.
+Finding duplicate cells in `\npu_array'.
+Removed a total of 0 cells.
+
+8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \npu_array..
+
+8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module npu_array.
+
+8.16. Finished fast OPT passes. (There is nothing left to do.)
+
+9. Printing statistics.
+
+=== npu_array ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       89 wires
+    28282 wire bits
+       64 public wires
+    28064 public wire bits
+       43 ports
+     1862 port bits
+        1 memories
+      528 memory bits
+       52 cells
+        3   $add
+        2   $and
+       12   $dff
+        2   $logic_and
+        4   $logic_not
+        1   $memrd
+        1   $memwr_v2
+        8   $mux
+        2   $or
+        3   $reduce_bool
+        1   $reduce_or
+        5   $sdff
+        4   $sdffe
+        2   $sub
+        2   npu_tile
+
+End of script. Logfile hash: 86f95e0fad, time: 0.16s, user: 0.11s, system: 0.02s, MEM: 31.50 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+Time spent: 60% 6x read_verilog (0 sec), 11% 2x opt_clean (0 sec), ...

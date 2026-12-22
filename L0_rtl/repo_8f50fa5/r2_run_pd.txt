@@ -1,0 +1,13 @@
+./run_pd.sh: line 3: $HOME/chip/venv/bin/activate: No such file or directory
+ 94685.00ns INFO     cocotb.layer_loop                  prefill (causal + KV export): 2 layers x 8 tokens all identical, 7503 cycles
+133835.00ns INFO     cocotb.layer_loop                  PD R=4 C=4 M=8 DM=16 H=2 D=8 F=32 i8=1 wsrc=1 LAT=4 THR=1 NL=2: prefill of 8 tokens (causal, KV export) + decode token 8 = last row of prefill of 9, bit-identical; prefill 7503 cycles, decode 3727 cycles (23 decode commands/layer)
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             133835.00          11.49      11650.26  **
+ 57865.00ns INFO     cocotb.layer_loop                  prefill (causal + KV export): 2 layers x 8 tokens all identical, 4603 cycles
+ 87235.00ns INFO     cocotb.layer_loop                  PD R=8 C=4 M=8 DM=16 H=1 D=8 F=8 i8=1 wsrc=1 LAT=4 THR=1 NL=2: prefill of 8 tokens (causal, KV export) + decode token 8 = last row of prefill of 9, bit-identical; prefill 4603 cycles, decode 2753 cycles (23 decode commands/layer)
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0              87235.00          10.62       8216.29  **
+113005.00ns INFO     cocotb.layer_loop                  prefill (causal + KV export): 2 layers x 8 tokens all identical, 8951 cycles
+174895.00ns INFO     cocotb.layer_loop                  PD R=4 C=8 M=8 DM=32 H=2 D=16 F=64 i8=0 wsrc=0 LAT=4 THR=2 NL=2: prefill of 8 tokens (causal, KV export) + decode token 8 = last row of prefill of 9, bit-identical; prefill 8951 cycles, decode 6001 cycles (23 decode commands/layer)
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             174895.00          41.02       4263.98  **
+344325.00ns INFO     cocotb.layer_loop                  prefill (causal + KV export): 3 layers x 12 tokens all identical, 28852 cycles
+439155.00ns INFO     cocotb.layer_loop                  PD R=4 C=4 M=12 DM=32 H=4 D=8 F=32 i8=1 wsrc=0 LAT=5 THR=1 NL=3: prefill of 12 tokens (causal, KV export) + decode token 12 = last row of prefill of 13, bit-identical; prefill 28852 cycles, decode 9294 cycles (23 decode commands/layer)
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0             439155.00          45.14       9728.40  **

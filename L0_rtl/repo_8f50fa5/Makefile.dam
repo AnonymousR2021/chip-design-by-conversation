@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/mem_sys.v $(PWD)/ms_rd.v $(PWD)/decode_attn.v $(PWD)/dam_tb.v
+COCOTB_TOPLEVEL = dam_tb
+TOPLEVEL = dam_tb
+COCOTB_TEST_MODULES = test_dam
+MODULE = test_dam
+COMPILE_ARGS += -Pdam_tb.C=$(DM_C) -Pdam_tb.S=$(DM_S) -Pdam_tb.HG=$(DM_HG) -Pdam_tb.LAT=$(DM_LAT) -Pdam_tb.THR=$(DM_THR)
+SIM_BUILD = sim_build_dam
+include $(shell cocotb-config --makefiles)/Makefile.sim

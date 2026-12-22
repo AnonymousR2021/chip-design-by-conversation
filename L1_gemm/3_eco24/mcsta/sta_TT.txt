@@ -1,0 +1,103 @@
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 13178, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 13211, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 13244, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 13277, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 13310, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 13343, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 13376, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 14772, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 14805, timing group from output port.
+[WARNING STA-1212] /q/lib_TT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib line 14838, timing group from output port.
+[WARNING ORD-2056] The following 9 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  DFFHQNH2V2Xx1_ASAP7_75t_R
+  DFFHQNH2V2Xx2_ASAP7_75t_R
+  DFFHQNH2V2Xx3_ASAP7_75t_R
+  DFFHQNV2Xx1_ASAP7_75t_R
+  DFFHQNV2Xx2_ASAP7_75t_R
+  DFFHQNV2Xx3_ASAP7_75t_R
+  DFFHQNV4Xx1_ASAP7_75t_R
+  DFFHQNV4Xx2_ASAP7_75t_R
+  DFFHQNV4Xx3_ASAP7_75t_R
+SPEF_OK
+[WARNING STA-0450] virtual clock vclk can not be propagated.
+GRP int 125.745079 13.034351
+GRP in -130.518036 none
+GRP out 693.473938 none
+==SKEW==
+Clock clk
+1016.637 source latency _2846489_/CLK ^
+-626.167 target latency _2627887_/CLK ^
+-17.812 CRPR
+--------------
+372.658 setup skew
+
+Clock vclk
+No launch/capture paths found.
+
+==INTPATH==
+Startpoint: WMB[109].m.u (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2828460_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+1041.8 1041.8   clock network delay (propagated)
+   0.0 1041.8 ^ WMB[109].m.u/clk (sram_4x1024_m4)
+ 226.0 1267.8 v WMB[109].m.u/rd[3] (sram_4x1024_m4)
+  67.6 1335.5 v place221351/Y (BUFx5_ASAP7_75t_R)
+ 102.5 1437.9 v place221350/Y (BUFx3_ASAP7_75t_R)
+  65.3 1503.2 v place221349/Y (BUFx3_ASAP7_75t_R)
+  88.7 1591.9 v _2610979_/Y (AO21x1_ASAP7_75t_R)
+  23.1 1615.0 v _2610981_/Y (AO21x1_ASAP7_75t_R)
+  26.7 1641.7 v place174144/Y (BUFx5_ASAP7_75t_R)
+  79.8 1721.4 v _2610982_/Y (AND2x2_ASAP7_75t_R)
+  60.4 1781.9 v place173314/Y (BUFx3_ASAP7_75t_R)
+  41.8 1823.7 v _2828460_/D (DFFHQNx1_ASAP7_75t_R)
+       1823.7   data arrival time
+
+1000.0 1000.0   clock clk (rise edge)
+ 958.0 1958.0   clock network delay (propagated)
+   5.7 1963.7   clock reconvergence pessimism
+       1963.7 ^ _2828460_/CLK (DFFHQNx1_ASAP7_75t_R)
+ -14.3 1949.4   library setup time
+       1949.4   data required time
+-------------------------------------------------------
+       1949.4   data required time
+       -1823.7   data arrival time
+-------------------------------------------------------
+        125.7   slack (MET)
+
+
+Startpoint: _2722807_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2722833_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+ 946.6  946.6   clock network delay (propagated)
+   0.0  946.6 ^ _2722807_/CLK (DFFHQNx1_ASAP7_75t_R)
+  60.1 1006.7 ^ _2722807_/QN (DFFHQNx1_ASAP7_75t_R)
+  24.1 1030.8 ^ hold248205/Y (BUFx2_ASAP7_75t_R)
+   6.4 1037.2 v _1385840_/Y (INVx1_ASAP7_75t_R)
+   0.0 1037.2 v _2722833_/D (DFFHQNx1_ASAP7_75t_R)
+       1037.2   data arrival time
+
+   0.0    0.0   clock clk (rise edge)
+1026.0 1026.0   clock network delay (propagated)
+ -16.4 1009.5   clock reconvergence pessimism
+       1009.5 ^ _2722833_/CLK (DFFHQNx1_ASAP7_75t_R)
+  14.7 1024.2   library hold time
+       1024.2   data required time
+-------------------------------------------------------
+       1024.2   data required time
+       -1037.2   data arrival time
+-------------------------------------------------------
+         13.0   slack (MET)
+
+
+==HOLDN==
+HOLDVIOL 0

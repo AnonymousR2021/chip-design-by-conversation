@@ -1,0 +1,2 @@
+tb_array.v:28: warning: Port 28 (st_mask) of npu_array expects 16 bits, got 2.
+tb_array.v:28:        : Padding 14 high bits of the port.

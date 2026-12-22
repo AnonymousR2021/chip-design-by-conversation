@@ -1,0 +1,11 @@
+#!/bin/bash
+# R3a: full layer layer_core (shared GEMM) with MLP blocking. Per group: R C S MB DM H D F I8 NBUF LAT THR WSRC W4P FBN [extra]
+source ~/chip/venv/bin/activate 2>/dev/null
+export PYTHONPATH=$PWD:$PYTHONPATH
+for c in "4 4 2 2 16 2 8 32 1 3 4 1 1 0 2" "8 4 2 1 16 1 8 16 1 2 4 1 1 0 2" "4 8 4 4 32 2 16 64 0 3 4 2 0 1 4 LC_N1A=1" "4 8 8 4 32 2 16 64 1 3 4 1 1 0 2 LC_N1A=1 LC_P14=1"; do
+  set -- $c
+  rm -rf sim_build_lc results.xml
+  env ${16} ${17} LC_FBN=${15} LC_R=$1 LC_C=$2 LC_S=$3 LC_MB=$4 LC_DM=$5 LC_H=$6 LC_D=$7 LC_F=$8 LC_I8=$9 LC_NBUF=${10} LC_LAT=${11} LC_THR=${12} LC_WSRC=${13} LC_W4P=${14} \
+    make -f Makefile.lc > lc_r3a.log 2>&1
+  if grep -aq "LC R=" lc_r3a.log; then grep -aE "LC R=|FAIL=[1-9]|MLP scale" lc_r3a.log | cut -c1-260 | head -4; else echo "config [$c] has no result line:"; grep -aE "intermediate|rror|ssert" lc_r3a.log | cut -c1-260 | head -8; fi
+done

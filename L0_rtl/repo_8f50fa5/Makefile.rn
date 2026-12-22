@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/rmsnorm.v
+COCOTB_TOPLEVEL = rmsnorm
+TOPLEVEL = rmsnorm
+COCOTB_TEST_MODULES = test_rmsnorm
+MODULE = test_rmsnorm
+COMPILE_ARGS += -Prmsnorm.L=$(RN_L)
+SIM_BUILD = sim_build_rn
+include $(shell cocotb-config --makefiles)/Makefile.sim

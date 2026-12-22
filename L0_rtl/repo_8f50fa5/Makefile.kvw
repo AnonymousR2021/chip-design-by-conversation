@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/mem_sys.v $(PWD)/ms_rd.v $(PWD)/decode_attn.v $(PWD)/kv_wr.v $(PWD)/kvw_tb.v
+COCOTB_TOPLEVEL = kvw_tb
+TOPLEVEL = kvw_tb
+COCOTB_TEST_MODULES = test_kvw
+MODULE = test_kvw
+COMPILE_ARGS += -Pkvw_tb.C=$(DM_C) -Pkvw_tb.S=$(DM_S) -Pkvw_tb.HG=$(DM_HG) -Pkvw_tb.LAT=$(DM_LAT) -Pkvw_tb.THR=$(DM_THR)
+SIM_BUILD = sim_build_kvw
+include $(shell cocotb-config --makefiles)/Makefile.sim

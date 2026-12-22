@@ -1,0 +1,302 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+
+-- Executing script file `/gds/chk.ys' --
+
+1. Executing Liberty frontend: /gds/macro/npu_array_ss.lib
+Imported 1 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /gds/npu_chip.v
+Parsing Verilog input from `/gds/npu_chip.v' to AST representation.
+Generating RTLIL representation for module `\npu_chip'.
+Generating RTLIL representation for module `\glue_rly'.
+Generating RTLIL representation for module `\glue_s2'.
+Generating RTLIL representation for module `\glue_loc'.
+Generating RTLIL representation for module `\glue_colr'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \npu_chip
+Used module:     \glue_rly
+Used module:     \glue_colr
+Used module:     \glue_loc
+Used module:     \glue_s2
+Parameter \W = 258
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\glue_rly'.
+Parameter \W = 258
+Generating RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000000100000010'.
+Parameter \OW = 256
+
+3.3. Executing AST frontend in derive mode using pre-parsed AST for module `\glue_colr'.
+Parameter \OW = 256
+Generating RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+
+3.4. Executing AST frontend in derive mode using pre-parsed AST for module `\glue_loc'.
+Parameter \OW = 256
+Generating RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+
+3.5. Executing AST frontend in derive mode using pre-parsed AST for module `\glue_s2'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Generating RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+
+3.6. Executing AST frontend in derive mode using pre-parsed AST for module `\glue_rly'.
+Parameter \W = 822
+Generating RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 258
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000000100000010'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Found cached RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 258
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000000100000010'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Found cached RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Found cached RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Found cached RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 258
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000000100000010'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Found cached RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 258
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000000100000010'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Found cached RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 258
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000000100000010'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_colr\OW=s32'00000000000000000000000100000000'.
+Parameter \OW = 256
+Found cached RTLIL representation for module `$paramod\glue_loc\OW=s32'00000000000000000000000100000000'.
+Parameter \BCW = 739
+Parameter \NB = 16
+Found cached RTLIL representation for module `$paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+Parameter \W = 822
+Found cached RTLIL representation for module `$paramod\glue_rly\W=s32'00000000000000000000001100110110'.
+
+3.7. Analyzing design hierarchy..
+Top module:  \npu_chip
+Used module:     $paramod\glue_rly\W=s32'00000000000000000000000100000010
+Used module:     $paramod\glue_colr\OW=s32'00000000000000000000000100000000
+Used module:     $paramod\glue_loc\OW=s32'00000000000000000000000100000000
+Used module:     $paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2
+Used module:     $paramod\glue_rly\W=s32'00000000000000000000001100110110
+
+3.8. Analyzing design hierarchy..
+Top module:  \npu_chip
+Used module:     $paramod\glue_rly\W=s32'00000000000000000000000100000010
+Used module:     $paramod\glue_colr\OW=s32'00000000000000000000000100000000
+Used module:     $paramod\glue_loc\OW=s32'00000000000000000000000100000000
+Used module:     $paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2
+Used module:     $paramod\glue_rly\W=s32'00000000000000000000001100110110
+Removing unused module `\glue_colr'.
+Removing unused module `\glue_loc'.
+Removing unused module `\glue_s2'.
+Removing unused module `\glue_rly'.
+Removed 4 unused modules.
+
+4. Printing statistics.
+
+=== $paramod\glue_rly\W=s32'00000000000000000000000100000010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+      775 wire bits
+        3 public wires
+      517 public wire bits
+        3 ports
+      517 port bits
+        1 processes
+
+=== $paramod\glue_rly\W=s32'00000000000000000000001100110110 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+     2467 wire bits
+        3 public wires
+     1645 public wire bits
+        3 ports
+     1645 port bits
+        1 processes
+
+=== $paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       46 wires
+     3890 wire bits
+       24 public wires
+     2327 public wire bits
+       17 ports
+     1553 port bits
+        2 processes
+        7 cells
+        1   $and
+        4   $eq
+        1   $mux
+        1   $or
+
+=== $paramod\glue_loc\OW=s32'00000000000000000000000100000000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+     1294 wire bits
+       11 public wires
+      778 public wire bits
+        6 ports
+      518 port bits
+        1 processes
+        1 cells
+        1   $mux
+
+=== $paramod\glue_colr\OW=s32'00000000000000000000000100000000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+     1291 wire bits
+        4 public wires
+      775 public wire bits
+        4 ports
+      775 port bits
+        1 processes
+        3 cells
+        1   $and
+        2   $or
+
+=== npu_chip ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      450 wires
+    67955 wire bits
+      423 public wires
+    66501 public wire bits
+       43 ports
+     7777 port bits
+        3 processes
+       23 cells
+        3   $and
+        1   $eq
+        1   $logic_not
+        3   $mux
+        2   $ne
+        4   $or
+        1   $sub
+        8   npu_array
+       44 submodules
+        8   $paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2
+        8   $paramod\glue_colr\OW=s32'00000000000000000000000100000000
+        8   $paramod\glue_loc\OW=s32'00000000000000000000000100000000
+        6   $paramod\glue_rly\W=s32'00000000000000000000000100000010
+       14   $paramod\glue_rly\W=s32'00000000000000000000001100110110
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      111 npu_chip
+        7 $paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2
+        3 $paramod\glue_colr\OW=s32'00000000000000000000000100000000
+        1 $paramod\glue_loc\OW=s32'00000000000000000000000100000000
+
+        +----------Count including submodules.
+        | 
+     1098 wires
+   158943 wire bits
+      795 public wires
+   123673 public wire bits
+      319 ports
+    56677 port bits
+        - memories
+        - memory bits
+       55 processes
+      111 cells
+       19   $and
+       33   $eq
+        1   $logic_not
+       19   $mux
+        2   $ne
+       28   $or
+        1   $sub
+        8   npu_array
+       44 submodules
+        8   $paramod$7b2a7a734e7eea6a89cdd5ccec9b98ada004e121\glue_s2
+        8   $paramod\glue_colr\OW=s32'00000000000000000000000100000000
+        8   $paramod\glue_loc\OW=s32'00000000000000000000000100000000
+        6   $paramod\glue_rly\W=s32'00000000000000000000000100000010
+       14   $paramod\glue_rly\W=s32'00000000000000000000001100110110
+
+End of script. Logfile hash: 68b060f51e, time: 0.05s, user: 0.02s, system: 0.01s, MEM: 25.00 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+Time spent: 60% 2x read_verilog (0 sec), 28% 2x read_liberty (0 sec), ...

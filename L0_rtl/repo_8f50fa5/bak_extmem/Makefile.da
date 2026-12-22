@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/decode_attn.v
+COCOTB_TOPLEVEL = decode_attn
+TOPLEVEL = decode_attn
+COCOTB_TEST_MODULES = test_da
+MODULE = test_da
+COMPILE_ARGS += -Pdecode_attn.DL=$(DA_DL) -Pdecode_attn.HG=$(DA_HG)
+SIM_BUILD = sim_build_da
+include $(shell cocotb-config --makefiles)/Makefile.sim

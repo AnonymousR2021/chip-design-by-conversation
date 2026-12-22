@@ -1,0 +1,22 @@
+== gdschk  Sun Dec 20 11:38:01 PM EST 2026  <node>
+load 121 s  cells 157
+top npu_chip
+sram cells ['sram_128x512_m8', 'sram_16x1024_m16', 'sram_256x1024_m256', 'sram_256x256_m256', 'sram_384x1024_m384', 'sram_4x1024_m4', 'sram_5x1024_m5']
+CELL gemm_top5 bbox_um 771.48 x 771.48 own_shapes 14240487 children 110
+CELL npu_tile bbox_um 911.52 x 911.52 own_shapes 1032309 children 78
+CELL npu_array bbox_um 15262.56 x 961.74 own_shapes 1100237 children 77
+CELL npu_chip bbox_um 15577.92 x 8035.2 own_shapes 2912563 children 87
+CELL sram_128x512_m8 bbox_um -2.0 x -2.0 own_shapes 0 children 0
+CELL sram_16x1024_m16 bbox_um -2.0 x -2.0 own_shapes 0 children 0
+CELL sram_256x1024_m256 bbox_um -2.0 x -2.0 own_shapes 0 children 0
+CELL sram_256x256_m256 bbox_um -2.0 x -2.0 own_shapes 0 children 0
+CELL sram_384x1024_m384 bbox_um -2.0 x -2.0 own_shapes 0 children 0
+CELL sram_4x1024_m4 bbox_um -2.0 x -2.0 own_shapes 0 children 0
+CELL sram_5x1024_m5 bbox_um -2.0 x -2.0 own_shapes 0 children 0
+REC gemm_top5 shapes incl. children: 50000000+ 147 s
+REC npu_tile shapes incl. children: 50000000+ 172 s
+REC sram_128x512_m8 shapes incl. children: 0 172 s
+REC sram_16x1024_m16 shapes incl. children: 0 172 s
+gemm_top5 child kinds 110 ['AND2x2_ASAP7_75t_R', 'AND2x4_ASAP7_75t_R', 'AND2x6_ASAP7_75t_R', 'AND3x1_ASAP7_75t_R', 'AND3x2_ASAP7_75t_R', 'AND3x4_ASAP7_75t_R', 'AND4x2_ASAP7_75t_R', 'AND5x1_ASAP7_75t_R', 'AND5x2_ASAP7_75t_R', 'AO21x1_ASAP7_75t_R', 'AO21x2_ASAP7_75t_R', 'AO221x2_ASAP7_75t_R', 'AO22x1_ASAP7_75t_R', 'AO22x2_ASAP7_75t_R', 'AO31x2_ASAP7_75t_R', 'AOI211x1_ASAP7_75t_R', 'AOI21x1_ASAP7_75t_R', 'AOI221x1_ASAP7_75t_R', 'AOI22x1_ASAP7_75t_R', 'BUFx10_ASAP7_75t_R', 'BUFx12_ASAP7_75t_R', 'BUFx12f_ASAP7_75t_R', 'BUFx16f_ASAP7_75t_R', 'BUFx24_ASAP7_75t_R', 'BUFx2_ASAP7_75t_R', 'BUFx3_ASAP7_75t_R', 'BUFx4_ASAP7_75t_R', 'BUFx4f_ASAP7_75t_R', 'BUFx5_ASAP7_75t_R', 'BUFx6f_ASAP7_75t_R']
+done 173 s
+== end Sun Dec 20 11:41:13 PM EST 2026

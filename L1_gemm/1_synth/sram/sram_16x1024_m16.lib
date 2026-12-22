@@ -1,0 +1,73 @@
+library (sram_16x1024_m16) {
+  technology (cmos); delay_model : table_lookup; revision : 1.0;
+  time_unit : "1ps"; voltage_unit : "1V"; current_unit : "1mA"; pulling_resistance_unit : "1kohm";
+  leakage_power_unit : "1pW"; capacitive_load_unit (1, ff);
+  nom_process : 1; nom_temperature : 25; nom_voltage : 0.7;
+  operating_conditions (tt) { process : 1; temperature : 25; voltage : 0.7; }
+  default_operating_conditions : tt;
+  input_threshold_pct_rise : 50; input_threshold_pct_fall : 50; output_threshold_pct_rise : 50; output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 10; slew_lower_threshold_pct_fall : 10; slew_upper_threshold_pct_rise : 90; slew_upper_threshold_pct_fall : 90;
+  slew_derate_from_library : 1; default_max_transition : 320; default_fanout_load : 1; default_inout_pin_cap : 1; default_input_pin_cap : 1; default_output_pin_cap : 0;
+  default_cell_leakage_power : 0; default_leakage_power_density : 0;
+  type (b1) { base_type : array; data_type : bit; bit_width : 1; bit_from : 0; bit_to : 0; downto : true; }
+  type (b16) { base_type : array; data_type : bit; bit_width : 16; bit_from : 15; bit_to : 0; downto : true; }
+  cell (sram_16x1024_m16) {
+    area : 667.56;
+    interface_timing : true;
+    cell_leakage_power : 411600;
+    pin (clk) { direction : input; capacitance : 2.0; clock : true;
+      internal_power () { when : "re * !we"; rise_power (scalar) { values ("149.15"); } fall_power (scalar) { values ("0"); } }
+      internal_power () { when : "!re * we"; rise_power (scalar) { values ("178.98"); } fall_power (scalar) { values ("0"); } }
+      internal_power () { when : "re * we"; rise_power (scalar) { values ("328.13"); } fall_power (scalar) { values ("0"); } }
+      internal_power () { when : "!re * !we"; rise_power (scalar) { values ("7.46"); } fall_power (scalar) { values ("0"); } }
+    }
+    pin (re) { direction : input;
+      capacitance : 1.0;
+      timing () { related_pin : "clk"; timing_type : setup_rising;
+        rise_constraint (scalar) { values ("60"); } fall_constraint (scalar) { values ("60"); } }
+      timing () { related_pin : "clk"; timing_type : hold_rising;
+        rise_constraint (scalar) { values ("10"); } fall_constraint (scalar) { values ("10"); } }
+    }
+    bus (ra) { bus_type : b16; direction : input;
+      capacitance : 1.0;
+      timing () { related_pin : "clk"; timing_type : setup_rising;
+        rise_constraint (scalar) { values ("60"); } fall_constraint (scalar) { values ("60"); } }
+      timing () { related_pin : "clk"; timing_type : hold_rising;
+        rise_constraint (scalar) { values ("10"); } fall_constraint (scalar) { values ("10"); } }
+    }
+    bus (rd) { bus_type : b16; direction : output;
+      max_capacitance : 60;
+      timing () { related_pin : "clk"; timing_type : rising_edge; timing_sense : non_unate;
+        cell_rise (scalar) { values ("227.9"); } cell_fall (scalar) { values ("227.9"); }
+        rise_transition (scalar) { values ("30"); } fall_transition (scalar) { values ("30"); } }
+    }
+    pin (we) { direction : input;
+      capacitance : 1.0;
+      timing () { related_pin : "clk"; timing_type : setup_rising;
+        rise_constraint (scalar) { values ("60"); } fall_constraint (scalar) { values ("60"); } }
+      timing () { related_pin : "clk"; timing_type : hold_rising;
+        rise_constraint (scalar) { values ("10"); } fall_constraint (scalar) { values ("10"); } }
+    }
+    bus (wa) { bus_type : b16; direction : input;
+      capacitance : 1.0;
+      timing () { related_pin : "clk"; timing_type : setup_rising;
+        rise_constraint (scalar) { values ("60"); } fall_constraint (scalar) { values ("60"); } }
+      timing () { related_pin : "clk"; timing_type : hold_rising;
+        rise_constraint (scalar) { values ("10"); } fall_constraint (scalar) { values ("10"); } }
+    }
+    bus (wd) { bus_type : b16; direction : input;
+      capacitance : 1.0;
+      timing () { related_pin : "clk"; timing_type : setup_rising;
+        rise_constraint (scalar) { values ("60"); } fall_constraint (scalar) { values ("60"); } }
+      timing () { related_pin : "clk"; timing_type : hold_rising;
+        rise_constraint (scalar) { values ("10"); } fall_constraint (scalar) { values ("10"); } }
+    }
+    bus (wm) { bus_type : b1; direction : input;
+      capacitance : 1.0;
+      timing () { related_pin : "clk"; timing_type : setup_rising;
+        rise_constraint (scalar) { values ("60"); } fall_constraint (scalar) { values ("60"); } }
+      timing () { related_pin : "clk"; timing_type : hold_rising;
+        rise_constraint (scalar) { values ("10"); } fall_constraint (scalar) { values ("10"); } }
+    }
+  }
+}

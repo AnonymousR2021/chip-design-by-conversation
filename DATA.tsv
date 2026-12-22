@@ -1,0 +1,14 @@
+md5	bytes	file
+40b54a57782d9e2f47c3a3ed0578c6a1	573625959	$NPU/frozen/chip_v1p1/chip_v1p1.gds.gz
+5e507bf8fa7b59fa922b6a8c89fd65b6	2412280	$NPU/frozen/chip_v1p1/chip_v1p1.v.gz
+c16dd2360bae69648036391fda791935	182538041	$NPU/frozen/chip_v1p1/chip_v1p1.spef.gz
+f6ad79789ddf1ca073bc75dabf45ec3d	550276	$NPU/frozen/chip_v1p1/chip_v1p1.sdc
+aad17d3150c9ee14106c69fcb45b8883	371753213	$NPU/frozen/clu_v1/clu_v1.gds.gz
+2bc17ee9cfe38741f33da4186eab9f4a	2157721582	$SCR/tilev13/orfs/results/asap7/npu_tile/base/6_final.gds
+e79616ddd687a0d8b137fb2c1c3afbd0	1970874664	$SCR/eco25/orfs/results/asap7/gemm16x16x8/base/6_final.gds
+cf20e629fc64ababbbb4dbd4a6f030bd	2771028269	$SCR/eco25/orfs/results/asap7/gemm16x16x8/base/6_final.odb
+d90a5bea95285e05b5ea4bc316aacc36	2398920104	$SCR/eco25/orfs/results/asap7/gemm16x16x8/base/6_final.spef
+6f273abec5a1aa2f4509b1b06a254461	185397862	$SCR/eco25/orfs/results/asap7/gemm16x16x8/base/6_final_lec.v
+93a5ea6d811e5fc3b73a469ca21b74b6	166990968	$SCR/eco25/orfs/results/asap7/gemm16x16x8/base/1_synth_lec.v
+9a4935ebcafea2d691449f65ffcb3b51	184699380	$NPU/chip3/syn/net_F2-n/netlist.v
+01ad70dcb0eeac4979ba1fef075fc9cc	184743803	$SCR/gds_F2-n_r22/netlist.v

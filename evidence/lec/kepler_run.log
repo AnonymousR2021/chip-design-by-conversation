@@ -1,0 +1,83 @@
+[2026-12-21 01:01:43.750] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2121] KEPLER FORMAL: Run.
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2145] Input format: VERILOG
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:837] Netlist 1: /gds/orfs/results/asap7/gemm16x16x8/base/1_synth_lec.v
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:837] Netlist 2: /lec/6_final_lec_mg.v
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2312] Solver: KISSAT
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2313] Verification: lec
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2328] Compact mode: disabled
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2329] Skipped PO reports: disabled
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.gz
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_SS_nldm_220122.lib.gz
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_SS_nldm_211120.lib.gz
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /gds/sram/sram_128x512_m8.lib
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /gds/sram/sram_16x1024_m16.lib
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /gds/sram/sram_256x1024_m256.lib
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /gds/sram/sram_256x256_m256.lib
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /gds/sram/sram_384x1024_m384.lib
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /gds/sram/sram_4x1024_m4.lib
+[2026-12-21 01:01:43.751] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2331] Library: /gds/sram/sram_5x1024_m5.lib
+[2026-12-21 01:01:43.755] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2562] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.gz
+[2026-12-21 01:01:44.243] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2562] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_SS_nldm_220122.lib.gz
+[2026-12-21 01:01:44.248] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2562] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_SS_nldm_211120.lib.gz
+[2026-12-21 01:01:44.584] [kepler_formal_main_logger] [info] [KeplerFormal.cpp:2562] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx1_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx2_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx2p67DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx3_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx4DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx4_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx5_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx5p33DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx6p67DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [warning] In SNLLibertyConstructor, cell ICGx8DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:01:44,634 [naja] [info] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz
+2026-12-21 01:01:44,651 [naja] [info] Loading library file: /gds/sram/sram_128x512_m8.lib
+2026-12-21 01:01:44,658 [naja] [warning] In SNLLibertyConstructor, cell sram_128x512_m8 defines a `function` for 0 of 128 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:01:44,659 [naja] [info] Loading library file: /gds/sram/sram_16x1024_m16.lib
+2026-12-21 01:01:44,663 [naja] [warning] In SNLLibertyConstructor, cell sram_16x1024_m16 defines a `function` for 0 of 16 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:01:44,663 [naja] [info] Loading library file: /gds/sram/sram_256x1024_m256.lib
+2026-12-21 01:01:44,668 [naja] [warning] In SNLLibertyConstructor, cell sram_256x1024_m256 defines a `function` for 0 of 256 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:01:44,668 [naja] [info] Loading library file: /gds/sram/sram_256x256_m256.lib
+2026-12-21 01:01:44,670 [naja] [warning] In SNLLibertyConstructor, cell sram_256x256_m256 defines a `function` for 0 of 256 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:01:44,671 [naja] [info] Loading library file: /gds/sram/sram_384x1024_m384.lib
+2026-12-21 01:01:44,719 [naja] [warning] In SNLLibertyConstructor, cell sram_384x1024_m384 defines a `function` for 0 of 384 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:01:44,720 [naja] [info] Loading library file: /gds/sram/sram_4x1024_m4.lib
+2026-12-21 01:01:44,723 [naja] [warning] In SNLLibertyConstructor, cell sram_4x1024_m4 defines a `function` for 0 of 4 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:01:44,723 [naja] [info] Loading library file: /gds/sram/sram_5x1024_m5.lib
+2026-12-21 01:01:44,735 [naja] [warning] In SNLLibertyConstructor, cell sram_5x1024_m5 defines a `function` for 0 of 5 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:01:44,736 [naja] [info] Parsing verilog file(s) for design 1
+2026-12-21 01:02:00,333 [naja] [info] Found top design: gemm_top5
+2026-12-21 01:02:00,333 [naja] [info] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.gz
+2026-12-21 01:02:00,463 [naja] [info] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_INVBUF_RVT_SS_nldm_220122.lib.gz
+2026-12-21 01:02:00,465 [naja] [info] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_OA_RVT_SS_nldm_211120.lib.gz
+2026-12-21 01:02:00,583 [naja] [info] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx1_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx2_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx2p67DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx3_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx4DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx4_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx5_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx5p33DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx6p67DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [warning] In SNLLibertyConstructor, cell ICGx8DC_ASAP7_75t_R from /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SEQ_RVT_SS_nldm_220123.lib uses unsupported Liberty statetable/state_function behavioral modeling; leaving its truth table uninitialized while preserving independently supported timing/modeling.
+2026-12-21 01:02:00,590 [naja] [info] Loading library file: /OpenROAD-flow-scripts/flow/platforms/asap7/lib/NLDM/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz
+2026-12-21 01:02:00,606 [naja] [info] Loading library file: /gds/sram/sram_128x512_m8.lib
+2026-12-21 01:02:00,606 [naja] [warning] In SNLLibertyConstructor, cell sram_128x512_m8 defines a `function` for 0 of 128 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:02:00,607 [naja] [info] Loading library file: /gds/sram/sram_16x1024_m16.lib
+2026-12-21 01:02:00,607 [naja] [warning] In SNLLibertyConstructor, cell sram_16x1024_m16 defines a `function` for 0 of 16 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:02:00,608 [naja] [info] Loading library file: /gds/sram/sram_256x1024_m256.lib
+2026-12-21 01:02:00,609 [naja] [warning] In SNLLibertyConstructor, cell sram_256x1024_m256 defines a `function` for 0 of 256 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:02:00,609 [naja] [info] Loading library file: /gds/sram/sram_256x256_m256.lib
+2026-12-21 01:02:00,610 [naja] [warning] In SNLLibertyConstructor, cell sram_256x256_m256 defines a `function` for 0 of 256 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:02:00,611 [naja] [info] Loading library file: /gds/sram/sram_384x1024_m384.lib
+2026-12-21 01:02:00,612 [naja] [warning] In SNLLibertyConstructor, cell sram_384x1024_m384 defines a `function` for 0 of 384 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:02:00,612 [naja] [info] Loading library file: /gds/sram/sram_4x1024_m4.lib
+2026-12-21 01:02:00,613 [naja] [warning] In SNLLibertyConstructor, cell sram_4x1024_m4 defines a `function` for 0 of 4 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:02:00,613 [naja] [info] Loading library file: /gds/sram/sram_5x1024_m5.lib
+2026-12-21 01:02:00,614 [naja] [warning] In SNLLibertyConstructor, cell sram_5x1024_m5 defines a `function` for 0 of 5 non-input terms; leaving all truth tables uninitialized.
+2026-12-21 01:02:00,614 [naja] [info] Parsing verilog file(s) for design 2
+2026-12-21 01:02:17,729 [naja] [info] Found top design: gemm_top5
+2026-12-21 01:02:37,987 [naja] [info] No difference was found.

@@ -1,0 +1,12 @@
+/OpenROAD-flow-scripts/flow/scripts/cts.tcl:6:source_step_tcl PRE CTS
+/OpenROAD-flow-scripts/flow/scripts/cts.tcl:87:source_step_tcl POST CTS
+/OpenROAD-flow-scripts/flow/scripts/load.tcl:51:    log_cmd source $::env(PLATFORM_DIR)/setRC.tcl
+---
+/OpenROAD-flow-scripts/flow/scripts/variables.json
+/OpenROAD-flow-scripts/flow/scripts/variables.yaml
+---
+/OpenROAD-flow-scripts/flow/scripts/floorplan.tcl:102:# Configure global routing: FASTROUTE_TCL script or
+/OpenROAD-flow-scripts/flow/scripts/floorplan.tcl:104:if { [env_var_exists_and_non_empty FASTROUTE_TCL] } {
+/OpenROAD-flow-scripts/flow/scripts/floorplan.tcl:105:  log_cmd source $::env(FASTROUTE_TCL)
+/OpenROAD-flow-scripts/flow/scripts/variables.json:349:  "FASTROUTE_TCL": {
+/OpenROAD-flow-scripts/flow/scripts/variables.yaml:1397:FASTROUTE_TCL:

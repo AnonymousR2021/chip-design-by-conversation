@@ -1,0 +1,85 @@
+# hierarchical tile: npu_tile (v5 RTL) = final hard block gemm_top5 (abstract: LEF + SS / FF .lib, as a fixed macro) + chain registers / local copies / decode / credits (about 4966 bits).
+#   Industry practice: the final hard block is reused as is; the level above only implements the logic outside it. The hard block sits at the center of the tile with channels (MX / MY um) around it for registers and buffers.
+#   Clock: the hard-block .lib has min / max_clock_tree_path (internal clock tree 1.2 ~ 1.6 ns); the tile clock tree is balanced against it, so the chain registers' clocks are also about 1.4 ns late.
+#     Round-24 port checks: with a chain-register clock latency of about 1400 ps, hard-block inputs / outputs have margin at both 700 and 800 MHz.
+#   Power: the hard block (round 25) has its power pins on M7 (vertical), and M1 ~ M7 are obstructions in the abstract -> the tile crosses the hard block with M8 horizontal stripes and a macro grid drops vias at the M7 / M8 crossings;
+#     the channels follow the platform (M1 / M2 along rows, M5 / M6 stripes) + M7 / M8. Tile power pins are on M8 (for the whole chip).
+#   Constraints: period PER (default 1429 = 700 MHz); I/O referenced to vclk, vclk latency = TLAT (default 1400 = chain-register clock latency);
+#     adjacent tiles split the budget: external setup EXTMAX (default PER / 2), external hold EXTMIN (default 0) -> >= 0 on each side means >= 0 between tiles.
+#   Multi-corner: optimize / repair at SS (wc) + FF (bc), hold repair margin HM ps (default 20). Finally our own signoff STA: setup at SS, hold at FF, plus margin at 800 MHz.
+#   Gates: 0 Yosys recognizes the hard block / libraries are SS + FF  1 about 4966 flip-flops after synthesis  2 power grid connected after floorplan (incl. hard block)  3 pins aligned in pairs  4 DRC / antenna / STA
+#   h2 (h1 after CTS chain-register clock 5.7 ns, should be about 1.4 ~ 1.7 ns): root cause = clock nets must cross / go around the hard block (no buffers over it), estimated and routed with the default clock-wire RC
+#     (about M3, 21 ohm/um), so an 800 um unbuffered segment is about 1 ns; the first stages of the clock tree are 0.9 ~ 1.1 ns each.
+#     Industry practice: clock trunks crossing macros use top-level thick metal. Here: clock-wire RC estimated on layer CLKL (default M8, 8.4 ohm/um, about 1/3.5), and global routing puts clocks only on CLKL and above.
+#     Gate 4 (after CTS): clock skew including the hard block's internal latency <= CKSKEW (default 600 ps), latest chain register <= 3000 ps; otherwise stop, no routing.
+#   h3 (h2 clock skew 1.7 ns): diagnosis = placement scattered the chain registers all around the hard block (hundreds in each of the top and bottom channels), so the clock tree wraps around and the chains detour.
+#     Change: before global placement (PRE_GLOBAL_PLACE_TCL = chainplace.tcl), u_dq / uq and u_dm / u_um are fixed in the left/right channels (by direction), crossing the hard block once per cycle.
+#     Gate 3b: bits placed on the dn / up chains.
+#   h4 (h3 after fixing chain registers in the left/right channels skew still 1.6 ns): inferred that the clock-tree root is set at the center of all sinks = the center of the hard block, gets moved to one side, left/right asymmetric.
+#     Change: before CTS (PRE_CTS_TCL, clktrunk.tcl) a symmetric trunk is built by hand: clk -> [TDLY delay stages] -> root (center of the top channel) -> left / right trunks (top channel corners)
+#     -> clk_L / clk_R each serve half of the registers, CTS builds the subtrees. Gate 4 also prints clock arrival for a few registers each on the left / right / top / bottom and for the hard-block clk.
+#   h5 (h4 left/right now symmetric: left / right channel 1350 ~ 1384 ps; but top channel 2292 ps): trunk split into four groups (one clock net each for the left / right / top / bottom channel).
+#   h6 (h5 after routing: register clocks overall about 0.7 ~ 0.8 ns later than after CTS, the hard block did not follow -> tile internal 379 MHz): 76% of the clock wiring is already on M8 / M9,
+#     so it is not a layer problem. Inferred: to match the hard block's internal latency, CTS chained about 29 delay buffers on the register side + about 10 trunk stages, each needing vias from M1 to M9;
+#     this part (vias + pins) is missing from the estimate, each stage gains about 20 ps after routing, and the longer the chain the larger the error. Change: CTSA="... -no_insertion_delay" so CTS no longer
+#     chains delay automatically; a few large hand-placed TDLY delay stages do the balancing, and TDLY is adjusted after routing from measurements.
+#   h6 (h5 after routing: chain registers 2.15 ns later than the hard-block clk pin, window about 1.4 ~ 1.9 ns; the excess is mainly in two long clock segments, because the tile clk is at the center of the top edge
+#     and the hard-block clk pin is on the bottom edge at x = 122): the tile clk pin moved to the bottom edge, facing the hard-block clk pin (CLKPOS=macro); the trunk root sits next to it.
+#     Gate 4 changed to per-path: after CTS (estimated parasitics) internal SS setup / FF hold and cross-tile pairs all >= GATE (default -300 ps).
+#   h7: tile RTL v6 (dn_in only into u_dq; local decode / copies from dq). When gate 4 fails, prints start / end / slack of the worst path of each group.
+#   v7: RTL v7 (u_dq duplicated as u_dql; upstream select registered once first); signal-wire RC also estimated as M8 (SIGRC=1); DERATE=x controls how much delay CTS adds to match the hard block.
+#   v9e: top / bottom channels widened (MY, 70 um this round): v9d cut across the middle of the tile, each 30 um channel had ~1400 horizontal wires, while only ~500 top-level (M6 / M8) horizontal tracks
+#     were usable and the rest were pushed to M2 / M4 -> slow crossing chains + poor transitions; the congested global-route cells are all at y ~ 819 / 4 ~ 35 um. plan.tcl spreads the top / bottom channel lanes over the channel height.
+#   v9d: global routing assigns layers by resistance (GRRA, default -resistance_aware -res_aware_nets_percentage 100; smoke16: before repair internal -1031 -> -114, no overflow);
+#     repeater spacing PLNS 200 -> 150 um (v9c after routing had 1740 transition violations on planned chains, ~60% of these wires on M2 ~ M5;
+#     with M2 / M3 resistance ~32 ohm/um, BUFx12f driving 200 um is about 350 ps, over the limit; 150 um is about 205 ps).
+#   v9c: repair keeps a setup margin SETUP_SLACK_MARGIN = SSM (default 100 ps): v9b after CTS internal +0.2 / into+out of the hard block +2, repair stopped at 0;
+#     a 5 ~ 10% shift of the post-route register clock (~1.7 ns SS) makes one side into / out of the hard block negative. One-sided I/O setup is all positive (dn_in +41 smallest), so no false violations are chased.
+#     After CTS the transition gate passes with SLEWGATE=20 (the 11 in v9b appear after CTS and are repaired by repair_design after global routing; signoff still requires 0).
+#   v9b: legalize before planning (v9 planned only 1767 / prototype 4596); the whole clock trunk is built by hand in the bottom channel (clktrunk.tcl), CTS builds leaves only (-clk_nets);
+#     registers driving the hard block's top-edge pins are moved to the top-left / top-right corners (chainplace), so the top channel no longer has a clock branch; register clocks are aligned to the hard-block window by the shared delay TDLY, MDN default 0;
+#     the global-routing step also uses calibrated RC (via the PRE hook found).
+#   v9: (A) long connections crossing / going around the hard block get repeaters planned along the channels before buffering (plan.tcl, PRE_RESIZE_TCL; BUFx12f / 200 um, wires between repeaters dont_touch);
+#     (B) sel_ro / sel_ow fixed in the right channel; (C) MDN stages of BUFx2 chained on the hard-block clk branch (mdly.tcl) so the register clocks fall within the hard-block port window.
+#     Gate 4 prints setup / hold into / out of the hard block and the suggested MDN; ckdiag measures the hard-block clk pin from paths starting at u (the old method counted one extra period).
+#   v8: parasitic estimation calibrated against the measured post-route SPEF of tilev7f (rccal.tcl; the platform's M8 / M9 capacitance is only half of measured -> clock ~1 ns late, 3053 transition violations);
+#     buffering / CTS keep a transition / capacitance margin of SLM %; gate 4 adds transition / capacitance and shows pair hold; signoff adds transition / capacitance.
+#   v7b: tile I/O hold set as false_path (in v7 false I/O hold violations blew the hold-repair buffer limit); signoff STA reads constraint_sta.sdc without it to compute pairs.
+#   With DRY=2, SKIP_CTS_REPAIR_TIMING=1 is set: the dry test only looks at raw post-CTS clocks / paths without timing repair (repair happens in the full job).
+# v10 (d24 / smoke25): all violations are geometric -- the distance to cover in one cycle > what lower metals can cover in one cycle. The RTL already has two stages per chain, but the middle stage was placed in the opposite channel.
+#   CP10=1 (default): chainplace uses cp10.tcl instead: u_dq / u_dql next to dn_in, u_um next to up_out; u_dm / uq / u_dl / sel at the midpoint of the two path segments
+#     (measured around the channel ring); u_dl driving >= 2 sides of the hard block is duplicated per side (474). smoke25: farthest segments u_dm 802 / uq 1018 / u_dl 1053 (552 to the hard-block input) um.
+#   TDLY 18 -> 12: register clock ~200 ps earlier. d24: wires into the hard block have only ~500 ps, wires out of it ~1290 ps; after the shift both sides have ~ +150 um margin.
+#   Clock trunk with 4 branches (clktrunk10.tcl): in tilev10 DRY=2 the left branch carried 5737 registers, skew 1178 ps. smoke26 (padding 0) measured branch medians SS:
+#     L 1374 / R 1221 / B 933 / T 1559 ps (FF 822 / 743 / 542 / 953); padding to T at ~36 ps (SS) per BUFx4 stage: CKPADL 5 / R 9 / B 17 / T 0.
+#     After padding the register clock is ~1.56 ns, ~160 ps earlier than v9d (~1.72), consistent with the intent of TDLY 12. cp10 also fixes the INV / BUF after the chain flip-flops next to them.
+#   tilev10b DRY=2 (padding 17 / 5 / 9 / 0, TDLY 12): gate 4 passed, transition 0, internal setup +5, internal hold FF -74, dn pairing +459 / -7.6, up pairing -79 / +189.
+#     smoke26 two-run comparison: per BUFx4 stage SS ~34 / FF ~17 ps (ratio differs from trunk / leaves); with SS aligned, B is still ~86 early under FF (vs L) -> CKPADB 20, CKPADR 12;
+#     gate 4 suggests the register clock another ~112 ps earlier (into-hard-block setup +31 tightest, out of hard block +255) -> TDLY 9.
+#   v10d (tilev10c signoff + d27): real internal violations ~100 (uq -> u_um 73 at -193); of 760 transition violations 502 are driven by BUFx3; u_dm -> dn_out /
+#     up_in -> uq were not planned (planning only recognized cell pins). Changes: (1) repair does not use BUFx2 / BUFx3 (DUSE)  (2) plan.tcl also treats ports as endpoints
+#     (2b) smoke28b / c: global placement had already inserted 21159 buffers, cutting long wires into short pieces, so planning only covered the middle -> plan.tcl runs remove_buffers before planning;
+#         repair does not use HB* either (port buffers had all chosen HB3xp67). 5669 connections planned (ports 1292 / 555), no x2 / x3 / HB among the new buffers.
+#     (3) after routing the T branch is ~130 ps later than L / B (SS): T cannot be padded negatively, so the other three branches get more padding (B 24 / L 9 / R 19), offset by the common delay TDLY 9 -> 5.
+#   The budget on both sides across tiles is split by wire (DNO / UPI, see SDC); PLNEXP 2500 -> 1500 (the number of planned repeater connections varies; the gate only guards against "planning without legalization").
+#   v11: RTL REP = 2 (simulated in tbv8: one more stage on each of the three chains, 9337 flip-flops); pin bands (dn: lower 27% of the left/right edges, up: upper 15% in reverse order);
+#     channels left/right 70 / bottom 90 / top 50 (MY written as "bottom/top"); cp10 three-segment placement + sel duplicated along the buffers; plan.tcl also spreads the left/right lanes by width; hard-block input bias 300.
+#     Basis: pinplan.py (matches the tilev10f logs): farthest per segment downstream 831 -> 416, local 1080 -> 626, upstream 1062 -> 662 um; no channel density above v10f.
+#     tilev10f signoff (REP 1, uniform pins, 50 x 70): internal -240, up pairing -32, transitions 1042 / 793, DRC 0.
+#   v11c (tilev11 signoff + gsta11 classification: only 4 setup violations, 18 hold, of 204 transition violations 151 are planned repeaters):
+#     (1) cp10 3c: unplaced u_dlm bits (feeding sel / decode) go to the midpoint of u_dql and sel (u_dlm -> sel_ro -96)  (2) bias on hard-block outputs when placing uq at the midpoint
+#     CP10MBO=200 (hard block -> uq -58)  (3) hold margin HM 20 -> 60 (u_um -> u_um2 -17: repaired to +21 after CTS, dropped by 38 after routing)
+#     (4) repeater spacing PLNS 150 -> 100 um (transition violations)  (5) clock padding defaults changed to tilev11b's TDLY 0 / B27 L7 R30 T2 (smoke: ~16 ps per stage).
+#   v11d (tilev11b signoff: timing all positive, transitions 195 / 134; tilev11c: transitions 22 / 17, but setup +1.2 / hold -2.8):
+#     based on 11b + what proved effective in 11c: repeater spacing 100 (the 151 transition violations on pln are gone) + 3c places only the u_dlm bits feeding sel;
+#     hold margin back to 20 (at 60 too many hold buffers were inserted, eating setup, with 2 still unfixed); hard-block output bias default 0 (11e = the same package + CP10MBO=200, to see its effect alone);
+#     SLM (SLEW_MARGIN / CAP_MARGIN) 20 -> 40: 20 had been on since the h series; the 22 transition violations left in tilev11c (long-wire buffers inserted by ORFS itself /
+#     INVx1 of u_dql / hard-block outputs) were what remained after repair with a 20% margin.
+#   v11g (no longer relying on post-route ECO: for every class of path prone to drift, the margin must exceed the measured post-route drift):
+#     tilev11e: setup +97 / FF hold -23 / SS hold -89 (missed by signoff); after ECO (tilev11f, full reroute) hold was fixed, but setup went +97 -> -9.4
+#     (hard block ow_we -> uq[278], long wire, drifted about 106 ps in one reroute), and 5 / 3 transition violations reappeared = whack-a-mole.
+#     (1) hard-block output bias 200 -> 400 (about 100 ps more for hard block -> uq)  (2) minimum distance 100 um between adjacent stages of the local chain (169 / 176 SS hold paths were adjacent)
+#     (3) SLM 40 -> 50  (4) signoff also checks SS-corner internal hold and SS-corner pairing hold (previously hold was checked only at FF).
+#   Usage: DRY=1 sbatch step_tile_h.sh   (dry test: up to floorplan + power check, about 15 minutes)
+#         DRY=2 sbatch step_tile_h.sh   (dry test: up to the clock tree + clock checks, about 30 minutes)
+#         sbatch step_tile_h.sh         (everything)        optional ABS=<abstract dir> PER= TLAT= EXTMAX= EXTMIN= MX= MY= HM= OUT=

@@ -1,0 +1,188 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+
+-- Executing script file `/gds/chk.ys' --
+
+1. Executing Liberty frontend: /gds/macro/gemm_top5_ss.lib
+Imported 1 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /gds/npu_tile.v
+Parsing Verilog input from `/gds/npu_tile.v' to AST representation.
+Generating RTLIL representation for module `\pipe_reg'.
+Generating RTLIL representation for module `\npu_tile'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \npu_tile
+Used module:     \pipe_reg
+Parameter \W = 535
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\pipe_reg'.
+Parameter \W = 535
+Generating RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000001000010111'.
+Parameter \W = 535
+Found cached RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000001000010111'.
+Parameter \W = 1292
+
+3.3. Executing AST frontend in derive mode using pre-parsed AST for module `\pipe_reg'.
+Parameter \W = 1292
+Generating RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000010100001100'.
+Parameter \W = 1292
+Found cached RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000010100001100'.
+Parameter \W = 1277
+
+3.4. Executing AST frontend in derive mode using pre-parsed AST for module `\pipe_reg'.
+Parameter \W = 1277
+Generating RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000010011111101'.
+Parameter \W = 1250
+
+3.5. Executing AST frontend in derive mode using pre-parsed AST for module `\pipe_reg'.
+Parameter \W = 1250
+Generating RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000010011100010'.
+Parameter \W = 1277
+Found cached RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000010011111101'.
+Parameter \W = 1292
+Found cached RTLIL representation for module `$paramod\pipe_reg\W=s32'00000000000000000000010100001100'.
+
+3.6. Analyzing design hierarchy..
+Top module:  \npu_tile
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000001000010111
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000010100001100
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000010011111101
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000010011100010
+
+3.7. Analyzing design hierarchy..
+Top module:  \npu_tile
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000001000010111
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000010100001100
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000010011111101
+Used module:     $paramod\pipe_reg\W=s32'00000000000000000000010011100010
+Removing unused module `\pipe_reg'.
+Removed 1 unused modules.
+
+4. Printing statistics.
+
+=== $paramod\pipe_reg\W=s32'00000000000000000000010011111101 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+     3832 wire bits
+        3 public wires
+     2555 public wire bits
+        3 ports
+     2555 port bits
+        1 processes
+
+=== $paramod\pipe_reg\W=s32'00000000000000000000010100001100 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+     3877 wire bits
+        3 public wires
+     2585 public wire bits
+        3 ports
+     2585 port bits
+        1 processes
+
+=== $paramod\pipe_reg\W=s32'00000000000000000000001000010111 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+     1606 wire bits
+        3 public wires
+     1071 public wire bits
+        3 ports
+     1071 port bits
+        1 processes
+
+=== npu_tile ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      179 wires
+    20036 wire bits
+      127 public wires
+    18873 public wire bits
+        9 ports
+     3697 port bits
+        4 processes
+       36 cells
+        1   $add
+        2   $and
+       12   $eq
+       11   $logic_and
+        1   $logic_not
+        1   $logic_or
+        2   $mux
+        1   $ne
+        1   $not
+        2   $or
+        1   $sub
+        1   gemm_top5
+        8 submodules
+        2   $paramod\pipe_reg\W=s32'00000000000000000000001000010111
+        1   $paramod\pipe_reg\W=s32'00000000000000000000010011100010
+        2   $paramod\pipe_reg\W=s32'00000000000000000000010011111101
+        3   $paramod\pipe_reg\W=s32'00000000000000000000010100001100
+
+=== $paramod\pipe_reg\W=s32'00000000000000000000010011100010 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+     3751 wire bits
+        3 public wires
+     2501 public wire bits
+        3 ports
+     2501 port bits
+        1 processes
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+       36 npu_tile
+
+        +----------Count including submodules.
+        | 
+      211 wires
+    46294 wire bits
+      151 public wires
+    36381 public wire bits
+       33 ports
+    21205 port bits
+        - memories
+        - memory bits
+       12 processes
+       36 cells
+        1   $add
+        2   $and
+       12   $eq
+       11   $logic_and
+        1   $logic_not
+        1   $logic_or
+        2   $mux
+        1   $ne
+        1   $not
+        2   $or
+        1   $sub
+        1   gemm_top5
+        8 submodules
+        2   $paramod\pipe_reg\W=s32'00000000000000000000001000010111
+        1   $paramod\pipe_reg\W=s32'00000000000000000000010011100010
+        2   $paramod\pipe_reg\W=s32'00000000000000000000010011111101
+        3   $paramod\pipe_reg\W=s32'00000000000000000000010100001100
+
+End of script. Logfile hash: adcc7591b7, time: 0.04s, user: 0.01s, system: 0.01s, MEM: 25.00 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+Time spent: 53% 2x read_liberty (0 sec), 33% 2x read_verilog (0 sec), ...

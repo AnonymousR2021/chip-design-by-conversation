@@ -1,0 +1,5 @@
+ND parsed: N0 inst 1486791 assign 26115 unparsed 0 modules 0; N22 inst 1486997 assign 26115 unparsed 0 modules 0
+ND removed 0  added 206 {'TIELOx1_ASAP7_75t_R': 69, 'ICGx2_ASAP7_75t_R': 69, 'TIEHIx1_ASAP7_75t_R': 68}  changed 2947
+ND assigns only-in-N0 0  only-in-N22 0
+ND changed instances checked 2947; ok 2915; errors {'ENA not TIEHI': 32}; ICGs used 68 of 69
+ND VERDICT FAIL

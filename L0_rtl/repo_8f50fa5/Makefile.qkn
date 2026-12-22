@@ -1,0 +1,10 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+VERILOG_SOURCES = $(PWD)/rmsnorm.v $(PWD)/kv_prep.v $(EXTRA_V)
+COCOTB_TOPLEVEL = kv_prep
+TOPLEVEL = kv_prep
+COCOTB_TEST_MODULES = test_qkn
+MODULE = test_qkn
+COMPILE_ARGS += -Pkv_prep.R=$(QK_R) -Pkv_prep.C=$(QK_C) -Pkv_prep.S=$(QK_S)
+SIM_BUILD = sim_build_qkn
+include $(shell cocotb-config --makefiles)/Makefile.sim

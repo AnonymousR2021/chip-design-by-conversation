@@ -1,0 +1,38 @@
+make: Entering directory '/OpenROAD-flow-scripts/flow'
+cp /OpenROAD-flow-scripts/flow/platforms/asap7/lef/asap7_tech_1x_201209.lef /gds/orfs/objects/asap7/npu_tile/base/klayout_tech.lef
+/usr/bin/python3 /OpenROAD-flow-scripts/flow/util/generate_klayout_tech.py \
+	--template /OpenROAD-flow-scripts/flow/platforms/asap7/KLayout/asap7.lyt \
+	--output /gds/orfs/objects/asap7/npu_tile/base/klayout.lyt \
+	--lef-files /gds/orfs/objects/asap7/npu_tile/base/klayout_tech.lef /OpenROAD-flow-scripts/flow/platforms/asap7/lef/asap7sc7p5t_28_R_1x_220121a.lef /gds/macro/gemm_top5.lef   \
+	   \
+	--map-files 
+/usr/bin/python3 /OpenROAD-flow-scripts/flow/util/generate_klayout_tech.py \
+	--template /OpenROAD-flow-scripts/flow/platforms/asap7/KLayout/asap7.lyt \
+	--output /gds/orfs/objects/asap7/npu_tile/base/klayout_wrap.lyt \
+	--lef-files /gds/orfs/objects/asap7/npu_tile/base/klayout_tech.lef 
+/usr/bin/python3 /OpenROAD-flow-scripts/flow/scripts/run_command.py --log /gds/orfs/logs/asap7/npu_tile/base/6_1_merge.log --tee -- \
+        /OpenROAD-flow-scripts/flow/scripts/klayout.sh -zz -rd design_name=npu_tile \
+        -rd in_def=/gds/orfs/results/asap7/npu_tile/base/6_final.def \
+        -rd in_files="/OpenROAD-flow-scripts/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds /hb/6_final.gds " \
+        -rd seal_file="" \
+        -rd out_file=/gds/orfs/results/asap7/npu_tile/base/6_1_merged.gds \
+        -rd tech_file=/gds/orfs/objects/asap7/npu_tile/base/klayout.lyt \
+        -rd layer_map= \
+        -r /OpenROAD-flow-scripts/flow/util/def2stream.py
+KLayout 0.30.12
+Warning: DEF UNITS does not match reader DBU (DEF UNITS is 1000 and corresponds to a DBU of 0.001, but reader DBU is set to 0.00025) (line=5, cell=, file=6_final.def)
+[INFO] Reporting cells prior to loading DEF ...
+	/OpenROAD-flow-scripts/flow/platforms/asap7/gds/asap7sc7p5t_28_R_220121a.gds
+	/hb/6_final.gds
+[INFO] GDS_ALLOW_EMPTY=sram_.*
+[WARNING] LEF Cell 'sram_4x1024_m4' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'sram_256x1024_m256' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'sram_16x1024_m16' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'sram_256x256_m256' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'sram_128x512_m8' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'sram_384x1024_m384' ignored. Matches GDS_ALLOW_EMPTY.
+[WARNING] LEF Cell 'sram_5x1024_m5' ignored. Matches GDS_ALLOW_EMPTY.
+[INFO] No orphan cells in the final layout
+Elapsed time: 2:54.95[h:]min:sec. CPU time: user 162.43 sys 8.09 (97%). Peak memory: 7160128KB.
+cp /gds/orfs/results/asap7/npu_tile/base/6_1_merged.gds /gds/orfs/results/asap7/npu_tile/base/6_final.gds
+make: Leaving directory '/OpenROAD-flow-scripts/flow'

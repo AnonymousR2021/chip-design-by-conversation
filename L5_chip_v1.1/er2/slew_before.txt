@@ -1,0 +1,12 @@
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+K[4].u_r/place145087/A                320.00  400.67  -80.67 (VIOLATED)
+K[3].u_r/place146071/A                320.00  370.62  -50.62 (VIOLATED)
+K[7].RM.MU.u_m/place157561/A          320.00  348.87  -28.87 (VIOLATED)
+K[3].u_r/place146057/A                320.00  339.21  -19.21 (VIOLATED)
+K[7].RM.MU.u_m/place158523/A          320.00  326.97   -6.97 (VIOLATED)
+K[5].RM.MU.u_m/place180152/A          320.00  324.08   -4.08 (VIOLATED)
+place218078/A                         320.00  321.45   -1.45 (VIOLATED)
+

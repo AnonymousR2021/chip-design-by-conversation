@@ -1,0 +1,113 @@
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 13156, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 13189, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 13222, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 13255, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 13288, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 13321, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 13354, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 14748, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 14781, timing group from output port.
+[WARNING STA-1212] /q/lib_SS/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib line 14814, timing group from output port.
+[WARNING ORD-2056] The following 9 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  DFFHQNH2V2Xx1_ASAP7_75t_R
+  DFFHQNH2V2Xx2_ASAP7_75t_R
+  DFFHQNH2V2Xx3_ASAP7_75t_R
+  DFFHQNV2Xx1_ASAP7_75t_R
+  DFFHQNV2Xx2_ASAP7_75t_R
+  DFFHQNV2Xx3_ASAP7_75t_R
+  DFFHQNV4Xx1_ASAP7_75t_R
+  DFFHQNV4Xx2_ASAP7_75t_R
+  DFFHQNV4Xx3_ASAP7_75t_R
+SPEF_OK
+[WARNING STA-0450] virtual clock vclk can not be propagated.
+GRP int -123.257851 8.599455
+GRP in 63.373974 none
+GRP out 115.373047 none
+==SKEW==
+Clock clk
+1363.930 source latency _2846489_/CLK ^
+-820.246 target latency _2627887_/CLK ^
+-23.988 CRPR
+--------------
+519.696 setup skew
+
+Clock vclk
+No launch/capture paths found.
+
+==INTPATH==
+Startpoint: _2824741_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2629792_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+1401.5 1401.5   clock network delay (propagated)
+   0.0 1401.5 ^ _2824741_/CLK (DFFHQNx2_ASAP7_75t_R)
+ 112.3 1513.8 v _2824741_/QN (DFFHQNx2_ASAP7_75t_R)
+  44.1 1557.9 v place201821/Y (BUFx12f_ASAP7_75t_R)
+  79.9 1637.7 v place201820/Y (BUFx12f_ASAP7_75t_R)
+  60.5 1698.3 v place201814/Y (BUFx12f_ASAP7_75t_R)
+  19.1 1717.3 ^ _2563741_/Y (NOR2x2_ASAP7_75t_R)
+  63.3 1780.7 v _2563743_/Y (XNOR2x2_ASAP7_75t_R)
+  34.9 1815.6 v _2563745_/Y (AO21x1_ASAP7_75t_R)
+  32.1 1847.7 v _2563746_/Y (AND2x2_ASAP7_75t_R)
+  56.8 1904.5 ^ _2563748_/Y (XOR2x2_ASAP7_75t_R)
+  35.9 1940.4 ^ _2563749_/Y (OR2x6_ASAP7_75t_R)
+  30.4 1970.8 ^ _2563754_/Y (AND2x4_ASAP7_75t_R)
+  19.1 1989.9 v _2563755_/Y (NOR2x2_ASAP7_75t_R)
+  46.8 2036.7 v _2563766_/Y (OR3x1_ASAP7_75t_R)
+  32.5 2069.2 v _2563767_/Y (AND2x4_ASAP7_75t_R)
+  57.1 2126.3 v _2563770_/Y (XOR2x2_ASAP7_75t_R)
+  68.2 2194.6 ^ _2563795_/Y (XOR2x2_ASAP7_75t_R)
+  44.7 2239.3 v _2563799_/Y (XOR2x2_ASAP7_75t_R)
+  56.2 2295.5 ^ _2563806_/Y (XOR2x2_ASAP7_75t_R)
+  43.8 2339.3 v _2621360_/Y (XOR2x2_ASAP7_75t_R)
+  47.8 2387.1 ^ _2621362_/Y (XOR2x2_ASAP7_75t_R)
+   0.0 2387.2 ^ _2629792_/D (DFFHQNx1_ASAP7_75t_R)
+       2387.2   data arrival time
+
+1000.0 1000.0   clock clk (rise edge)
+1250.8 2250.8   clock network delay (propagated)
+  28.0 2278.8   clock reconvergence pessimism
+       2278.8 ^ _2629792_/CLK (DFFHQNx1_ASAP7_75t_R)
+ -14.8 2263.9   library setup time
+       2263.9   data required time
+-------------------------------------------------------
+       2263.9   data required time
+       -2387.2   data arrival time
+-------------------------------------------------------
+       -123.3   slack (VIOLATED)
+
+
+Startpoint: _2798987_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2799013_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+ Delay   Time   Description
+-------------------------------------------------------
+   0.0    0.0   clock clk (rise edge)
+1282.4 1282.4   clock network delay (propagated)
+   0.0 1282.4 ^ _2798987_/CLK (DFFHQNx1_ASAP7_75t_R)
+  83.9 1366.3 ^ _2798987_/QN (DFFHQNx1_ASAP7_75t_R)
+  24.4 1390.7 v _1604888_/Y (INVx1_ASAP7_75t_R)
+   0.1 1390.8 v _2799013_/D (DFFHQNx1_ASAP7_75t_R)
+       1390.8   data arrival time
+
+   0.0    0.0   clock clk (rise edge)
+1370.8 1370.8   clock network delay (propagated)
+  -7.1 1363.8   clock reconvergence pessimism
+       1363.8 ^ _2799013_/CLK (DFFHQNx1_ASAP7_75t_R)
+  18.4 1382.2   library hold time
+       1382.2   data required time
+-------------------------------------------------------
+       1382.2   data required time
+       -1390.8   data arrival time
+-------------------------------------------------------
+          8.6   slack (MET)
+
+
+==HOLDN==
+HOLDVIOL 0
