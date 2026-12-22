@@ -59,4 +59,4 @@ ASAP7 PDK, OpenROAD-flow-scripts, Yosys, KLayout, Kepler-formal (LEC), Python 3 
 
 ## License
 
-To be decided.
+Apache License 2.0; see [LICENSE](LICENSE). Files derived from third-party projects, such as platform scripts from OpenROAD-flow-scripts, and the ASAP7 PDK remain under their own licenses.
