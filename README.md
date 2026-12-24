@@ -2,6 +2,8 @@
 
 This repository holds the code that was actually used to build the NPU chip v1.1, from RTL to the final GDS. It uses the open ASAP7 7 nm predictive PDK and the open-source flow: Yosys, OpenROAD / ORFS, KLayout, Kepler LEC, and cocotb with Icarus Verilog or Verilator.
 
+Paper: [Chip Design by Conversation: A 125 mm² NPU Array from RTL to Layout](https://arxiv.org/abs/2612.36377) (arXiv:2612.36377). See [Citation](#citation).
+
 These are the scripts and sources used in the build. Comments and printed messages were edited for release; the code logic is unchanged.
 
 ## Hierarchy
@@ -56,6 +58,22 @@ Scripts use `${NPU:-$HOME/npu}` and `${SCR:-/scratch/$USER}` as defaults. The `#
 ## Requirements
 
 ASAP7 PDK, OpenROAD-flow-scripts, Yosys, KLayout, Kepler-formal (LEC), Python 3 with cocotb, and Icarus Verilog and/or Verilator.
+
+## Citation
+
+If you use this code or the GDS, please cite the paper ([PDF](https://arxiv.org/pdf/2612.36377)):
+
+```bibtex
+@misc{dong2026chipdesign,
+  title         = {Chip Design by Conversation: A 125 mm$^2$ {NPU} Array from {RTL} to Layout},
+  author        = {Dong, Shaohua},
+  year          = {2026},
+  eprint        = {2612.36377},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AR},
+  url           = {https://arxiv.org/abs/2612.36377}
+}
+```
 
 ## License
 
